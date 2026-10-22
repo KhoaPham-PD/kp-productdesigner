@@ -1,0 +1,85 @@
+[data-project="medigo"] .medigo-case-link {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: var(--project-content-gap);
+    padding: var(--project-card-padding);
+    border-radius: 0;
+    background: var(--white-900);
+    border-bottom: 1px solid var(--grey-300);
+    color: var(--black-800);
+    text-decoration: none;
+}
+
+/* Expand a diagonal wipe from bottom-left until it reaches top-right. */
+
+[data-project="medigo"] .medigo-case-link::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: var(--grey-100);
+    clip-path: polygon(0 100%, 0 100%, 0 100%);
+    transition: clip-path 0.45s cubic-bezier(0.22, 0.61, 0.36, 1);
+    pointer-events: none;
+}
+
+[data-project="medigo"] .medigo-case-title {
+    position: relative;
+    min-width: 0;
+    font-size: var(--project-description-size);
+    font-weight: 400;
+    line-height: var(--project-body-leading);
+    overflow-wrap: anywhere;
+}
+
+[data-project="medigo"] .medigo-case-title-size {
+    visibility: hidden;
+}
+
+[data-project="medigo"] .medigo-case-title-scramble {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    font-weight: 400;
+}
+
+/* Random runs have no spaces; let them fill the reserved lines during playback. */
+
+[data-project="medigo"] .medigo-case-title-scramble.is-scrambling {
+    word-break: break-all;
+}
+
+[data-project="medigo"] .medigo-case-duration {
+    flex-shrink: 0;
+    color: var(--grey-500);
+    font-size: var(--project-body-size);
+    font-weight: 300;
+    line-height: var(--project-body-leading);
+}
+
+[data-project="medigo"] .medigo-case-link:is(:hover, :focus-visible)::before {
+    clip-path: polygon(0 100%, 0 -100%, 200% 100%);
+}
+
+[data-project="medigo"] .medigo-case-link:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 4px;
+}
+
+@media (max-width: 48rem) {
+    [data-project="medigo"] .medigo-case-link {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: var(--project-grid-gap);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    [data-project="medigo"] .medigo-case-link::before {
+        transition: none;
+    }
+}

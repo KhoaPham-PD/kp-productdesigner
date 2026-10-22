@@ -1,0 +1,7 @@
+/* Shared dimensions, typography and breakpoints come from project-layout.css. */
+
+[data-project="medigo"] .medigo-case-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}

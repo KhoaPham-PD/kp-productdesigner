@@ -1,0 +1,5 @@
+/* Layout and typography inherit the shared project and case-study styles. */
+
+[data-project="tipping"] {
+    --case-study-gallery-columns: 4;
+}

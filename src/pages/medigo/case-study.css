@@ -1,0 +1,64 @@
+.medigo-case-study .case-study-section {
+    display: grid;
+    gap: var(--project-content-gap);
+}
+
+.medigo-case-study .case-study-body,
+.medigo-case-study .case-study-card {
+    display: grid;
+    gap: var(--project-grid-gap);
+    min-width: 0;
+}
+
+.medigo-case-study .case-study-heading {
+    margin-top: var(--project-grid-gap);
+    font-size: 1.25rem;
+    font-weight: 500;
+    line-height: 1.4;
+}
+
+.medigo-case-study .case-study-body img {
+    width: 100%;
+    height: auto;
+    border-radius: var(--project-radius);
+}
+
+.medigo-case-study .case-study-gallery {
+    display: grid;
+    grid-template-columns: repeat(var(--case-study-gallery-columns, 4), minmax(0, 1fr));
+    align-items: start;
+    gap: var(--project-grid-gap);
+}
+
+.medigo-case-study .case-study-caption {
+    color: var(--grey-500);
+    text-align: center;
+}
+
+.medigo-case-study .case-study-legend {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--project-grid-gap);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.medigo-case-study .case-study-legend li {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.medigo-case-study .case-study-swatch {
+    flex: 0 0 0.75rem;
+    height: 0.75rem;
+    border-radius: 0.125rem;
+}
+
+@media (max-width: 48rem) {
+    .medigo-case-study .case-study-gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}

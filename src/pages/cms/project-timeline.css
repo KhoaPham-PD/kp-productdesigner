@@ -1,0 +1,130 @@
+[data-project="cms"] .cms-timeline {
+    --timeline-green: #16b585;
+    padding: var(--project-card-padding);
+    border: 1px solid var(--grey-200);
+    border-radius: var(--project-radius);
+    background: var(--grey-100);
+}
+
+[data-project="cms"] .cms-timeline-scroll {
+    overflow-x: auto;
+    scrollbar-width: thin;
+    scrollbar-color: var(--grey-400) transparent;
+    border-radius: 0.5rem;
+}
+
+[data-project="cms"] .cms-timeline-scroll:focus-visible {
+    outline: 2px solid var(--timeline-green);
+    outline-offset: 4px;
+}
+
+[data-project="cms"] .cms-timeline-canvas {
+    min-width: 840px;
+    padding: 0.5rem 0.75rem 1rem;
+}
+
+[data-project="cms"] .cms-timeline-weeks {
+    display: grid;
+    grid-template-columns: repeat(var(--timeline-weeks), minmax(0, 1fr));
+    margin-bottom: 1.5rem;
+    color: var(--black-800);
+    font-size: 1rem;
+    font-weight: 600;
+    text-align: center;
+}
+
+[data-project="cms"] .cms-timeline-track {
+    position: relative;
+}
+
+[data-project="cms"] .cms-timeline-guides {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    grid-template-columns: repeat(var(--timeline-weeks), minmax(0, 1fr));
+    pointer-events: none;
+    border-right: 1px dashed var(--grey-300);
+}
+
+[data-project="cms"] .cms-timeline-guides span {
+    border-left: 1px dashed var(--grey-300);
+}
+
+[data-project="cms"] .cms-timeline-phases {
+    position: relative;
+    margin: 0;
+    padding: 0.5rem 0;
+    list-style: none;
+}
+
+[data-project="cms"] .cms-timeline-row {
+    height: 4rem;
+    padding: 0.375rem 0;
+}
+
+[data-project="cms"] .cms-timeline-phase {
+    position: relative;
+    display: grid;
+    place-items: center;
+    height: 100%;
+    margin-left: var(--phase-start);
+    width: var(--phase-width);
+}
+
+[data-project="cms"] .cms-timeline-bar {
+    position: absolute;
+    inset: 0;
+    border: 1px solid #ffffff40;
+    border-radius: 0.75rem;
+    background: linear-gradient(145deg, #27c99a, var(--timeline-green));
+    box-shadow: 0 5px 18px #16b58524, inset 0 1px 0 #ffffff30;
+}
+
+[data-project="cms"] .cms-timeline-label {
+    position: relative;
+    padding: 0 0.375rem;
+    color: #062e23;
+    font-size: 0.875rem;
+    font-weight: 600;
+    line-height: 1.2;
+    text-align: center;
+}
+
+[data-project="cms"] .cms-timeline-milestone {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.875rem;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+[data-project="cms"] .cms-timeline-milestone span {
+    width: 0.5rem;
+    height: 0.5rem;
+    border-radius: 50%;
+    background: currentColor;
+}
+
+[data-project="cms"] .cms-timeline-begin {
+    color: #087b59;
+    margin-bottom: 0.5rem;
+}
+
+[data-project="cms"] .cms-timeline-end {
+    justify-content: flex-end;
+    color: #d83d4c;
+    margin-top: 0.5rem;
+}
+
+[data-project="cms"] .cms-timeline-hint {
+    margin-bottom: 1rem;
+    color: var(--grey-600);
+    font-size: 0.75rem;
+}
+
+@media (min-width: 90rem) {
+    [data-project="cms"] .cms-timeline-hint {
+        display: none;
+    }
+}

@@ -1,0 +1,295 @@
+/* CMS layout baseline. Opt in on a page with data-project-layout="cms".
+   Use data-project-spacing to share tokens without applying the page styles.
+   Keep project-specific artwork and legacy markup adapters in page stylesheets. */
+
+[data-project-layout="cms"],
+[data-project-spacing] {
+    --project-max-width: 100%;
+    --project-gutter: var(--page-gutter);
+    --project-section-gap: 3.75rem;
+    --project-content-gap: 1.75rem;
+    --project-grid-gap: 1rem;
+    --project-card-padding: 1.5rem;
+    --project-radius: 2rem;
+    --project-body-size: 1rem;
+    --project-description-size: 1.125rem;
+    --project-body-leading: 1.65;
+}
+
+[data-project-layout="cms"].project-page-wrapper {
+    position: fixed;
+    inset: 0;
+    z-index: 99999;
+    width: 100%;
+    height: 100dvh;
+    overflow-y: auto;
+    overflow-x: hidden;
+    overscroll-behavior-y: contain;
+    scrollbar-width: none;
+    background: var(--background-page);
+    color: var(--black-700);
+    font-family: var(--font-family);
+}
+
+[data-project-layout="cms"].project-page-wrapper::-webkit-scrollbar {
+    display: none;
+}
+
+[data-project-layout="cms"] :where(h1, h2, h3, h4, p, figure, dl, dd) {
+    margin: 0;
+}
+
+[data-project-layout="cms"] :where(h1, h2, h3, h4) {
+    color: var(--black-800);
+    font-family: inherit;
+    letter-spacing: -0.015em;
+}
+
+[data-project-layout="cms"] :where(p, li, dd) {
+    color: var(--black-700);
+    font-family: inherit;
+    font-size: var(--project-body-size);
+    font-weight: 300;
+    line-height: var(--project-body-leading);
+    letter-spacing: normal;
+}
+
+[data-project-layout="cms"] img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+[data-project-layout="cms"] .project-container {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: var(--project-max-width);
+    min-height: 100dvh;
+    margin: 0 auto;
+    padding: var(--page-padding-top) var(--project-gutter) var(--page-padding-bottom);
+    color: var(--black-700);
+    font-family: var(--font-family);
+}
+
+[data-project-layout="cms"] .project-header {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    padding: 0;
+}
+
+[data-project-layout="cms"] .project-hero {
+    margin: 2rem 0;
+}
+
+[data-project-layout="cms"] .project-heading {
+    margin: 0;
+    font-size: clamp(1.125rem, 5vw, 3.5rem);
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: -0.015em;
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
+
+[data-project-layout="cms"] .project-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-top: 1.25rem;
+}
+
+[data-project-layout="cms"] .project-tag {
+    display: inline-block;
+    background: var(--grey-100);
+    color: var(--black-600);
+    margin: 0;
+    padding: 0.5rem 1rem;
+    border-radius: var(--project-radius);
+    font-size: 1rem;
+    line-height: 1.65;
+}
+
+[data-project-layout="cms"] .hero-image-section {
+    width: 100%;
+    margin: 0 0 var(--project-section-gap);
+    border-radius: var(--project-radius);
+    overflow: hidden;
+}
+
+[data-project-layout="cms"] .hero-image-section > .section-image {
+    width: 100%;
+    height: auto;
+    margin: 0;
+    padding: 0;
+}
+
+[data-project-layout="cms"] .hero-image-section img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+[data-project-layout="cms"] .content-section {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    align-items: start;
+    gap: var(--project-grid-gap);
+    margin-bottom: var(--project-content-gap);
+}
+
+/* One outer section owns spacing; its heading never adds a second bottom gap. */
+
+[data-project-layout="cms"] .project-section {
+    margin-bottom: var(--project-section-gap);
+}
+
+[data-project-layout="cms"] .project-section > .content-section:only-child {
+    margin-bottom: 0;
+}
+
+[data-project-layout="cms"] .section-title {
+    margin: 0;
+    font-size: clamp(2.25rem, 3vw, 2.5rem);
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: -0.015em;
+}
+
+[data-project-layout="cms"] .content-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: var(--project-grid-gap);
+}
+
+[data-project-layout="cms"] :is(.section-content, .card-content, .list-content) {
+    font-size: var(--project-body-size);
+    font-weight: 300;
+    line-height: var(--project-body-leading);
+    letter-spacing: normal;
+}
+
+[data-project-layout="cms"] .section-content {
+    color: var(--grey-500);
+    font-size: var(--project-description-size);
+}
+
+[data-project-layout="cms"] :is(.content-grid, .timeline-content-grid) {
+    display: grid;
+    grid-template-columns: repeat(var(--project-grid-columns, 2), minmax(0, 1fr));
+    gap: var(--project-grid-gap);
+}
+
+[data-project-layout="cms"] .timeline-content-grid {
+    --project-grid-columns: 3;
+}
+
+[data-project-layout="cms"] .process-grid {
+    --project-grid-columns: 4;
+}
+
+[data-project-layout="cms"] .interview-grid {
+    --project-grid-columns: 1;
+}
+
+[data-project-layout="cms"] .content-card {
+    min-width: 0;
+    padding: var(--project-card-padding);
+    border: 0;
+    border-radius: var(--project-radius);
+    background: var(--grey-100);
+}
+
+[data-project-layout="cms"] .section-image img {
+    border-radius: var(--project-radius);
+}
+
+[data-project-layout="cms"] .color-card {
+    border-radius: 1.5rem;
+}
+
+[data-project-layout="cms"] .content-card h4 {
+    font-size: 1.25rem;
+    font-weight: 500;
+    line-height: 1.4;
+    letter-spacing: -0.015em;
+}
+
+[data-project-layout="cms"] .card-heading {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+}
+
+[data-project-layout="cms"] .content-card p {
+    font-size: var(--project-body-size);
+    line-height: var(--project-body-leading);
+    letter-spacing: normal;
+}
+
+[data-project-layout="cms"] .content-list {
+    display: grid;
+    gap: 0.625rem;
+    margin: 0;
+    padding-left: 1.125rem;
+    list-style: disc;
+}
+
+[data-project-layout="cms"] .list-content {
+    padding-top: 0;
+}
+
+[data-project-layout="cms"] .next-project-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 0.0625rem solid var(--grey-300);
+    text-decoration: none;
+    gap: 2rem;
+    padding: 2.5rem 0;
+}
+
+[data-project-layout="cms"] .next-project-label {
+    font-size: 1.125rem;
+    font-weight: 300;
+    line-height: 1.65;
+    letter-spacing: normal;
+}
+
+[data-project-layout="cms"] .next-project-title {
+    font-size: 2rem;
+    font-weight: 600;
+    line-height: 1.25;
+    letter-spacing: -0.015em;
+}
+
+[data-project-layout="cms"] .next-project-description {
+    font-size: 1rem;
+    font-weight: 300;
+    line-height: 1.65;
+    letter-spacing: normal;
+}
+
+@media (max-width: 75rem) {
+    [data-project-layout="cms"],
+  [data-project-spacing] {
+        --project-gutter: var(--page-gutter);
+    }
+    [data-project-layout="cms"] .process-grid {
+        --project-grid-columns: 2;
+    }
+}
+
+@media (max-width: 48rem) {
+    [data-project-layout="cms"] {
+        --project-section-gap: 3rem;
+    }
+    [data-project-layout="cms"] :is(.content-grid, .timeline-content-grid) {
+        grid-template-columns: minmax(0, 1fr);
+    }
+    [data-project-layout="cms"] .section-title {
+        font-size: 2rem;
+    }
+}

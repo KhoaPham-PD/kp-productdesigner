@@ -1,0 +1,478 @@
+{
+  "slug": "pepsi",
+  "title": "Pepsi Karaoke Challenge",
+  "year": "2020",
+  "hero": {
+    "path": "pepsi/pepsi.png",
+    "width": 2560,
+    "height": 1576
+  },
+  "overview": [
+    "The Pepsi Karaoke mobile web app enables users to express their passion for music by recording and sharing their performances of trending songs. With a simple and intuitive interface, users can easily join the karaoke experience and become part of a community of music enthusiasts. The top 3 most loved karaoke performances will receive exciting prizes."
+  ],
+  "goals": [
+    {
+      "title": "Brand Awareness",
+      "text": "Increase brand awareness for Pepsi through a fun, interactive, and easily accessible musical experience tailored for the young audience."
+    },
+    {
+      "title": "Music Playground",
+      "text": "Create an online music playground where users can showcase their singing talents with trending songs and effortlessly share their recordings."
+    },
+    {
+      "title": "Community Engagement",
+      "text": "Build a community of music lovers who engage with the brand through voting, sharing, and social interactions."
+    },
+    {
+      "title": "Competition & Rewards",
+      "text": "Attract new users and boost engagement by incorporating a competitive element - voting and rewarding the most popular performances."
+    },
+    {
+      "title": "Audience Insights",
+      "text": "Gather user behavior data to support future Pepsi marketing campaigns and audience insights."
+    }
+  ],
+  "timeline": {
+    "path": "pepsi/timeline.png",
+    "width": 1795,
+    "height": 1062
+  },
+  "flowText": "This user flow shows the steps from signing in to creating and posting a video. The user logs in, selects a beat, records, optionally adds a remix or animation, and then posts the video.",
+  "flow": {
+    "path": "pepsi/user-flow.png",
+    "width": 1600,
+    "height": 1609
+  },
+  "font": "Montserrat",
+  "fontDescription": "Montserrat is the sans-serif typeface used throughout the karaoke interface, with Regular, Medium, Semibold, and Bold weights.",
+  "colors": [
+    {
+      "name": "Denim",
+      "value": "#215EAC",
+      "background": "#215EAC",
+      "gradient": {
+        "fromShade": 600,
+        "toShade": 300,
+        "end": "#5694da",
+        "source": "https://uicolors.app/generate/215eac"
+      }
+    },
+    {
+      "name": "Celestial Blue",
+      "value": "#009BDB",
+      "background": "#009BDB",
+      "gradient": {
+        "fromShade": 600,
+        "toShade": 400,
+        "end": "#36c7fa",
+        "source": "https://uicolors.app/generate/009bdb"
+      }
+    },
+    {
+      "name": "Red (Munsell)",
+      "value": "#ED1941",
+      "background": "#ED1941",
+      "gradient": {
+        "fromShade": 600,
+        "toShade": 300,
+        "end": "#ff6a7b",
+        "source": "https://uicolors.app/generate/ed1941"
+      }
+    },
+    {
+      "name": "Canary",
+      "value": "#FFE512",
+      "background": "#FFE512",
+      "gradient": {
+        "fromShade": 400,
+        "toShade": 100,
+        "end": "#fff98a",
+        "source": "https://uicolors.app/generate/ffe512"
+      }
+    },
+    {
+      "name": "Carbon Black",
+      "value": "#1C1C1E",
+      "background": "#1C1C1E",
+      "gradient": {
+        "fromShade": 900,
+        "toShade": 600,
+        "end": "#404045",
+        "source": "https://uicolors.app/generate/1c1c1e"
+      }
+    },
+    {
+      "name": "Eerie Black",
+      "value": "#A5A5A5",
+      "background": "#A5A5A5",
+      "gradient": {
+        "fromShade": 400,
+        "toShade": 100,
+        "end": "#e6e6e6",
+        "source": "https://uicolors.app/generate/a5a5a5"
+      }
+    }
+  ],
+  "visuals": [
+    {
+      "path": "pepsi/Visual-design/1.png",
+      "width": 182,
+      "height": 381
+    },
+    {
+      "path": "pepsi/Visual-design/2.png",
+      "width": 183,
+      "height": 382
+    },
+    {
+      "path": "pepsi/Visual-design/3.png",
+      "width": 183,
+      "height": 382
+    },
+    {
+      "path": "pepsi/Visual-design/4.png",
+      "width": 183,
+      "height": 382
+    },
+    {
+      "path": "pepsi/Visual-design/5.png",
+      "width": 183,
+      "height": 382
+    },
+    {
+      "path": "pepsi/Visual-design/6.png",
+      "width": 183,
+      "height": 382
+    },
+    {
+      "path": "pepsi/Visual-design/7.png",
+      "width": 183,
+      "height": 382
+    },
+    {
+      "path": "pepsi/Visual-design/8.png",
+      "width": 183,
+      "height": 382
+    },
+    {
+      "path": "pepsi/Visual-design/9.png",
+      "width": 183,
+      "height": 382
+    },
+    {
+      "path": "pepsi/Visual-design/10.png",
+      "width": 183,
+      "height": 382
+    },
+    {
+      "path": "pepsi/Visual-design/11.png",
+      "width": 183,
+      "height": 382
+    },
+    {
+      "path": "pepsi/Visual-design/12.png",
+      "width": 183,
+      "height": 382
+    },
+    {
+      "path": "pepsi/Visual-design/13.png",
+      "width": 183,
+      "height": 382
+    },
+    {
+      "path": "pepsi/Visual-design/14.png",
+      "width": 182,
+      "height": 382
+    },
+    {
+      "path": "pepsi/Visual-design/15.png",
+      "width": 183,
+      "height": 382
+    },
+    {
+      "path": "pepsi/Visual-design/16.png",
+      "width": 183,
+      "height": 382
+    },
+    {
+      "path": "pepsi/Visual-design/17.png",
+      "width": 183,
+      "height": 382
+    },
+    {
+      "path": "pepsi/Visual-design/18.png",
+      "width": 183,
+      "height": 382
+    },
+    {
+      "path": "pepsi/Visual-design/19.png",
+      "width": 182,
+      "height": 382
+    },
+    {
+      "path": "pepsi/Visual-design/20.png",
+      "width": 183,
+      "height": 382
+    }
+  ],
+  "components": [
+    {
+      "title": "Top Navigation Bar",
+      "images": [
+        {
+          "path": "pepsi/top-nav-bar/1.png",
+          "width": 389,
+          "height": 101
+        },
+        {
+          "path": "pepsi/top-nav-bar/2.png",
+          "width": 389,
+          "height": 101
+        },
+        {
+          "path": "pepsi/top-nav-bar/3.png",
+          "width": 389,
+          "height": 101
+        },
+        {
+          "path": "pepsi/top-nav-bar/4.png",
+          "width": 400,
+          "height": 104
+        },
+        {
+          "path": "pepsi/top-nav-bar/5.png",
+          "width": 389,
+          "height": 101
+        },
+        {
+          "path": "pepsi/top-nav-bar/6.png",
+          "width": 389,
+          "height": 101
+        }
+      ]
+    },
+    {
+      "title": "Bottom Navigation Bar",
+      "images": [
+        {
+          "path": "pepsi/bottom-nav-bar/b1.png",
+          "width": 391,
+          "height": 144
+        },
+        {
+          "path": "pepsi/bottom-nav-bar/b2.png",
+          "width": 391,
+          "height": 144
+        },
+        {
+          "path": "pepsi/bottom-nav-bar/b3.png",
+          "width": 391,
+          "height": 144
+        },
+        {
+          "path": "pepsi/bottom-nav-bar/b4.png",
+          "width": 391,
+          "height": 144
+        },
+        {
+          "path": "pepsi/bottom-nav-bar/b5.png",
+          "width": 391,
+          "height": 144
+        },
+        {
+          "path": "pepsi/bottom-nav-bar/b6.png",
+          "width": 391,
+          "height": 144
+        }
+      ]
+    }
+  ],
+  "wireframeText": "This wireframe includes screens for login/register, onboarding, leaderboard, video list & remix, and profile, outlining key user interactions within the app.",
+  "wireframes": [
+    {
+      "title": "Sign In - Register",
+      "images": [
+        {
+          "path": "pepsi/wireframe/signin1.png",
+          "width": 750,
+          "height": 1624
+        },
+        {
+          "path": "pepsi/wireframe/signin2.png",
+          "width": 750,
+          "height": 1624
+        },
+        {
+          "path": "pepsi/wireframe/signin3.png",
+          "width": 375,
+          "height": 812
+        },
+        {
+          "path": "pepsi/wireframe/signin4.png",
+          "width": 750,
+          "height": 1624
+        },
+        {
+          "path": "pepsi/wireframe/signin5.png",
+          "width": 750,
+          "height": 1624
+        }
+      ]
+    },
+    {
+      "title": "Onboarding",
+      "images": [
+        {
+          "path": "pepsi/wireframe/on1.png",
+          "width": 750,
+          "height": 1624
+        },
+        {
+          "path": "pepsi/wireframe/on2.png",
+          "width": 750,
+          "height": 1624
+        },
+        {
+          "path": "pepsi/wireframe/on3.png",
+          "width": 750,
+          "height": 1624
+        },
+        {
+          "path": "pepsi/wireframe/on4.png",
+          "width": 750,
+          "height": 1624
+        },
+        {
+          "path": "pepsi/wireframe/on5.png",
+          "width": 750,
+          "height": 1624
+        }
+      ]
+    },
+    {
+      "title": "Leaderboard",
+      "images": [
+        {
+          "path": "pepsi/wireframe/lea1.png",
+          "width": 375,
+          "height": 812
+        },
+        {
+          "path": "pepsi/wireframe/lea2.png",
+          "width": 375,
+          "height": 812
+        },
+        {
+          "path": "pepsi/wireframe/lea3.png",
+          "width": 375,
+          "height": 812
+        },
+        {
+          "path": "pepsi/wireframe/lea4.png",
+          "width": 375,
+          "height": 812
+        },
+        {
+          "path": "pepsi/wireframe/lea5.png",
+          "width": 750,
+          "height": 1624
+        }
+      ]
+    },
+    {
+      "title": "Profile - Notification",
+      "images": [
+        {
+          "path": "pepsi/wireframe/pro1.png",
+          "width": 750,
+          "height": 1624
+        },
+        {
+          "path": "pepsi/wireframe/pro2.png",
+          "width": 750,
+          "height": 1624
+        },
+        {
+          "path": "pepsi/wireframe/pro3.png",
+          "width": 750,
+          "height": 1624
+        },
+        {
+          "path": "pepsi/wireframe/pro4.png",
+          "width": 750,
+          "height": 1624
+        },
+        {
+          "path": "pepsi/wireframe/pro5.png",
+          "width": 750,
+          "height": 1624
+        }
+      ]
+    },
+    {
+      "title": "Best List",
+      "images": [
+        {
+          "path": "pepsi/wireframe/list1.png",
+          "width": 750,
+          "height": 1624
+        },
+        {
+          "path": "pepsi/wireframe/list2.png",
+          "width": 750,
+          "height": 1624
+        },
+        {
+          "path": "pepsi/wireframe/list3.png",
+          "width": 750,
+          "height": 1624
+        },
+        {
+          "path": "pepsi/wireframe/list4.png",
+          "width": 750,
+          "height": 1624
+        },
+        {
+          "path": "pepsi/wireframe/list5.png",
+          "width": 750,
+          "height": 1624
+        }
+      ]
+    },
+    {
+      "title": "Video List - Remix",
+      "images": [
+        {
+          "path": "pepsi/wireframe/remix1.png",
+          "width": 750,
+          "height": 1624
+        },
+        {
+          "path": "pepsi/wireframe/remix2.png",
+          "width": 750,
+          "height": 1624
+        },
+        {
+          "path": "pepsi/wireframe/remix3.png",
+          "width": 750,
+          "height": 1624
+        },
+        {
+          "path": "pepsi/wireframe/remix4.png",
+          "width": 750,
+          "height": 1624
+        },
+        {
+          "path": "pepsi/wireframe/remix5.png",
+          "width": 750,
+          "height": 1624
+        }
+      ]
+    }
+  ],
+  "next": {
+    "path": "/cms",
+    "title": "Course Management System",
+    "description": "Empowering students to plan, track, and master their learning journey."
+  }
+}

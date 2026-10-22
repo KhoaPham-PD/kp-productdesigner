@@ -1,0 +1,29 @@
+[data-project="nutifood"] .nuti-visual-gallery {
+    display: grid;
+    gap: 3rem;
+    width: 100%;
+    min-width: 0;
+}
+
+[data-project="nutifood"] .nuti-visual-group {
+    display: grid;
+    gap: 1.5rem;
+    min-width: 0;
+}
+
+[data-project="nutifood"] .nuti-visual-heading h3 {
+    font-size: 1.25rem;
+    font-weight: 500;
+    line-height: 1.4;
+}
+
+[data-project="nutifood"] .nuti-visual-heading p {
+    margin-top: 0.75rem;
+}
+
+[data-project="nutifood"] .nuti-visual-group img {
+    display: block;
+    width: 100%;
+    height: auto;
+    min-width: 0;
+}

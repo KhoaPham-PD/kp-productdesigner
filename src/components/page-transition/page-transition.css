@@ -1,0 +1,8 @@
+.page-transition-surface {
+    position: relative;
+    min-height: 100dvh;
+}
+
+.page-transition-surface[data-transitioning] {
+    pointer-events: none;
+}

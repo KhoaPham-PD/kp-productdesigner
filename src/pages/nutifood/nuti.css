@@ -1,0 +1,659 @@
+/* Lớp bọc chiếm toàn màn hình và tự quản lý cuộn độc lập */
+
+:where([data-project="nutifood"]).project-page-wrapper {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    overflow-y: auto !important;
+    overflow-x: hidden;
+    background-color: var(--background-page);
+    z-index: 99999;
+    /* Nằm đè lên toàn bộ trang chủ */
+    -webkit-overflow-scrolling: touch;
+    font-family: var(--font-family);
+}
+
+:where([data-project="nutifood"]) .project-container {
+    height: auto;
+}
+
+:where([data-project="nutifood"]) .project-header {
+    display: flex;
+    align-items: center;
+    color: var(--black-800);
+}
+
+:where([data-project="nutifood"]) .back-button {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    /* Thêm các thuộc tính này để tạo viền */
+    border: 1px solid var(--black-600);
+    /* Màu viền xám tối, hợp với background tối */
+    padding: 8px 20px;
+    /* Khoảng cách bên trong nút */
+    border-radius: 50px;
+    /* Bo tròn nút */
+    width: fit-content;
+    /* Chiều rộng vừa đủ theo nội dung */
+    transition: all 0.3s ease;
+}
+
+:where([data-project="nutifood"]) .back-button:hover {
+    background-color: #1a1a1a48;
+    /* Hiệu ứng hover nhẹ */
+    border-color: var(--black-700);
+    /* Viền sáng hơn khi hover */
+    opacity: 1;
+}
+
+:where([data-project="nutifood"]) .back-button .label {
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+:where([data-project="nutifood"]) .project-heading {
+    color: var(--black-800);
+}
+
+:where([data-project="nutifood"]) .project-tag {
+    display: inline-block;
+    border: none;
+    background: var(--grey-100);
+    margin-top: 1.25rem;
+    color: var(--black-600);
+}
+
+:where([data-project="nutifood"]) .content-section {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    align-items: flex-start;
+}
+
+:where([data-project="nutifood"]) .section-title {
+    margin-bottom: 0;
+}
+
+:where([data-project="nutifood"]) .content-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+:where([data-project="nutifood"]) .content-wrapper.reverse {
+    flex-direction: row-reverse;
+}
+
+:where([data-project="nutifood"]) .section-content {
+    flex: 1;
+    line-height: 1.5;
+    color: var(--grey-500);
+    font-size: 1rem;
+}
+
+:where([data-project="nutifood"]) .card-content {
+    flex: 1;
+    line-height: 1.5;
+    color: var(--white-900);
+    opacity: 0.6;
+    font-size: 1rem;
+    font-weight: 300;
+    padding-top: 1rem;
+}
+
+:where([data-project="nutifood"]) .content-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    width: 100%;
+    margin-bottom: 3.75rem;
+}
+
+:where([data-project="nutifood"]) .timeline-content-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    width: 100%;
+    margin-bottom: 3.75rem;
+}
+
+:where([data-project="nutifood"]) .content-list {
+    list-style: none;
+    padding-left: 0.5rem;
+    margin: 0;
+    color: var(--white-800);
+}
+
+:where([data-project="nutifood"]) .content-list li {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+:where([data-project="nutifood"]) .list-content {
+    flex: 1;
+    line-height: 1.5;
+    color: var(--white-900);
+    opacity: 0.6;
+    font-size: 1rem;
+    font-weight: 300;
+}
+
+/* Tạo hình chữ nhật thay thế bullet */
+
+:where([data-project="nutifood"]) .content-list li::before {
+    content: "";
+    flex-shrink: 0;
+    width: 8px;
+    height: 2px;
+    background-color: var(--yellow);
+}
+
+:where([data-project="nutifood"]) .timeline-content-grid .list-content::before {
+    width: 0.375rem;
+    height: 0.375rem;
+    border-radius: 50%;
+    background-color: var(--grey-500);
+}
+
+:where([data-project="nutifood"]) .list-paragraph {
+    margin: 0;
+}
+
+:where([data-project="nutifood"]) .estimate-content {
+    color: var(--white-900);
+    font-size: 1.125rem;
+    font-weight: 400;
+}
+
+:where([data-project="nutifood"]) .content-card {
+    line-height: 1.5;
+    background: var(--grey-100);
+}
+
+:where([data-project="nutifood"]) .content-card h4 {
+    color: var(--yellow);
+}
+
+:where([data-project="nutifood"]) :is(.content-grid, .timeline-content-grid) {
+    gap: 1rem;
+    overflow: hidden;
+}
+
+:where([data-project="nutifood"]) :is(.content-grid, .timeline-content-grid) .content-card {
+    background: var(--grey-100);
+    opacity: 1;
+}
+
+:where([data-project="nutifood"]) :is(.content-grid, .timeline-content-grid) .content-card {
+    border-radius: 2rem;
+}
+
+:where([data-project="nutifood"]) :is(.content-grid, .timeline-content-grid) h4 {
+    color: var(--black-800);
+}
+
+:where([data-project="nutifood"]) :is(.content-grid, .timeline-content-grid) :is(p, .content-list, .list-content) {
+    color: var(--black-700);
+    opacity: 1;
+}
+
+/* Responsive giữ nguyên */
+
+@media (max-width: 768px) {
+    :where([data-project="nutifood"]) .content-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Section chứa ảnh hero độc lập, không chia cột */
+
+:where([data-project="nutifood"]) .hero-image-section {
+    margin-bottom: 3.75rem;
+    width: 100%;
+    background: var(--grey-100);
+}
+
+:where([data-project="nutifood"]) .hero-image-section .section-image {
+    width: 100%;
+    margin-bottom: 0;
+}
+
+:where([data-project="nutifood"]) .hero-image-section .section-image img {
+    width: 100%;
+    border-radius: 12px;
+    display: block;
+    border-radius: 2rem;
+}
+
+:where([data-project="nutifood"]) .section-image {
+    flex: 1;
+    width: 100%;
+    margin-bottom: 3.75rem;
+    object-fit: cover;
+    display: block;
+    border-radius: 2rem;
+}
+
+:where([data-project="nutifood"]) .section-image-typo {
+    flex: 1;
+    width: 100%;
+    height: 60%;
+    margin-bottom: 2.5rem;
+    object-fit: cover;
+    display: block;
+}
+
+:where([data-project="nutifood"]) .section-image-typo img {
+    width: 100%;
+    height: auto;
+    border-radius: 0;
+    object-fit: cover;
+}
+
+:where([data-project="nutifood"]) .section-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+/*Srcollbar hidden*/
+
+/* For Chrome, Safari, và Opera */
+
+:where([data-project="nutifood"]).project-page-wrapper::-webkit-scrollbar {
+    display: none;
+}
+
+/* For Firefox */
+
+:where([data-project="nutifood"]).project-page-wrapper {
+    scrollbar-width: none;
+}
+
+/* For IE, Edge and other browser */
+
+:where([data-project="nutifood"]).project-page-wrapper {
+    -ms-overflow-style: none;
+}
+
+/* Visual Design - horizontal scroll gallery */
+
+:where([data-project="nutifood"]) .visual-gallery-section {
+    position: relative;
+    width: 100%;
+    height: auto;
+    overflow: hidden;
+    margin-bottom: 3.75rem;
+}
+
+:where([data-project="nutifood"]) .visual-gallery-track {
+    display: flex;
+    height: auto;
+    width: 100%;
+    will-change: transform;
+}
+
+:where([data-project="nutifood"]) .visual-gallery-slide {
+    flex: 0 0 100%;
+    width: 100%;
+    height: 100%;
+}
+
+:where([data-project="nutifood"]) .visual-gallery-slide img {
+    width: 100%;
+    object-fit: cover;
+    display: block;
+    border-radius: 12px;
+}
+
+/* Next Project Navigation Section */
+
+:where([data-project="nutifood"]) .next-project-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid var(--grey-300);
+    cursor: pointer;
+    text-decoration: none;
+    color: inherit;
+    transition: opacity 0.3s ease;
+}
+
+:where([data-project="nutifood"]) .next-project-section:hover {
+    opacity: 1;
+}
+
+:where([data-project="nutifood"]) .next-project-info {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+:where([data-project="nutifood"]) .next-project-description {
+    color: var(--black-700);
+}
+
+:where([data-project="nutifood"]) .next-project-label {
+    color: var(--black-800);
+    margin: 0;
+}
+
+:where([data-project="nutifood"]) .next-project-title {
+    color: var(--black-800);
+    margin: 0;
+}
+
+/* Icon mũi tên nghiêng 45 độ */
+
+/* Typography & Colors Section Design bám chuẩn khung 2 cột */
+
+:where([data-project="nutifood"]) .typo-colors-container {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    width: 100%;
+    margin-bottom: 3.75rem;
+}
+
+:where([data-project="nutifood"]) .typo-hero-box {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 0 2rem;
+}
+
+:where([data-project="nutifood"]) .typo-hero-box .watermark-text {
+    position: absolute;
+    right: 1rem;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 9rem;
+    font-weight: 700;
+    color: #dfe2dc;
+    line-height: 1;
+    user-select: none;
+    letter-spacing: -5px;
+}
+
+:where([data-project="nutifood"]) .typo-hero-box .top-label {
+    position: absolute;
+    top: 1.25rem;
+    left: 2rem;
+    font-size: 0.8rem;
+    color: var(--black-600);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+:where([data-project="nutifood"]) .typo-hero-box .top-label::before {
+    content: "";
+    display: inline-block;
+    width: 3px;
+    height: 12px;
+    background-color: #FF6B5C;
+}
+
+:where([data-project="nutifood"]) .typo-hero-box .page-number {
+    position: absolute;
+    top: 1.25rem;
+    right: 2rem;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--black-700);
+}
+
+:where([data-project="nutifood"]) .typo-hero-box .sample-aa {
+    font-size: 7rem;
+    font-weight: 700;
+    color: #dfe2dc;
+    line-height: 1;
+    margin: 0;
+    user-select: none;
+}
+
+:where([data-project="nutifood"]) .font-info-block {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+:where([data-project="nutifood"]) .font-name {
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: var(--black-800);
+    margin: 0;
+}
+
+:where([data-project="nutifood"]) .font-weights {
+    font-size: 1rem;
+    color: var(--black-700);
+    opacity: 0.7;
+    margin: 0;
+}
+
+:where([data-project="nutifood"]) .color-palette-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+    width: 100%;
+}
+
+:where([data-project="nutifood"]) .color-card {
+    height: 140px;
+    border-radius: 12px;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    box-sizing: border-box;
+    position: relative;
+}
+
+:where([data-project="nutifood"]) .color-card .color-name {
+    font-size: 1rem;
+    font-weight: 500;
+    margin: 0 0 2px 0;
+}
+
+:where([data-project="nutifood"]) .color-card .color-hex {
+    font-size: 0.875rem;
+    font-weight: 400;
+    opacity: 0.8;
+    margin: 0;
+}
+
+/* Biến màu sắc theo ảnh mẫu */
+
+:where([data-project="nutifood"]) .color-card.dartmount-green {
+    background: linear-gradient(180deg, #006E43 0%, #00a25f 100%);
+    color: var(--white-900);
+}
+
+:where([data-project="nutifood"]) .color-card.picton-blue {
+    background: linear-gradient(180deg, #83AFC4 0%, #b3d1df 100%);
+    color: var(--black-700);
+}
+
+:where([data-project="nutifood"]) .color-card.jonquil {
+    background: linear-gradient(180deg, #FFCD00 0%, #ffea41 100%);
+    color: var(--black-700);
+}
+
+:where([data-project="nutifood"]) .color-card.raisin-black {
+    background: linear-gradient(180deg, #231f20 0%, #574f4e 100%);
+    color: #ffffff;
+}
+
+/* Container bọc ảnh có thêm lớp gradient overlay đơn giản */
+
+:where([data-project="nutifood"]) .mockup-fade-container {
+    position: relative;
+    width: 100%;
+}
+
+:where([data-project="nutifood"]) .mockup-fade-container img {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    display: block;
+}
+
+/* Fade artwork into the shared page background. */
+
+:where([data-project="nutifood"]) .mockup-fade-container::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 40%;
+    background: linear-gradient(to bottom, transparent, var(--background-page));
+}
+
+:where([data-project="nutifood"]) .showcase-image-grid-five-columns {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    margin-bottom: 3.75rem;
+    gap: 1.5rem;
+    width: 100%;
+}
+
+:where([data-project="nutifood"]) .showcase-image-frame {
+    width: 100%;
+    border-radius: 16px;
+    overflow: hidden;
+    background-color: #ffffff;
+    /* Hiệu ứng đổ bóng mặc định: bóng mờ nhẹ, lan tỏa vừa phải */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease-in-out;
+}
+
+:where([data-project="nutifood"]) .showcase-image-frame:hover {
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.15);
+    transform: translateY(-4px);
+    /* Nhấc nhẹ khung ảnh lên khi hover */
+}
+
+:where([data-project="nutifood"]) .showcase-image-frame img {
+    width: 100%;
+    /* Ép chiều rộng vừa đúng bằng khung chứa */
+    height: auto;
+    /* Giữ nguyên tỉ lệ gốc của ảnh */
+    display: block;
+    /* Loại bỏ khoảng trắng thừa dưới chân ảnh */
+    object-fit: cover;
+}
+
+/* Responsive cho các màn hình nhỏ hơn nếu cần */
+
+@media (max-width: 1200px) {
+    :where([data-project="nutifood"]) .showcase-image-grid-five-columns {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    :where([data-project="nutifood"]) .showcase-image-grid-five-columns {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Khung chứa cho lưới 5 cột full màn hình */
+
+:where([data-project="nutifood"]) .showcase-fullscreen-wrapper {
+    width: 100vw;
+    margin-left: calc(-50vw + 50%);
+    background-color: #eeeee;
+    box-sizing: border-box;
+    margin-bottom: 3.75rem;
+}
+
+:where([data-project="nutifood"]) .showcase-grid-section {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 8%;
+    box-sizing: border-box;
+}
+
+:where([data-project="nutifood"]) .showcase-image-grid-five-columns {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 1.5rem;
+    width: 100%;
+}
+
+:where([data-project="nutifood"]) .showcase-image-frame {
+    width: 100%;
+    border-radius: 16px;
+    overflow: hidden;
+    background-color: #ffffff;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease-in-out;
+}
+
+:where([data-project="nutifood"]) .showcase-image-frame:hover {
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.15);
+    transform: translateY(-4px);
+}
+
+:where([data-project="nutifood"]) .showcase-image-frame img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+    transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+:where([data-project="nutifood"]) .showcase-image-frame:hover img {
+    transform: scale(1.05);
+}
+
+/* Responsive */
+
+@media (max-width: 1200px) {
+    :where([data-project="nutifood"]) .showcase-image-grid-five-columns {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    :where([data-project="nutifood"]) .showcase-image-grid-five-columns {
+        grid-template-columns: 1fr;
+    }
+    :where([data-project="nutifood"]) .contact-section {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 2rem;
+        padding: 3rem 5%;
+    }
+    :where([data-project="nutifood"]) .contact-links {
+        flex-direction: column;
+        gap: 1rem;
+        align-items: flex-start;
+    }
+}
+
+/* Adapt the legacy sibling sections and artwork to the shared CMS layout. */
+
+[data-project="nutifood"] .project-details > :is(.content-grid, .timeline-content-grid, .section-image, .project-gallery),
+[data-project="nutifood"] .typo-colors-container {
+    margin-bottom: var(--project-section-gap);
+}
+
+[data-project="nutifood"] .content-card > h4 + .content-list {
+    margin-top: 1rem;
+}
+
+@media (max-width: 48rem) {
+    [data-project="nutifood"] .color-palette-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}

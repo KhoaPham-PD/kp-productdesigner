@@ -1,0 +1,91 @@
+/* Keep contact text visible without scroll reveals or clipped text copies. */
+
+.project-footer {
+    --footer-gutter: var(--page-gutter);
+    width: 100%;
+    margin: 2rem 0 0;
+    background: var(--background-page);
+    color: var(--black-900);
+    font-family: var(--font-family);
+}
+
+.project-footer .project-footer__container {
+    box-sizing: border-box;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 3rem var(--footer-gutter);
+}
+
+.project-footer .project-footer__title {
+    margin: 0;
+    color: var(--black-900);
+    font-family: inherit;
+    font-size: 2rem;
+    font-weight: 500;
+    line-height: 1.25;
+    letter-spacing: -0.015em;
+}
+
+.project-footer .project-footer__links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1.5rem;
+    min-width: 0;
+    max-width: 100%;
+}
+
+.project-footer .project-footer__link {
+    display: inline-block;
+    max-width: 100%;
+    color: var(--black-900);
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: 300;
+    line-height: 1.5;
+    letter-spacing: normal;
+    overflow-wrap: anywhere;
+    text-decoration: underline;
+    text-decoration-color: transparent;
+    text-underline-offset: 0.25em;
+    transition: text-decoration-color 0.2s ease;
+}
+
+.project-footer .project-footer__link:is(:hover, :focus-visible) {
+    text-decoration-color: currentColor;
+}
+
+.project-footer .project-footer__link:focus-visible {
+    outline: 2px solid var(--yellow);
+    outline-offset: 4px;
+    border-radius: 2px;
+}
+
+@media (max-width: 75rem) {
+    .project-footer {
+        --footer-gutter: var(--page-gutter);
+    }
+}
+
+@media (max-width: 48rem) {
+    .project-footer .project-footer__container,
+  .project-footer .project-footer__links {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .project-footer .project-footer__links {
+        gap: 1rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .project-footer .project-footer__link {
+        transition: none;
+    }
+}

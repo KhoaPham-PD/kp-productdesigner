@@ -1,0 +1,57 @@
+[data-project="cms"] .cms-visual-gallery {
+    display: grid;
+    gap: 3rem;
+    width: 100%;
+    min-width: 0;
+    container-type: inline-size;
+}
+
+[data-project="cms"] .cms-visual-group {
+    display: grid;
+    gap: 1.5rem;
+    min-width: 0;
+}
+
+[data-project="cms"] .cms-visual-heading {
+    display: flex;
+    align-items: baseline;
+    gap: 1rem;
+}
+
+[data-project="cms"] .cms-visual-heading h3 {
+    font-size: 1.25rem;
+    font-weight: 500;
+    line-height: 1.4;
+}
+
+[data-project="cms"] .cms-visual-heading p {
+    margin-top: 0.75rem;
+}
+
+[data-project="cms"] .cms-visual-screens {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    align-items: start;
+    gap: 1.5rem 1rem;
+    min-width: 0;
+}
+
+[data-project="cms"] .cms-visual-screens img {
+    display: block;
+    width: 100%;
+    height: auto;
+    min-width: 0;
+}
+
+@container (min-width: 900px) {
+    [data-project="cms"] .cms-visual-screens {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+}
+
+@container (max-width: 560px) {
+    [data-project="cms"] .cms-visual-screens {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1rem 0.75rem;
+    }
+}
