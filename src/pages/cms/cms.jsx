@@ -8,7 +8,7 @@ import "../project-columns.css";
 import ProjectLayout from "../../components/project/ProjectLayout";
 import { useRef } from "react";
 import { Link } from "react-router-dom";
-import useProjectReveal from "../../hooks/useProjectReveal";
+import useProjectScrollReset from "../../hooks/useProjectScrollReset";
 import content from "./cms-content.json";
 import SurveyChart from "./SurveyChart";
 import VisualDesignGallery from "./VisualDesignGallery";
@@ -48,7 +48,7 @@ function ImageBoard({ name, alt, dark = false }) {
 
 export default function Cms() {
   const pageRef = useRef(null);
-  useProjectReveal(pageRef, { scroller: "page", resetScroll: true });
+  useProjectScrollReset(pageRef, { scroller: "page" });
 
   const summary = (
     <>

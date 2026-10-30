@@ -4,13 +4,13 @@ import "../project-columns.css";
 import ProjectLayout from "../../components/project/ProjectLayout";
 import { useRef } from "react";
 import CaseStudyLink from "./CaseStudyLink";
-import useProjectReveal from "../../hooks/useProjectReveal";
+import useProjectScrollReset from "../../hooks/useProjectScrollReset";
 import "./medigo.css";
 import "../project-layout.css";
 
 export default function Medigo() {
   const pageRef = useRef(null);
-  useProjectReveal(pageRef, { scroller: "page", resetScroll: true });
+  useProjectScrollReset(pageRef, { scroller: "page" });
 
   const summary = (
     <>

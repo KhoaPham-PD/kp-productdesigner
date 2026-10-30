@@ -11,7 +11,7 @@
 - `src/pages/project-columns.css`: bố cục hiện tại và các điều chỉnh chung cho trang
   chi tiết. Giữ selector và thứ tự CSS khi thay đổi để tránh tác động cascade.
 - CSS từng trang: hình ảnh, bảng màu, biểu đồ và gallery riêng của dự án.
-- `useProjectReveal`: hiệu ứng intro và section, đọc thuộc tính `data-reveal`.
+- `useProjectScrollReset`: đưa trang dự án về đầu trang, không chạy hiệu ứng xuất hiện.
 
 ## Thông số hiện tại
 
@@ -46,7 +46,7 @@ chung chỉ để rút ngắn import vì thứ tự stylesheet có ảnh hưởn
 
 ```jsx
 const pageRef = useRef(null);
-useProjectReveal(pageRef, { scroller: 'page', resetScroll: true });
+useProjectScrollReset(pageRef, { scroller: 'page' });
 
 return (
   <ProjectLayout

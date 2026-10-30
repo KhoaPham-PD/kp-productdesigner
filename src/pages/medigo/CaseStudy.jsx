@@ -2,13 +2,13 @@ import "../project-columns.css";
 import { projectThumbnails } from "../../data/project-thumbnails";
 import { useRef } from "react";
 import ProjectLayout from "../../components/project/ProjectLayout";
-import useProjectReveal from "../../hooks/useProjectReveal";
+import useProjectScrollReset from "../../hooks/useProjectScrollReset";
 import "../project-layout.css";
 import "./case-study.css";
 
 export default function CaseStudy({ slug, title, thumbnail = projectThumbnails[`/${slug}`] ?? projectThumbnails['/medigo'], children }) {
   const pageRef = useRef(null);
-  useProjectReveal(pageRef, { scroller: "page", resetScroll: true });
+  useProjectScrollReset(pageRef, { scroller: "page" });
 
   const summary = (
     <>

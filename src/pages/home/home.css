@@ -20,12 +20,8 @@
     --rail-inset: clamp(0.75rem, 1.5vw, 1.5rem);
     --menu-left: max(4px, calc(var(--rail-inset) - 8px));
     --menu-top: calc(var(--rail-inset) - 8px + 1rem * var(--size-scale));
-    --section-sticky-top: max(5.5rem, var(--page-padding-top));
-    position: fixed;
-    inset: 0;
-    height: 100dvh;
-    overflow: hidden;
-    overscroll-behavior: none;
+    position: relative;
+    min-height: 100dvh;
     touch-action: pan-y pinch-zoom;
     font-family: var(--font-family);
     color: var(--black-900);
@@ -70,9 +66,7 @@
 }
 
 .portfolio-sticky {
-    height: 100%;
     display: flex;
-    overflow: hidden;
 }
 
 .portfolio-rail {
@@ -87,7 +81,7 @@
     justify-content: flex-start;
     align-self: flex-start;
     padding: 0;
-    position: absolute;
+    position: fixed;
     top: var(--menu-top);
     left: var(--menu-left);
     z-index: 3;
@@ -135,9 +129,6 @@
 .portfolio-viewport {
     flex: 1;
     min-width: 0;
-    overflow-x: hidden;
-    overflow-y: auto;
-    overscroll-behavior-y: contain;
     position: relative;
 }
 
@@ -176,15 +167,20 @@
 }
 
 .portfolio-intro {
-    background: #fff8e7;
+    background: #fafaf8;
 }
 
 .portfolio-about {
-    background: #edf3ff;
+    background: #f5f5f0;
+}
+
+.portfolio-panel.portfolio-about {
+    padding: 5rem;
 }
 
 .portfolio-journey {
-    background: #edf7ef;
+    background: #181818;
+    color: #F7F9FC;
 }
 
 .portfolio-hero-body {
@@ -196,10 +192,12 @@
 /* #portfolio-title: edit the rem value here for the main desktop title. */
 
 .portfolio-heading h1 {
+    font-family: 'Switzer', sans-serif;
     font-size: calc(18rem * var(--size-scale));
     font-weight: 700;
     line-height: .895;
     padding-top: calc(0.625rem * var(--size-scale));
+    white-space: nowrap;
 }
 
 .portfolio-heading > p {
@@ -210,6 +208,28 @@
     white-space: nowrap;
 }
 
+.portfolio-name-mask,
+.portfolio-name-line {
+    display: block;
+    white-space: nowrap;
+}
+
+.portfolio-name-mask,
+.portfolio-inline-mask,
+.portfolio-masked-line-mask {
+    overflow: clip;
+    overflow-clip-margin: 0.12em;
+}
+
+.portfolio-inline-mask {
+    display: block;
+}
+
+.portfolio-inline-line {
+    display: flex;
+    align-items: center;
+}
+
 .portfolio-intro-copy {
     padding-top: calc(5rem * var(--size-scale));
     display: flex;
@@ -217,7 +237,7 @@
     align-items: center;
     padding-inline: 2.5rem;
     min-width: 0;
-    gap: calc(5.5625rem * var(--size-scale));
+    gap: calc(4rem * var(--size-scale));
 }
 
 .portfolio-intro-copy > p, .portfolio-bio {
@@ -257,10 +277,15 @@
     flex-shrink: 0;
 }
 
+.portfolio-intro > .portfolio-footer {
+    border-top: 1px solid #e2e2df;
+    padding-top: 1.5rem;
+}
+
 .portfolio-contact {
     display: flex;
     gap: calc(6.25rem * var(--size-scale));
-    font-size: calc(1.25rem * var(--size-scale));
+    font-size: 1.125rem;
     font-weight: 300;
     white-space: nowrap;
 }
@@ -273,7 +298,8 @@
 }
 
 .portfolio-next {
-    font-size: calc(1.25rem * var(--size-scale)) !important;
+    font-size: 1.125rem;
+    font-weight: 300;
 }
 
 .portfolio-icon {
@@ -329,17 +355,17 @@
 }
 
 .portfolio-journey .portfolio-jobs {
-    padding: 0 clamp(1rem, 4vw, 5rem) 0 0;
+    padding: 0;
     font-size: 1.5rem;
     display: grid;
     grid-template-columns: max-content minmax(0, 1fr);
-    column-gap: 7.5rem;
+    column-gap: 17.5rem;
 }
 
 .portfolio-journey .portfolio-job {
     grid-column: 1 / -1;
     grid-template-columns: subgrid;
-    column-gap: 7.5rem;
+    column-gap: 17.5rem;
     align-items: start;
     padding: 1.5rem 0;
     border-bottom: 0;
@@ -353,16 +379,16 @@
 
 .portfolio-job-meta {
     display: flex;
-    flex-direction: row;
-    align-items: baseline;
-    gap: 1.5rem;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
     min-width: 0;
 }
 
 .portfolio-journey .portfolio-job-meta > p {
     font-size: 1.5rem;
     font-weight: 300;
-    color: #060510;
+    color: #929292;
     min-height: 0;
     text-align: left;
     line-height: 1.5;
@@ -536,6 +562,14 @@
     opacity: 1;
 }
 
+.portfolio-job-project-link:is(:hover, :focus-visible) .portfolio-project::before {
+    opacity: 1;
+}
+
+.portfolio-job-project-link:is(:hover, :focus-visible) .portfolio-project::after {
+    transform: scale(1.04);
+}
+
 .portfolio-project:is(:hover, :focus-visible)::after {
     transform: scale(1.04);
 }
@@ -600,7 +634,7 @@
 }
 
 .portfolio-navigation {
-    position: absolute;
+    position: fixed;
     z-index: 4;
     inset: 0;
     padding-top: calc(7.5rem * var(--size-scale));
@@ -609,17 +643,13 @@
     color: var(--black-900);
     touch-action: pan-y;
     overscroll-behavior: contain;
-    clip-path: inset(0 0 100% 0);
     visibility: hidden;
     pointer-events: none;
-    transition: clip-path 950ms cubic-bezier(.4, 0, .2, 1), visibility 0s linear 950ms;
 }
 
 .portfolio-home--menu-open .portfolio-navigation {
-    clip-path: inset(0 0 0 0);
     visibility: visible;
     pointer-events: auto;
-    transition-delay: 0s;
 }
 
 .portfolio-menu-links {
@@ -656,18 +686,7 @@
     .portfolio-menu-links:has(.portfolio-menu-link:hover) .portfolio-menu-link:not(:hover) {
         opacity: 0.2;
     }
-    .portfolio-menu-link:hover :is(.portfolio-menu-number, .portfolio-menu-label) {
-        background-image: linear-gradient(90deg, var(--black-900) 0%, var(--black-900) 35%, var(--grey-300) 65%, var(--grey-300) 100%);
-        background-size: 300% 100%;
-        background-position: 0% 0;
-        background-clip: text;
-        -webkit-background-clip: text;
-        color: transparent;
-        animation: portfolio-menu-clarify 950ms cubic-bezier(.22, 1, .36, 1) both;
-    }
-    .portfolio-menu-link:hover .portfolio-menu-label::after {
-        background: var(--black-900);
-    }
+
 }
 
 .portfolio-menu-number {
@@ -790,10 +809,6 @@
     .portfolio-contact {
         flex-wrap: wrap;
         gap: 0.5rem 1.25rem;
-        font-size: 0.75rem;
-    }
-    .portfolio-next {
-        font-size: 0.9375rem !important;
     }
     .portfolio-about-body, .portfolio-journey-body {
         gap: 1.75rem;
@@ -910,19 +925,13 @@
     }
 }
 
-.portfolio-home--menu-instant-close .portfolio-navigation,
-.portfolio-home--menu-instant-close .portfolio-rail,
-.portfolio-home--menu-instant-close .portfolio-menu-button > .portfolio-icon {
-    transition: none;
-}
-
 /* Underlines stay attached to labels; icons animate independently. */
 
 .portfolio-contact a, .portfolio-explore-label, .portfolio-menu-label {
     position: relative;
 }
 
-.portfolio-contact a::after, .portfolio-explore-label::after, .portfolio-menu-label::after {
+.portfolio-explore-label::after {
     content: '';
     position: absolute;
     height: 0.0625rem;
@@ -935,27 +944,6 @@
     transition: transform 300ms ease, opacity 300ms ease;
 }
 
-.portfolio-menu-label::after {
-    left: 0;
-    right: 0;
-    bottom: 0;
-    transition-duration: 600ms, 300ms;
-}
-
-.portfolio-menu-link:is(:active, :focus) .portfolio-menu-label::after {
-    transform: scaleX(0);
-    opacity: 0;
-}
-
-.portfolio-menu-link[aria-current="page"] .portfolio-menu-label::after {
-    height: 0.0625rem;
-    bottom: 0;
-    background: currentColor;
-    transform: scaleX(1);
-    opacity: 1;
-}
-
-.portfolio-contact a:is(:hover, :focus-visible)::after,
 .portfolio-explore:is(:hover, :focus-visible) .portfolio-explore-label::after {
     transform: scaleX(1);
 }
@@ -974,27 +962,13 @@
     }
 }
 
-@media (max-width: 43.75rem) {
-    .portfolio-menu-label::after {
-        left: 0;
-        right: 0;
-    }
-}
-
 @media (prefers-reduced-motion: reduce) {
-    .portfolio-contact a::after, .portfolio-explore-label::after,
-  .portfolio-menu-label::after, .portfolio-explore .portfolio-icon {
+    .portfolio-explore-label::after, .portfolio-explore .portfolio-icon {
         transition: none;
     }
     .portfolio-explore:is(:hover, :focus-visible) .portfolio-icon {
         transform: none;
     }
-}
-
-/* Bleed beyond the line box preserves accents and descenders during reveals. */
-
-.portfolio-reveal-line-mask {
-    overflow-clip-margin: 0.18em;
 }
 
 @font-face {
@@ -1032,22 +1006,7 @@
     transform-origin: center bottom;
 }
 
-@keyframes portfolio-menu-clarify {
-    from {
-        background-position: 100% 0;
-    }
-    to {
-        background-position: 0% 0;
-    }
-}
-
-@media (prefers-reduced-motion: reduce) {
-    .portfolio-menu-link:hover :is(.portfolio-menu-number, .portfolio-menu-label) {
-        animation: none;
-    }
-}
-
-/* Keep every company's project titles visible. */
+/* Project cards stay visible within each company's timeline. */
 
 .portfolio-job-projects {
     grid-column: 2;
@@ -1055,48 +1014,65 @@
 
 .portfolio-job-projects-inner {
     min-height: 0;
-    overflow: hidden;
+    padding: 0;
 }
 
 .portfolio-job-projects ul {
     list-style: none;
     margin: 0;
     padding: 0;
-    display: flex;
-    flex-direction: column;
-    gap: 0;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 2rem 1.25rem;
+    align-items: start;
 }
 
 .portfolio-job-projects li {
+    width: 100%;
     min-width: 0;
-}
-
-.portfolio-job-projects li + li {
-    border-top: 1px solid color-mix(in srgb, var(--grey-400) 35%, transparent);
 }
 
 .portfolio-job-projects .portfolio-job-project {
     width: 100%;
-    border: 0;
-    height: auto;
+    height: clamp(10rem, 15vw, 15rem);
     min-height: 0;
-    padding: 1rem;
+    border: 0;
+    border-radius: 0;
+    padding: 0;
+    gap: 0;
+    background: var(--background-page);
+}
+
+.portfolio-job-projects li:nth-child(odd) .portfolio-job-project {
+    height: clamp(14rem, 21vw, 21rem);
+}
+
+.portfolio-job-project-link {
     display: flex;
-    flex-direction: row;
-    align-items: flex-start;
-    gap: 1rem;
-    background: none;
+    width: 100%;
+    min-width: 0;
+    flex-direction: column;
+    gap: 0.875rem;
 }
 
-.portfolio-job-projects .portfolio-job-project:is(:hover, :focus-visible) {
-    color: inherit;
+.portfolio-job-project-link:focus-visible {
+    outline: 2px solid #F7F9FC;
+    outline-offset: 3px;
 }
 
+.portfolio-job-project-link .portfolio-project-title h3 {
+    font-size: calc(1.125rem * var(--size-scale));
+    line-height: 1.4;
+    font-weight: 300;
+    overflow-wrap: anywhere;
+    color: var(--grey-50);
+    text-shadow: none;
+}
 
-
-.portfolio-job-project::before,
-.portfolio-job-project::after {
-    display: none;
+@media (prefers-reduced-motion: reduce) {
+    .portfolio-job-project-link:is(:hover, :focus-visible) .portfolio-project::after {
+        transform: none;
+    }
 }
 
 .portfolio-journey-body {
@@ -1112,34 +1088,6 @@
 .portfolio-job {
     width: 100%;
     min-width: 0;
-}
-
-.portfolio-job-project > h3 {
-    flex: 1;
-    min-width: 0;
-    font-size: 2.25rem;
-    line-height: 1.4;
-    font-weight: 400;
-    overflow-wrap: anywhere;
-}
-
-@media (min-width: 64.0625rem) {
-    .portfolio-job-project > h3 {
-        white-space: nowrap;
-    }
-}
-
-.portfolio-job-project-arrow {
-    width: 28px;
-    height: 28px;
-    margin-left: auto;
-    margin-right: 0.75rem;
-    align-self: center;
-    transition: transform 250ms ease;
-}
-
-.portfolio-job-project:is(:hover, :focus-visible) > .portfolio-job-project-arrow {
-    transform: translate(6px, -6px);
 }
 
 .portfolio-project-preview {
@@ -1175,13 +1123,15 @@
     }
 }
 
-@media (prefers-reduced-motion: reduce) {
-    .portfolio-job-project-arrow {
-        transition: none;
+@media (max-width: 64rem) {
+    .portfolio-job-projects ul {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
+}
 
-    .portfolio-job-project:is(:hover, :focus-visible) > .portfolio-job-project-arrow {
-        transform: none;
+@media (max-width: 35rem) {
+    .portfolio-job-projects ul {
+        grid-template-columns: minmax(0, 1fr);
     }
 }
 
@@ -1210,54 +1160,16 @@
     flex-shrink: 0;
 }
 
-/* Keep the reading anchors still while their companion content scrolls. */
 @media (min-width: 64.0625rem) and (min-height: 40rem) {
     .portfolio-hero-body {
         flex: 1;
         align-items: start;
-    }
-
-    .portfolio-heading,
-    .portfolio-about-copy {
-        position: sticky;
-        top: var(--section-sticky-top);
-        align-self: start;
-    }
-
-    .portfolio-journey-body > h2 {
-        position: sticky;
-        top: var(--section-sticky-top);
-        z-index: 2;
-        padding-bottom: 1rem;
-        background: #edf7ef;
-    }
-
-    .portfolio-journey-body > h2::before {
-        content: '';
-        position: absolute;
-        bottom: 100%;
-        left: 0;
-        width: 100%;
-        height: var(--section-sticky-top);
-        background: inherit;
-        pointer-events: none;
-    }
-
-    .portfolio-job-meta {
-        position: sticky;
-        top: calc(var(--section-sticky-top) + (10rem * var(--size-scale)) + 1rem);
-        align-self: start;
     }
 }
 
 @media (max-width: 48rem) {
     .portfolio-journey .portfolio-jobs {
         grid-template-columns: minmax(0, 1fr);
-    }
-
-    .portfolio-job-meta {
-        flex-wrap: wrap;
-        gap: 0.5rem 1.5rem;
     }
 
     .portfolio-journey .portfolio-job {
@@ -1272,6 +1184,119 @@
 
 @media (max-width: 64rem) {
     .portfolio-jobs {
-        padding-right: 1.5rem;
+        padding-right: 0;
     }
+}
+
+/* Chroma spotlight affects images only; captions keep their normal appearance. */
+.portfolio-journey.has-project-chroma .portfolio-job-project::after {
+    filter: grayscale(1) brightness(0.88);
+    transform: none;
+    transition: none;
+}
+
+.portfolio-journey.has-project-chroma .portfolio-job-project::before {
+    background: var(--project-image) center / cover no-repeat;
+    opacity: var(--chroma-power, 0);
+    mask-image: radial-gradient(circle 320px at var(--chroma-x, -9999px) var(--chroma-y, -9999px), #000 15%, rgb(0 0 0 / 85%) 40%, transparent 100%);
+    -webkit-mask-image: radial-gradient(circle 320px at var(--chroma-x, -9999px) var(--chroma-y, -9999px), #000 15%, rgb(0 0 0 / 85%) 40%, transparent 100%);
+    transition: none;
+}
+
+.has-project-chroma .portfolio-job-project-link:focus-visible .portfolio-job-project::before {
+    opacity: 1;
+    mask-image: none;
+    -webkit-mask-image: none;
+}
+
+/* Contact hover: two 3D glyph faces, independent of the line entrance mask. */
+.portfolio-contact-mask {
+    display: block;
+    overflow: clip;
+    overflow-clip-margin: 0.12em;
+}
+.portfolio-contact-line {
+    display: block;
+    white-space: nowrap;
+}
+.contact-flip-char {
+    display: inline-block;
+    position: relative;
+    perspective: 500px;
+    line-height: inherit;
+    vertical-align: top;
+}
+.contact-flip-depth,
+.contact-flip-rotor {
+    display: block;
+    position: relative;
+    transform-style: preserve-3d;
+}
+.contact-flip-depth {
+    transform: translateZ(-0.5lh);
+}
+.contact-flip-front,
+.contact-flip-top {
+    display: block;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+}
+.contact-flip-front {
+    transform: translateZ(0.5lh);
+}
+.contact-flip-top {
+    position: absolute;
+    inset: 0;
+    transform: rotateX(-90deg) translateZ(0.5lh);
+}
+@media (prefers-reduced-motion: reduce) {
+    .contact-flip-depth,
+    .contact-flip-rotor,
+    .contact-flip-front {
+        transform: none;
+    }
+    .contact-flip-top {
+        display: none;
+    }
+}
+
+.portfolio-job-projects .portfolio-job-project {
+    contain: paint;
+}
+
+.portfolio-navigation {
+    overflow-x: clip;
+}
+.portfolio-navigation[data-menu-animating] .portfolio-menu-link {
+    will-change: transform, opacity;
+}
+
+/* Menu icon morph: stable geometry with an interruptible CSS transition. */
+.portfolio-menu-morph path {
+    transition: transform 350ms cubic-bezier(.22, 1, .36, 1), opacity 200ms ease;
+}
+.menu-morph-top { transform-origin: 12px 6px; }
+.menu-morph-middle { transform-origin: 12px 12px; }
+.menu-morph-bottom { transform-origin: 12px 18px; }
+.portfolio-menu-morph[data-open="true"] .menu-morph-top {
+    transform: translateY(6px) rotate(45deg);
+}
+.portfolio-menu-morph[data-open="true"] .menu-morph-middle {
+    opacity: 0;
+    transform: scaleX(0);
+}
+.portfolio-menu-morph[data-open="true"] .menu-morph-bottom {
+    transform: translateY(-6px) rotate(-45deg);
+}
+@media (prefers-reduced-motion: reduce) {
+    .portfolio-menu-morph path { transition: none; }
+}
+
+.portfolio-career-heading-mask {
+    display: block;
+    overflow: clip;
+    overflow-clip-margin: 0.12em;
+}
+.portfolio-career-heading-line {
+    display: block;
 }

@@ -1,22 +1,18 @@
-import { lazy, Suspense } from 'react';
 import { Routes, Route } from "react-router-dom"; // Bỏ BrowserRouter
 import Home from "../pages/home/home";
-import PageTransition from "../components/page-transition/PageTransition";
-const Nutifood = lazy(() => import("../pages/nutifood/nuti"));
-const Nobiware = lazy(() => import("../pages/nobiware/nobiware"));
-const SolidChart = lazy(() => import("../pages/solidchart/solidchart"));
-const Medigo = lazy(() => import("../pages/medigo/medigo"));
-const Otp = lazy(() => import("../pages/otp/otp"));
-const Doctor = lazy(() => import("../pages/doctor/doctor"));
-const Tipping = lazy(() => import("../pages/tipping/tipping"));
-const Cms = lazy(() => import("../pages/cms/cms"));
-const Pepsi = lazy(() => import("../pages/pepsi/pepsi"));
-const LacLocVang = lazy(() => import("../pages/laclocvang/laclocvang"));
+import Nutifood from "../pages/nutifood/nuti";
+import Nobiware from "../pages/nobiware/nobiware";
+import SolidChart from "../pages/solidchart/solidchart";
+import Medigo from "../pages/medigo/medigo";
+import Otp from "../pages/otp/otp";
+import Doctor from "../pages/doctor/doctor";
+import Tipping from "../pages/tipping/tipping";
+import Cms from "../pages/cms/cms";
+import Pepsi from "../pages/pepsi/pepsi";
+import LacLocVang from "../pages/laclocvang/laclocvang";
 
 function AppRouter() {
   return (
-    <PageTransition>
-    <Suspense fallback={null}>
     <Routes>
       <Route path="/" element={<Home />} />
       <Route path="/nuti" element={<Nutifood />} />
@@ -30,8 +26,6 @@ function AppRouter() {
       <Route path="/pepsi" element={<Pepsi />} />
       <Route path="/laclocvang" element={<LacLocVang />} />
     </Routes>
-    </Suspense>
-    </PageTransition>
   );
 }
 

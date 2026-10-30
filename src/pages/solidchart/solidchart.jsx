@@ -3,12 +3,12 @@ import { useRef } from 'react';
 import ProjectLayout from '../../components/project/ProjectLayout';
 import ProjectSection from '../../components/project/ProjectSection';
 import { projectThumbnails } from '../../data/project-thumbnails';
-import useProjectReveal from '../../hooks/useProjectReveal';
+import useProjectScrollReset from '../../hooks/useProjectScrollReset';
 import '../project-layout.css';
 
 export default function SolidChart() {
   const pageRef = useRef(null);
-  useProjectReveal(pageRef, { scroller: 'page', resetScroll: true });
+  useProjectScrollReset(pageRef, { scroller: 'page' });
 
   const summary = (
     <>

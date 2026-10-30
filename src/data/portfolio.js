@@ -1,4 +1,5 @@
 import { projectThumbnails } from './project-thumbnails';
+import { homeThumbnails } from './home-thumbnails';
 import { medigoCaseStudies } from "./medigo-case-studies";
 
 export const pages = ['Home', 'About Me', 'Career Journey'];
@@ -51,7 +52,7 @@ export const projects = [
 export const careerProjects = [
   ...projects
     .filter(([company]) => company !== 'Medigo Software')
-    .map(([company, title, path, banner]) => [company, title, path, projectThumbnails[path] ?? banner]),
-  ...medigoCaseStudies.map(({ title, href }) => ['Medigo Software', title, href, projectThumbnails[href]]),
-  ['Nobiware', 'SolidChart', '/solidchart', projectThumbnails['/solidchart']],
+    .map(([company, title, path, banner]) => [company, title, path, homeThumbnails[path] ?? banner]),
+  ...medigoCaseStudies.map(({ title, href }) => ['Medigo Software', title, href, homeThumbnails[href]]),
+  ['Nobiware', 'SolidChart', '/solidchart', homeThumbnails['/solidchart']],
 ];

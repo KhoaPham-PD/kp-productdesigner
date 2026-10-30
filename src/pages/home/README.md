@@ -1,31 +1,63 @@
 # Home
 
-`home.jsx` owns section/menu state and stable refs. Home uses continuous vertical
-scrolling with GSAP easing for desktop wheel input. Wheel targets accumulate while
-moving forward; a reversal responds from the current visible position. Touch,
-keyboard, scrollbar dragging, and reduced motion retain native scrolling.
+Home uses native document scrolling. `useHomeNavigation` updates the active menu
+section, jumps to menu destinations, and restores the Career Journey deep link.
+There are no page transitions, scroll snapping, or sticky content headings.
 
-On wide screens, headings and job metadata use CSS sticky positioning while their
-companion content scrolls. The final Career Journey section grows to fit all jobs.
-`useHomeNavigation` owns wheel cleanup, resize measurements, menu state updates,
-and the Career Journey deep link. Menu opening interrupts pending momentum.
+## Motion ownership and timing
 
-`useHomePanelReveals` uses a viewport-rooted IntersectionObserver: headings reveal
-word by word, project links rise 14px and fade in, and job metadata fades in. Each
-element runs once on entering the visible area; reduced motion shows everything
-immediately. SplitText masks are reverted after animation and keyboard focus
-reveals pending content.
-Home opens directly without a splash screen or session-based loader.
+| Content | Owner | Trigger | Motion |
+| --- | --- | --- | --- |
+| Hero / About text | `useHomeLineReveal` | Each line, 35% visible above the bottom 10% inset | Line mask + fade, 0.9s, 0.1s line stagger |
+| Career Journey heading | `useCareerRowReveal` | The actual heading enters the viewport | Fixed line mask + fade, 0.9s |
+| Date / divider / company / project cards | `useCareerRowReveal` | Each company row enters the viewport, after 65% of the heading animation | One shared 24px rise/fade, 0.75s, no stagger |
+| Contact / scroll to explore | `useFooterReveal` | Controls enter the full viewport | Fixed mask + fade, 0.85s |
+| Menu overlay | `useMenuTransition` | Menu state | Interruptible enter/open-pause/exit timeline |
+| Contact / menu labels | `ContactFlipLink` | Hover or focus | 3D glyph flip, 0.3s with 15ms stagger |
+| Menu icon | `MenuToggleIcon` | Menu state | Three SVG strokes morph to X, 0.35s |
+| Project image color | `useProjectChroma` | Pointer | 320px soft color spotlight |
 
-`CareerProjectPreview.jsx` provides the floating image hover interaction inspired by
-[Lightswind Image Reveal](https://lightswind.com/components/image-reveal). It uses
-GSAP, a shared image frame, and a body portal to avoid clipping by the list. Every
-preview uses the same responsive 4:3 frame (up to 350 × 262.5px), follows the pointer,
-and hides on leave, scroll, Escape, or blur. Images come from `careerProjects`.
-Keyboard focus can reveal the preview; touch devices retain ordinary project links.
-Reduced motion disables the animated entrance and pointer easing.
+The Career heading is not triggered by the section's blank top padding. It uses
+React-owned markup rather than SplitText, so fonts and wrapping cannot be changed
+by splitting/reverting the title. The company rows wait for the title's first
+585ms before starting; their date, company, images, and captions start together.
+Later rows still wait for their own viewport entry. Jumping below the heading
+releases visible rows immediately rather than imposing an artificial delay.
 
-`PortfolioIcon.jsx` maps Home icons to named imports from `lucide-react`: Menu, X,
-Minus, ArrowRight, and ArrowUpRight. Icon SVGs are decorative and inherit text color.
+Every reveal runs once per mount. A menu visibility event pauses covered content
+until the full exit finishes. Focus completes a project-row/footer reveal.
+Reduced motion shows content directly and disables decorative movement.
 
-Data lives in `src/data/portfolio.js`.
+Intro/About line measurements wait for fonts. If font loading is slow, currently
+visible text is exposed after 1.5s while offscreen text keeps its pending reveal.
+Font readiness then rebuilds pending lines. Only width changes rebuild wrapping;
+mobile browser chrome height changes do not reset animations.
+
+`useCareerRowReveal` owns only transform/opacity on row metadata and links; it
+never changes dimensions, splits metadata text, or animates image clip-path.
+`useHomeLineReveal` selects only Intro/About, and the footer owns a separate hook.
+Project captions are excluded from line masking. Cleanup is scoped per hook.
+
+## Image performance
+
+`home-thumbnails.js` supplies Home-only WebP derivatives with a 960px width.
+The avatar derivative is 1600px wide. Originals and project-detail image imports
+are preserved. Nine banners total 342,438 bytes, down from 18,362,186 bytes; the
+avatar is 225,842 bytes, down from 4,044,122 bytes. All derivatives preserve the
+original aspect ratio and are encoded at WebP quality 0.84.
+
+Chroma caches card geometry between layout changes and touches only nearby,
+visible images. It pauses on rows during entrance, and invalidates geometry when
+a row finishes. Touch and reduced motion show ordinary color images.
+
+## Validation
+
+The browser audit covers 1440×900, 1024×768, and 390×844 layouts, each company row,
+contact/footer visibility, menu navigation and focus, plus reduced motion.
+Headless scroll sampling uses the same viewport and 120 requestAnimationFrame
+steps before/after: the longest observed frame changed from about 800ms to 17ms,
+with no frames above 32ms in the optimized sample. This is a local headless
+comparison, not a device-wide performance guarantee.
+
+Portfolio data lives in `src/data/portfolio.js`. `PortfolioIcon.jsx` maps decorative
+icons from lucide-react. Hover image preview files are retained independently.

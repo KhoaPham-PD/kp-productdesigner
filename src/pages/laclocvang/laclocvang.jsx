@@ -6,7 +6,7 @@ import "../project-columns.css";
 import ProjectLayout from "../../components/project/ProjectLayout";
 import { useRef } from "react";
 import { Link } from "react-router-dom";
-import useProjectReveal from "../../hooks/useProjectReveal";
+import useProjectScrollReset from "../../hooks/useProjectScrollReset";
 import "../project-layout.css";
 import "./laclocvang.css";
 import project from "./laclocvang-content.json";
@@ -59,7 +59,7 @@ function Palette({ colors }) {
 
 export default function LacLocVang() {
   const pageRef = useRef(null);
-  useProjectReveal(pageRef, { scroller: "page", resetScroll: true });
+  useProjectScrollReset(pageRef, { scroller: "page" });
 
   const summary = (
     <>

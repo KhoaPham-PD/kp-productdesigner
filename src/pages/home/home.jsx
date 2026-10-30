@@ -1,11 +1,16 @@
 import Icon from './PortfolioIcon';
 import { pages, jobs, careerProjects } from '../../data/portfolio';
 import useHomeNavigation from './hooks/useHomeNavigation';
-import CareerProjectPreview from './CareerProjectPreview';
-import useHomePanelReveals from './hooks/useHomePanelReveals';
+import useProjectChroma from './hooks/useProjectChroma';
+import useHomeLineReveal from './hooks/useHomeLineReveal';
+import useFooterReveal from './hooks/useFooterReveal';
+import useCareerRowReveal from './hooks/useCareerRowReveal';
+import useMenuTransition from './hooks/useMenuTransition';
+import ContactFlipLink from './components/ContactFlipLink';
+import MenuToggleIcon from './components/MenuToggleIcon';
 import { useLayoutEffect, useRef, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import avatar from '../../assets/images/avt.webp';
+import avatar from '../../assets/images/home/optimized/avatar.webp';
 import './home.css';
 
 
@@ -14,15 +19,12 @@ export default function Home() {
   const initialPanel = useRef(location.hash === '#career-journey' ? 2 : 0);
   const root = useRef(null);
   const track = useRef(null);
-  const jobsRef = useRef(null);
   const goToRef = useRef(() => {});
   const menuButton = useRef(null);
   const menuClose = useRef(null);
-  const revealPanel = useRef(() => {});
-  const currentPanel = useRef(0);
   const [menuOpen, setMenuOpen] = useState(false);
-  const [instantMenuClose, setInstantMenuClose] = useState(false);
   const [active, setActive] = useState(0);
+  useMenuTransition(root, menuOpen);
 
 
   useLayoutEffect(() => {
@@ -32,27 +34,29 @@ export default function Home() {
     return () => trigger?.focus({ preventScroll: true });
   }, [menuOpen]);
 
-  useHomePanelReveals({ root, revealPanel, currentPanel });
 
 
-  useHomeNavigation({ root, track, goToRef, revealPanel, currentPanel, initialPanel, setActive });
+  useHomeNavigation({ root, track, goToRef, initialPanel, setActive });
+  useProjectChroma(root);
+  useHomeLineReveal(root);
+  useFooterReveal(root);
+  useCareerRowReveal(root);
 
-  function navigate(index, instant = false) {
-    setInstantMenuClose(instant);
+  function navigate(index) {
     setMenuOpen(false);
-    goToRef.current(index, !instant);
+    goToRef.current(index);
   }
   function footer() {
     return <footer className="portfolio-footer">
       <div className="portfolio-contact">
-        <a href="mailto:khoapham241@gmail.com">khoapham241@gmail.com</a>
-        <a href="tel:0764157008">076 415 7008</a>
-        <a href="https://www.linkedin.com/in/khoa-pham-933732252/">Linkedin</a>
+        <ContactFlipLink href="mailto:khoapham241@gmail.com">khoapham241@gmail.com</ContactFlipLink>
+        <ContactFlipLink href="tel:0764157008">076 415 7008</ContactFlipLink>
+        <ContactFlipLink href="https://www.linkedin.com/in/khoa-pham-933732252/">Linkedin</ContactFlipLink>
       </div>
-      <span className="portfolio-next">scroll to explore <Icon name="arrow-right" /></span>
+      <span className="portfolio-next"><span className="portfolio-next-label"><span className="portfolio-inline-mask"><span className="portfolio-inline-line">scroll to explore</span></span></span> <Icon name="arrow-right" /></span>
     </footer>;
   }
-  return <main ref={root} className={`portfolio-home${menuOpen ? ' portfolio-home--menu-open' : ''}${instantMenuClose && !menuOpen ? ' portfolio-home--menu-instant-close' : ''}`} tabIndex={0} aria-label="Khoa Pham portfolio" onKeyDownCapture={event => {
+  return <main ref={root} className={`portfolio-home${menuOpen ? ' portfolio-home--menu-open' : ''}`} tabIndex={0} aria-label="Khoa Pham portfolio" onKeyDownCapture={event => {
     if (!menuOpen) return;
     if (event.key === 'Escape') { event.preventDefault(); setMenuOpen(false); }
     if (event.key === 'Tab') {
@@ -65,19 +69,19 @@ export default function Home() {
   }}>
     <div className="portfolio-sticky">
       <aside className="portfolio-rail">
-        <button ref={menuButton} className="portfolio-menu-button" aria-label={menuOpen ? 'Close navigation' : 'Open navigation'} aria-expanded={menuOpen} aria-controls="portfolio-navigation" onClick={() => { setInstantMenuClose(false); setMenuOpen(!menuOpen); }}><Icon name={menuOpen ? 'menu-close' : 'menu'} /><span className="floating-nav-label">Menu</span></button>
+        <ContactFlipLink as="button" type="button" ref={menuButton} className="portfolio-menu-button" textClassName="floating-nav-label" aria-label={menuOpen ? 'Close navigation' : 'Open navigation'} aria-expanded={menuOpen} aria-controls="portfolio-navigation" onClick={() => setMenuOpen(value => !value)} prefix={<MenuToggleIcon open={menuOpen} />}>Menu</ContactFlipLink>
       </aside>
       <div id="portfolio-navigation" className="portfolio-navigation" role="dialog" aria-modal={menuOpen || undefined} aria-hidden={!menuOpen} inert={!menuOpen} aria-label="Portfolio navigation">
-        <button ref={menuClose} className="portfolio-menu-close" onClick={() => setMenuOpen(false)} aria-label="Close menu"><Icon name="menu-close" /><span>Close</span></button>
+        <ContactFlipLink as="button" type="button" ref={menuClose} className="portfolio-menu-close" onClick={() => setMenuOpen(false)} aria-label="Close menu" prefix={<MenuToggleIcon open={menuOpen} />}>Close</ContactFlipLink>
         <nav className="portfolio-menu-links" aria-label="Portfolio sections">
-          {pages.map((label, index) => <button className="portfolio-menu-link" key={label} aria-current={active === index ? 'page' : undefined} onClick={() => navigate(index, true)}><span className="portfolio-menu-number">0{index + 1}.</span><span className="portfolio-menu-label">{label}</span></button>)}
+          {pages.map((label, index) => <ContactFlipLink as="button" type="button" className="portfolio-menu-link" textClassName="portfolio-menu-label" key={label} aria-current={active === index ? 'page' : undefined} onClick={() => navigate(index)} prefix={<span className="portfolio-menu-number" aria-hidden="true">0{index + 1}.</span>}>{label}</ContactFlipLink>)}
         </nav>
       </div>
       <div className="portfolio-viewport" inert={menuOpen} tabIndex={0} aria-label="Portfolio sections">
         <div ref={track} className="portfolio-track">
           <section className="portfolio-panel portfolio-intro" data-panel="0" aria-labelledby="portfolio-title">
             <div className="portfolio-hero-body">
-              <div className="portfolio-heading"><h1 id="portfolio-title">KHOA<br />PHAM</h1><p>Product Designer</p></div>
+              <div className="portfolio-heading"><h1 id="portfolio-title" aria-label="KHOA PHAM"><span className="portfolio-name-mask" aria-hidden="true"><span className="portfolio-name-line">KHOA</span></span><span className="portfolio-name-mask" aria-hidden="true"><span className="portfolio-name-line">PHAM</span></span></h1><p>Product Designer</p></div>
               <div className="portfolio-intro-copy"><p>Product Designer based in Ho Chi Minh City - turning complex problems into simple, intuitive experiences.</p><div className="portfolio-placeholder"><img src={avatar} alt="Chân dung Khoa Pham" /></div></div>
             </div>
             {footer()}
@@ -94,17 +98,17 @@ export default function Home() {
           </section>
           <section className="portfolio-panel portfolio-journey" id="career-journey" data-panel="2" aria-labelledby="journey-title">
                 <div className="portfolio-journey-body">
-                  <h2 id="journey-title">Career Journey</h2>
-                  <div className="portfolio-jobs" ref={jobsRef}>{jobs.map(([start, end, , company]) => <div className="portfolio-job" key={company} aria-label={company}>
+                  <h2 id="journey-title"><span className="portfolio-career-heading-mask"><span className="portfolio-career-heading-line">Career Journey</span></span></h2>
+                  <div className="portfolio-jobs">{jobs.map(([start, end, , company]) => <div className="portfolio-job" key={company} aria-label={company}>
                     <div className="portfolio-job-meta">
-                      <p className="portfolio-dates"><span>{start}</span><Icon name="divider" /><span>{end}</span></p>
+                      <p className="portfolio-dates"><span>{start}</span><span className="portfolio-date-divider" aria-hidden="true"><span className="portfolio-inline-mask"><span className="portfolio-inline-line"><Icon name="divider" /></span></span></span><span>{end}</span></p>
                       <p className="portfolio-job-company">{company}</p>
                     </div>
                     <div className="portfolio-job-projects"><div className="portfolio-job-projects-inner">
                       <ul aria-label={`Projects at ${company}`}>
-                        {careerProjects.filter(([projectCompany]) => projectCompany === company).map(([, title, path, banner]) => <li key={path}><Link className="portfolio-project portfolio-job-project" to={path} data-preview-image={banner}>
-                          <h3>{title}</h3>
-                          <Icon name="arrow-up-right" className="portfolio-job-project-arrow" />
+                        {careerProjects.filter(([projectCompany]) => projectCompany === company).map(([, title, path, banner]) => <li key={path}><Link className="portfolio-job-project-link" to={path}>
+                          <span className="portfolio-project portfolio-job-project" aria-hidden="true" style={{ '--project-image': `url("${banner}")` }} />
+                          <div className="portfolio-project-title"><h3>{title}</h3></div>
                         </Link></li>)}
                       </ul>
                     </div></div>
@@ -114,6 +118,5 @@ export default function Home() {
         </div>
       </div>
     </div>
-    <CareerProjectPreview jobsRef={jobsRef} />
   </main>;
 }
