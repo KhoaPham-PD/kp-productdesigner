@@ -6,7 +6,7 @@ export default function useMenuTransition(root, menuOpen) {
   const controller = useRef(null);
   useLayoutEffect(() => {
     const nav = root.current.querySelector('.portfolio-navigation');
-    const items = [...nav.querySelectorAll('.portfolio-menu-link')];
+    const items = [...nav.querySelectorAll('.portfolio-menu-reveal')];
     const close = nav.querySelector('.portfolio-menu-close');
     const reduced = matchMedia('(prefers-reduced-motion: reduce)');
     const host = root.current;
@@ -17,31 +17,26 @@ export default function useMenuTransition(root, menuOpen) {
     const timeline = gsap.timeline({
       paused: true,
       onComplete: () => { clearMoving(); publish(false); },
-      onReverseComplete: () => { gsap.set(nav, { autoAlpha: 0 }); clearMoving(); publish(false); },
+      onReverseComplete: () => { gsap.set(nav, { visibility: 'hidden', opacity: 1 }); clearMoving(); publish(false); },
     });
-    gsap.set(nav, { autoAlpha: 0 });
+    gsap.set(nav, { visibility: 'hidden', opacity: 1 });
     timeline
       .set(nav, { visibility: 'visible' }, 0)
-      .fromTo(nav, { opacity: 0 }, { opacity: 1, duration: 0.3, ease: 'power2.out' }, 0)
-      .fromTo(items,
-        { xPercent: 110, y: 0, rotation: 0, opacity: 0 },
-        { xPercent: 0, y: 0, rotation: 0, opacity: 1, duration: 0.65,
-          stagger: 0.1, ease: 'back.out(1.2)', easeReverse: 'power3.in' }, 0)
-      .fromTo(close, { opacity: 0 }, { opacity: 1, duration: 0.3 }, 0.15)
-      .set(items, { clearProps: 'opacity' })
+      // Reveal the curtain downward while each masked row rises into place.
+      .fromTo(nav, { clipPath: 'inset(0 0 100% 0)' },
+        { clipPath: 'inset(0 0 0% 0)', duration: 1.25, ease: 'expo.inOut' }, 0)
+      .fromTo(items, { yPercent: 100 },
+        { yPercent: 0, duration: 1.5, ease: 'power3.inOut' }, 0)
+      .fromTo(close, { opacity: 0 }, { opacity: 1, duration: 0.3 }, 0.5)
       .call(clearMoving)
       .addLabel('open')
       .addPause();
     const enterEnd = timeline.duration();
+    // Retract the curtain upward while the rows slide down into their masks.
     timeline
-      .to(items, {
-        y: () => window.innerHeight * 1.1,
-        rotation: index => [-8, 6, -5][index % 3],
-        opacity: 0, duration: 0.65, stagger: { each: 0.04, from: 'end' },
-        ease: 'power3.in',
-      }, enterEnd)
-      .to(close, { opacity: 0, duration: 0.2 }, enterEnd)
-      .to(nav, { opacity: 0, duration: 0.25, ease: 'power2.in' }, enterEnd + 0.4)
+      .to(nav, { clipPath: 'inset(0 0 100% 0)', duration: 1.5, ease: 'expo.inOut' }, enterEnd)
+      .to(items, { yPercent: 100, duration: 1, ease: 'power3.inOut' }, enterEnd)
+      .to(close, { opacity: 0, duration: 0.3 }, enterEnd + 0.5)
       .set(nav, { visibility: 'hidden' });
 
     const setOpen = value => {
@@ -50,7 +45,7 @@ export default function useMenuTransition(root, menuOpen) {
       seek = null;
       if (reduced.matches) {
         timeline.pause();
-        gsap.set(nav, { autoAlpha: open ? 1 : 0 });
+        gsap.set(nav, { visibility: open ? 'visible' : 'hidden', opacity: 1, clipPath: open ? 'inset(0 0 0% 0)' : 'inset(0 0 100% 0)' });
         gsap.set([...items, close], { clearProps: 'transform,opacity' });
         clearMoving();
         publish(open);
@@ -58,12 +53,12 @@ export default function useMenuTransition(root, menuOpen) {
       }
       if (!open && timeline.time() <= 0.001) {
         timeline.pause(0);
-        gsap.set(nav, { autoAlpha: 0 });
+        gsap.set(nav, { visibility: 'hidden', opacity: 1 });
         clearMoving();
         publish(false);
         return;
       }
-      if (open) { gsap.set(nav, { visibility: 'visible' }); publish(true); }
+      if (open) { gsap.set(nav, { visibility: 'visible', opacity: 1 }); publish(true); }
       if (open && Math.abs(timeline.time() - enterEnd) <= 0.001) {
         timeline.pause(enterEnd);
         clearMoving();
@@ -87,7 +82,7 @@ export default function useMenuTransition(root, menuOpen) {
       seek?.kill();
       timeline.kill();
       clearMoving();
-      gsap.set([nav, ...items, close], { clearProps: 'transform,opacity,visibility' });
+      gsap.set([nav, ...items, close], { clearProps: 'transform,opacity,visibility,clipPath' });
     };
   }, [root]);
 

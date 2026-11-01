@@ -19,7 +19,7 @@ export default function Medigo() {
           Medigo Software
         </h1>
         <div className="project-meta" data-reveal="intro">
-          <span className="project-tag" aria-label="Role: UX/UI Designer">Product Designer</span>
+          <span className="project-tag" aria-label="Role: Product Designer">Product Designer</span>
         </div>
       </section>
 

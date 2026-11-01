@@ -21,11 +21,12 @@ export default function useHomeLineReveal(root) {
       let resizeFrame = 0;
       let splits = [];
       let menuCovered = host.classList.contains('portfolio-home--menu-open');
+      let routeCovered = document.documentElement.hasAttribute('data-route-transition');
       let measuredWidth = host.clientWidth;
       const started = new Set();
       const entries = new Map();
       const playReady = () => entries.forEach(entry => {
-        if (!entry.intersection || !isLineReady(entry.intersection, menuCovered)
+        if (!entry.intersection || !isLineReady(entry.intersection, menuCovered || routeCovered)
           || entry.animation.progress() >= 1 || entry.animation.isActive()) return;
         started.add(entry.owner);
         entry.animation.play();
@@ -94,12 +95,19 @@ export default function useHomeLineReveal(root) {
         if (menuCovered) entries.forEach(({ animation }) => animation.pause());
         else playReady();
       };
+      const route = event => {
+        routeCovered = event.detail.visible;
+        if (routeCovered) entries.forEach(({ animation }) => animation.pause());
+        else playReady();
+      };
+      host.addEventListener('portfolio:route-visibility', route);
       host.addEventListener('portfolio:menu-visibility', menu);
       window.addEventListener('resize', resize);
       return () => {
         disposed = true;
         clearTimeout(fallback);
         cancelAnimationFrame(resizeFrame);
+        host.removeEventListener('portfolio:route-visibility', route);
         host.removeEventListener('portfolio:menu-visibility', menu);
         window.removeEventListener('resize', resize);
         clear();

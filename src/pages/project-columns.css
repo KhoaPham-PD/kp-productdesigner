@@ -170,7 +170,14 @@
     border-radius: 0;
 }
 
-[data-project] .project-details .color-card {
+[data-project] .project-details .color-card,
+[data-project] .project-details .laclocvang-swatch,
+[data-project] .project-details .laclocvang-swatch-preview {
     height: 100px;
     box-sizing: border-box;
+}
+
+/* One text color across project summaries, headings, copy and captions. */
+[data-project].project-page-wrapper .project-container :is(h1, h2, h3, h4, h5, h6, p, li, dd, dt, blockquote, .section-content, .card-content, .list-content, .project-tag, .estimate-content, .case-study-caption):not(:where(.color-card *, .laclocvang-swatch *, .consultation-chart *, .cms-timeline *, .survey-doughnut *, .survey-chart *)) {
+    color: #222334;
 }

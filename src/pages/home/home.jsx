@@ -3,6 +3,7 @@ import { pages, jobs, careerProjects } from '../../data/portfolio';
 import useHomeNavigation from './hooks/useHomeNavigation';
 import useProjectChroma from './hooks/useProjectChroma';
 import useHomeLineReveal from './hooks/useHomeLineReveal';
+import useAvatarReveal from './hooks/useAvatarReveal';
 import useFooterReveal from './hooks/useFooterReveal';
 import useCareerRowReveal from './hooks/useCareerRowReveal';
 import useMenuTransition from './hooks/useMenuTransition';
@@ -12,10 +13,12 @@ import { useLayoutEffect, useRef, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import avatar from '../../assets/images/home/optimized/avatar.webp';
 import './home.css';
+import { usePageTransition } from '../../components/transitions/transition-context';
 
 
 export default function Home() {
   const location = useLocation();
+  const transitionTo = usePageTransition();
   const initialPanel = useRef(location.hash === '#career-journey' ? 2 : 0);
   const root = useRef(null);
   const track = useRef(null);
@@ -38,7 +41,9 @@ export default function Home() {
 
   useHomeNavigation({ root, track, goToRef, initialPanel, setActive });
   useProjectChroma(root);
+  useProjectChroma(root, null, '.portfolio-placeholder', 'has-avatar-chroma', 400);
   useHomeLineReveal(root);
+  useAvatarReveal(root);
   useFooterReveal(root);
   useCareerRowReveal(root);
 
@@ -74,7 +79,7 @@ export default function Home() {
       <div id="portfolio-navigation" className="portfolio-navigation" role="dialog" aria-modal={menuOpen || undefined} aria-hidden={!menuOpen} inert={!menuOpen} aria-label="Portfolio navigation">
         <ContactFlipLink as="button" type="button" ref={menuClose} className="portfolio-menu-close" onClick={() => setMenuOpen(false)} aria-label="Close menu" prefix={<MenuToggleIcon open={menuOpen} />}>Close</ContactFlipLink>
         <nav className="portfolio-menu-links" aria-label="Portfolio sections">
-          {pages.map((label, index) => <ContactFlipLink as="button" type="button" className="portfolio-menu-link" textClassName="portfolio-menu-label" key={label} aria-current={active === index ? 'page' : undefined} onClick={() => navigate(index)} prefix={<span className="portfolio-menu-number" aria-hidden="true">0{index + 1}.</span>}>{label}</ContactFlipLink>)}
+          {pages.map((label, index) => <ContactFlipLink as="button" type="button" className="portfolio-menu-link" reveal textClassName="portfolio-menu-label" key={label} aria-current={active === index ? 'page' : undefined} onClick={() => navigate(index)} prefix={<span className="portfolio-menu-number" aria-hidden="true">0{index + 1}.</span>}>{label}</ContactFlipLink>)}
         </nav>
       </div>
       <div className="portfolio-viewport" inert={menuOpen} tabIndex={0} aria-label="Portfolio sections">
@@ -82,13 +87,13 @@ export default function Home() {
           <section className="portfolio-panel portfolio-intro" data-panel="0" aria-labelledby="portfolio-title">
             <div className="portfolio-hero-body">
               <div className="portfolio-heading"><h1 id="portfolio-title" aria-label="KHOA PHAM"><span className="portfolio-name-mask" aria-hidden="true"><span className="portfolio-name-line">KHOA</span></span><span className="portfolio-name-mask" aria-hidden="true"><span className="portfolio-name-line">PHAM</span></span></h1><p>Product Designer</p></div>
-              <div className="portfolio-intro-copy"><p>Product Designer based in Ho Chi Minh City - turning complex problems into simple, intuitive experiences.</p><div className="portfolio-placeholder"><img src={avatar} alt="Chân dung Khoa Pham" /></div></div>
+              <div className="portfolio-intro-copy"><p>Product Designer based in Ho Chi Minh City - turning complex problems into simple, intuitive experiences.</p><div className="portfolio-placeholder"><img src={avatar} alt="Chân dung Khoa Pham" /><img className="portfolio-avatar-color" src={avatar} alt="" aria-hidden="true" /></div></div>
             </div>
             {footer()}
           </section>
           <section className="portfolio-panel portfolio-about" data-panel="1" aria-labelledby="about-title">
             <div className="portfolio-about-body">
-              <div className="portfolio-about-image"><div className="portfolio-placeholder"><img src={avatar} alt="Chân dung Khoa Pham" /></div></div>
+              <div className="portfolio-about-image"><div className="portfolio-placeholder"><img src={avatar} alt="Chân dung Khoa Pham" /><img className="portfolio-avatar-color" src={avatar} alt="" aria-hidden="true" /></div></div>
               <div className="portfolio-about-copy">
                 <h2 id="about-title">About Me</h2>
                 <p className="portfolio-bio" lang="en">Hi, I'm Khoa. I'm a Product Designer with over 6 years of experience designing digital products for web and mobile. I focus on creating simple, clear and easy-to-use experiences.</p>
@@ -106,7 +111,11 @@ export default function Home() {
                     </div>
                     <div className="portfolio-job-projects"><div className="portfolio-job-projects-inner">
                       <ul aria-label={`Projects at ${company}`}>
-                        {careerProjects.filter(([projectCompany]) => projectCompany === company).map(([, title, path, banner]) => <li key={path}><Link className="portfolio-job-project-link" to={path}>
+                        {careerProjects.filter(([projectCompany]) => projectCompany === company).map(([, title, path, banner]) => <li key={path}><Link className="portfolio-job-project-link" to={path} onClick={event => {
+                          if (!transitionTo || event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+                          event.preventDefault();
+                          transitionTo(path, 'project');
+                        }}>
                           <span className="portfolio-project portfolio-job-project" aria-hidden="true" style={{ '--project-image': `url("${banner}")` }} />
                           <div className="portfolio-project-title"><h3>{title}</h3></div>
                         </Link></li>)}

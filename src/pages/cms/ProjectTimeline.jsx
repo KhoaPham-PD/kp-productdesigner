@@ -2,11 +2,12 @@ import { useLayoutEffect, useRef } from "react";
 import gsap from "gsap";
 import "./project-timeline.css";
 
-export default function ProjectTimeline({ weeks, phases }) {
+export default function ProjectTimeline({ weeks, phases, unit = 'weeks', showBeginning = true, showLaunch = true }) {
   const timelineRef = useRef(null);
 
   useLayoutEffect(() => {
     const element = timelineRef.current;
+    if (!('IntersectionObserver' in window)) return;
     const media = gsap.matchMedia();
     media.add("(prefers-reduced-motion: no-preference)", () => {
       const animations = new Map();
@@ -18,7 +19,7 @@ export default function ProjectTimeline({ weeks, phases }) {
         });
       }, { root: element.closest(".project-page-wrapper"), threshold: 0.25 });
 
-      element.querySelectorAll(".cms-timeline-row").forEach((row) => {
+      element.querySelectorAll(".cms-timeline-phase").forEach((row) => {
         const animation = gsap.timeline({ paused: true })
           .from(row.querySelector(".cms-timeline-bar"), {
             scaleX: 0, transformOrigin: "left center", duration: 1,
@@ -37,13 +38,12 @@ export default function ProjectTimeline({ weeks, phases }) {
 
   return (
     <div className="cms-timeline" ref={timelineRef}>
-      <p className="cms-timeline-hint">Scroll horizontally to explore the timeline →</p>
-      <div className="cms-timeline-scroll" tabIndex={0} role="region" aria-label="Project timeline across five weeks, scroll horizontally to view all phases">
+      <div className="cms-timeline-scroll" role="region" aria-label={`Project timeline across ${weeks.length} ${unit}`}>
         <div className="cms-timeline-canvas" style={{ "--timeline-weeks": weeks.length }}>
           <div className="cms-timeline-weeks" aria-hidden="true">
             {weeks.map((week) => <span key={week}>{week}</span>)}
           </div>
-          <div className="cms-timeline-milestone cms-timeline-begin"><span />Beginning</div>
+          {showBeginning && <div className="cms-timeline-milestone cms-timeline-begin">Beginning</div>}
           <div className="cms-timeline-track">
             <div className="cms-timeline-guides" aria-hidden="true">
               {weeks.map((week) => <span key={week} />)}
@@ -59,7 +59,7 @@ export default function ProjectTimeline({ weeks, phases }) {
               ))}
             </ol>
           </div>
-          <div className="cms-timeline-milestone cms-timeline-end"><span />Launch</div>
+          {showLaunch && <div className="cms-timeline-milestone cms-timeline-end">Launch</div>}
         </div>
       </div>
     </div>

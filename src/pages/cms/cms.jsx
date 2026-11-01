@@ -7,10 +7,10 @@ import { projectThumbnails } from "../../data/project-thumbnails";
 import "../project-columns.css";
 import ProjectLayout from "../../components/project/ProjectLayout";
 import { useRef } from "react";
-import { Link } from "react-router-dom";
 import useProjectScrollReset from "../../hooks/useProjectScrollReset";
 import content from "./cms-content.json";
 import SurveyChart from "./SurveyChart";
+import ProjectTimeline from './ProjectTimeline';
 import VisualDesignGallery from "./VisualDesignGallery";
 import "./cms.css";
 import "../project-layout.css";
@@ -75,7 +75,7 @@ export default function Cms() {
         </div>
       </Section>
       <Section id="cms-timeline" title="Project Timeline" description={content.timeline.description}>
-        <ImageBoard name={content.timeline.image} alt="MAMA timeline from research through UX, wireframing, UI, interaction design and testing" />
+        <ProjectTimeline weeks={content.timeline.weeks} phases={content.timeline.phases} />
       </Section>
       <Section id="cms-users" title="Target Users">
         <div className="timeline-content-grid" data-reveal-group>
@@ -203,18 +203,6 @@ export default function Cms() {
           <VisualDesignGallery groups={content.visual.groups} imageUrl={imageUrl} assets={content.assets} />
         </div>
       </Section>
-      <Link className="next-project-section" to="/laclocvang" data-reveal="fade">
-        <div className="next-project-info">
-          <span className="next-project-label">Up next</span>
-          <h2 className="next-project-title">Lac Loc Vang Campaign</h2>
-          <p className="next-project-description">A festive digital campaign designed to increase participation and customer engagement.</p>
-        </div>
-        <span className="next-project-arrow" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
-            <path d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25" />
-          </svg>
-        </span>
-      </Link>
     </ProjectLayout>
   );
 }

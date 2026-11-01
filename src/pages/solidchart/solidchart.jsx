@@ -13,7 +13,7 @@ export default function SolidChart() {
   const summary = (
     <>
       <section className="project-hero" aria-labelledby="solidchart-title">
-        <h1 className="project-heading" id="solidchart-title" data-reveal="intro">SolidChart</h1>
+        <h1 className="project-heading" id="solidchart-title" data-reveal="intro">SolidChart - Patient Medical Records Management App</h1>
         <div className="project-meta" data-reveal="intro">
           <span className="project-tag">Product Designer</span>
         </div>

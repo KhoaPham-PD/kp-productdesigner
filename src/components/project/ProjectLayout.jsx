@@ -1,5 +1,6 @@
 import BackButton from '../button';
-import Footer from '../footer';
+import { useRef } from 'react';
+import useProjectReveal from '../../hooks/useProjectReveal';
 
 // Slots preserve each project's summary and content markup, including reveal targets.
 export default function ProjectLayout({
@@ -10,12 +11,15 @@ export default function ProjectLayout({
   summary,
   children,
 }) {
+  const localRef = useRef(null);
+  const root = pageRef ?? localRef;
+  useProjectReveal(root, project);
   return (
     <div
       className={`project-page-wrapper${className ? ` ${className}` : ''}`}
       data-project-layout={layout}
       data-project={project}
-      ref={pageRef}
+      ref={root}
     >
       <header className="project-header">
         <BackButton to="/#career-journey" label="Back" />
@@ -24,7 +28,6 @@ export default function ProjectLayout({
         <div className="project-summary">{summary}</div>
         <div className="project-details">
           {children}
-          <Footer />
         </div>
       </main>
     </div>

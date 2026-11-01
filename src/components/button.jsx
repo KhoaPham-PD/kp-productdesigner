@@ -1,14 +1,15 @@
+import { ChevronLeft } from 'lucide-react';
 import { useNavigate } from 'react-router-dom';
 import './button.css';
+import { usePageTransition } from './transitions/transition-context';
 
 export default function Button({ to = '/', label = 'Back' }) {
   const navigate = useNavigate();
+  const transitionTo = usePageTransition();
 
   return (
-    <button className="project-back-button" type="button" aria-label={`Back${label !== 'Back' ? ` to ${label}` : ''}`} onClick={() => navigate(to)}>
-      <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-        <path d="M19 12H5m7 7-7-7 7-7" />
-      </svg>
+    <button className="project-back-button" type="button" aria-label={`Back${label !== 'Back' ? ` to ${label}` : ''}`} onClick={() => transitionTo ? transitionTo(to, 'back') : navigate(to)}>
+      <ChevronLeft size={40} strokeWidth={1.5} aria-hidden="true" />
       <span className="floating-nav-label">Back</span>
     </button>
   );

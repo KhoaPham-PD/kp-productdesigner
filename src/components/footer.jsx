@@ -14,7 +14,6 @@ export default function Footer() {
   return (
     <footer className="project-footer">
       <div className="project-footer__container">
-        <h2 className="project-footer__title">Let's Connect</h2>
         <nav className="project-footer__links" aria-label="Contact links">
           {contactLinks.map(({ label, href, external }) => (
             <a

@@ -1,0 +1,33 @@
+.page-transition-slices {
+    position: fixed;
+    inset: 0;
+    z-index: 2147483647;
+    display: flex;
+    visibility: hidden;
+    overflow: hidden;
+    pointer-events: auto;
+    touch-action: none;
+    overscroll-behavior: none;
+}
+
+.page-transition-slices[data-orientation="horizontal"] {
+    flex-direction: column;
+}
+
+.page-transition-slice {
+    flex: 1 0 0;
+    min-width: 0;
+    min-height: 0;
+    background: #111;
+    /* Overlap fractional pixels so the covered page cannot show through seams. */
+    box-shadow: 0 0 0 1px #111;
+}
+
+.page-transition-slices[data-active] .page-transition-slice {
+    will-change: transform;
+    backface-visibility: hidden;
+}
+
+.page-transition-slice[hidden] {
+    display: none;
+}

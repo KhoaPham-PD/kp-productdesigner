@@ -5,7 +5,6 @@ import { projectThumbnails } from "../../data/project-thumbnails";
 import "../project-columns.css";
 import ProjectLayout from "../../components/project/ProjectLayout";
 import { useRef } from "react";
-import { Link } from "react-router-dom";
 import useProjectScrollReset from "../../hooks/useProjectScrollReset";
 import "../project-layout.css";
 import "./laclocvang.css";
@@ -123,18 +122,6 @@ export default function LacLocVang() {
       <Section title="Visual Design" description="A selection of the final interface screens designed for the campaign.">
         <ImageGrid images={project.visuals} title={`${project.title} final screen`} screens />
       </Section>
-      <Link className="next-project-section" to={project.next.path} data-reveal="fade">
-        <div className="next-project-info">
-          <h3 className="next-project-label">Up next</h3>
-          <h2 className="next-project-title">{project.next.title}</h2>
-          <span className="next-project-description">{project.next.description}</span>
-        </div>
-        <div className="next-project-arrow" aria-hidden="true">
-          <svg fill="none" viewBox="0 0 24 24" strokeWidth="1.5" stroke="currentColor">
-            <path strokeLinecap="round" strokeLinejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25" />
-          </svg>
-        </div>
-      </Link>
     </ProjectLayout>
   );
 }

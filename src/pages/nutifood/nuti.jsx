@@ -3,7 +3,6 @@ import "../project-columns.css";
 import ProjectLayout from "../../components/project/ProjectLayout";
 import { useRef } from "react";
 import useProjectScrollReset from "../../hooks/useProjectScrollReset";
-import { useNavigate } from "react-router-dom";
 import "./nuti.css";
 import "../project-layout.css";
 import VisualDesignGallery from "./VisualDesignGallery";
@@ -12,7 +11,6 @@ import projectTypo from'../../assets/images/nutifood/typo.png';
 import projectMockup from'../../assets/images/nutifood/mockup-hand-holding.png'; 
 
 export default function Nuti() {
-  const navigate = useNavigate();
   const pageRef = useRef(null);
   useProjectScrollReset(pageRef, { scroller: "page" });
 
@@ -175,28 +173,6 @@ export default function Nuti() {
       <div className="project-gallery" data-reveal="fade">
         <VisualDesignGallery />
       </div>  
-
-      <div 
-        className="next-project-section" data-reveal="fade" 
-        onClick={() => navigate("/pepsi")}
-      >
-        <div className="next-project-info">
-          <h3 className="next-project-label">Up next</h3>
-          <h2 className="next-project-title">Pepsi Karaoke Challenge</h2>
-          <span className="next-project-description">Driving user engagement through an interactive karaoke and rewards experience.</span>
-        </div>
-        <div className="next-project-arrow">
-          <svg 
-            xmlns="http://www.w3.org/2000/svg" 
-            fill="none" 
-            viewBox="0 0 24 24" 
-            strokeWidth="1.5" 
-            stroke="currentColor"
-          >
-            <path strokeLinecap="round" strokeLinejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25" />
-          </svg>
-        </div>
-      </div>
     </ProjectLayout>
   );
 }

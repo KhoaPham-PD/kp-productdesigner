@@ -15,7 +15,7 @@ export default function CaseStudy({ slug, title, thumbnail = projectThumbnails[`
       <section className="project-hero" aria-labelledby={`${slug}-title`}>
         <h1 className="project-heading" id={`${slug}-title`} data-reveal="intro">{title}</h1>
         <div className="project-meta" data-reveal="intro">
-          <span className="project-tag">UX/UI Designer</span>
+          <span className="project-tag">Product Designer</span>
         </div>
       </section>
       <section className="hero-image-section" data-reveal="intro">

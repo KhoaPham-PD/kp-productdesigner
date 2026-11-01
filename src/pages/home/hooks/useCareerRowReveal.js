@@ -13,13 +13,14 @@ export default function useCareerRowReveal(root) {
     const media = gsap.matchMedia();
     media.add('(prefers-reduced-motion: no-preference)', () => {
       let covered = host.classList.contains('portfolio-home--menu-open');
+      let routeCovered = document.documentElement.hasAttribute('data-route-transition');
       let headingVisible = false;
       let headingReleased = false;
       let syncing = false;
       const entries = new Map();
       const invalidateImages = () => host.dispatchEvent(new Event('portfolio:project-layout'));
       const play = () => {
-        if (covered || syncing) return;
+        if (covered || routeCovered || syncing) return;
         syncing = true;
         const headingPassed = heading.getBoundingClientRect().bottom <= 0;
         if (headingPassed && headingAnimation.progress() < 1) headingAnimation.progress(1);
@@ -81,10 +82,19 @@ export default function useCareerRowReveal(root) {
         const entry = entries.get(event.target.closest('.portfolio-job'));
         if (entry) entry.animation.progress(1);
       };
+      const route = event => {
+        routeCovered = event.detail.visible;
+        if (routeCovered) {
+          headingAnimation.pause();
+          entries.forEach(({ animation }) => animation.pause());
+        } else play();
+      };
+      host.addEventListener('portfolio:route-visibility', route);
       host.addEventListener('portfolio:menu-visibility', menu);
       host.addEventListener('focusin', focus);
       return () => {
         observer.disconnect();
+        host.removeEventListener('portfolio:route-visibility', route);
         host.removeEventListener('portfolio:menu-visibility', menu);
         host.removeEventListener('focusin', focus);
         headingAnimation.kill();

@@ -12,7 +12,7 @@ export const jobs = [
 export const projects = [
   [
     "Nobiware",
-    "Nobiware",
+    "eChart - Electronic Medical Records (EMR) Management System",
     "/nobiware",
     projectThumbnails["/nobiware"]
   ],
@@ -54,5 +54,5 @@ export const careerProjects = [
     .filter(([company]) => company !== 'Medigo Software')
     .map(([company, title, path, banner]) => [company, title, path, homeThumbnails[path] ?? banner]),
   ...medigoCaseStudies.map(({ title, href }) => ['Medigo Software', title, href, homeThumbnails[href]]),
-  ['Nobiware', 'SolidChart', '/solidchart', homeThumbnails['/solidchart']],
+  ['Nobiware', 'SolidChart - Patient Medical Records Management App', '/solidchart', homeThumbnails['/solidchart']],
 ];

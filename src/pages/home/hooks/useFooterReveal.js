@@ -10,9 +10,10 @@ export default function useFooterReveal(root) {
     const media = gsap.matchMedia();
     media.add('(prefers-reduced-motion: no-preference)', () => {
       let covered = host.classList.contains('portfolio-home--menu-open');
+      let routeCovered = document.documentElement.hasAttribute('data-route-transition');
       const entries = new Map();
       const play = () => {
-        if (covered) return;
+        if (covered || routeCovered) return;
         entries.forEach(({ animation, visible }) => {
           if (visible && animation.progress() < 1) animation.play();
         });
@@ -44,10 +45,18 @@ export default function useFooterReveal(root) {
           if (target.contains(event.target)) animation.progress(1);
         });
       };
+      const route = event => {
+        routeCovered = event.detail.visible;
+        if (routeCovered) {
+          entries.forEach(({ animation }) => animation.pause());
+        } else play();
+      };
+      host.addEventListener('portfolio:route-visibility', route);
       host.addEventListener('portfolio:menu-visibility', menu);
       host.addEventListener('focusin', focus);
       return () => {
         observer.disconnect();
+        host.removeEventListener('portfolio:route-visibility', route);
         host.removeEventListener('portfolio:menu-visibility', menu);
         host.removeEventListener('focusin', focus);
         entries.forEach(({ animation, line }) => {

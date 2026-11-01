@@ -1,8 +1,9 @@
 import { medigoCaseStudies } from "../../data/medigo-case-studies";
 import CaseStudy from "../medigo/CaseStudy";
+import ConsultationChart from './ConsultationChart';
+import { consultationMetrics } from '../../data/consultation-metrics';
 import "./tipping.css";
 import artwork0 from "../../assets/images/medigo/tipping/673c2a580385cf811794e688_9843-p-1600.png";
-import artwork1 from "../../assets/images/medigo/tipping/chart.png";
 import artwork2 from "../../assets/images/medigo/tipping/User-Flow.png";
 import artwork3 from "../../assets/images/medigo/tipping/screen-2.png";
 import artwork4 from "../../assets/images/medigo/tipping/screen-3.png";
@@ -12,7 +13,6 @@ import artwork7 from "../../assets/images/medigo/tipping/screen-7.png";
 import artwork8 from "../../assets/images/medigo/tipping/screen-8.png";
 import artwork9 from "../../assets/images/medigo/tipping/screen-9.png";
 import artwork10 from "../../assets/images/medigo/tipping/screen-10.png";
-import artwork11 from "../../assets/images/medigo/tipping/Chart2.png";
 
 const caseStudyTitle = medigoCaseStudies.find((study) => study.href === "/tipping").title;
 
@@ -39,7 +39,7 @@ export default function Tipping() {
           <h3 className="case-study-heading">{"Key Metrics"}</h3>
           <p className="section-content">{"A total of 220 successful doctor consultation orders were completed, meaning these orders were successfully processed without any issues."}</p>
           <p className="section-content">{"Out of these successful consultations, 106 were rated as satisfactory by customers. This shows that a significant portion of customers were happy with the service they received."}</p>
-          <img src={artwork1} alt={`${caseStudyTitle} — chart`} loading="lazy" decoding="async" />
+          <ConsultationChart title="January consultation metrics" data={consultationMetrics.january} />
           <p className="case-study-caption">{"Number of successful orders and orders with a customer satisfaction rating in January"}</p>
           <ul className="case-study-legend">
           <li>
@@ -111,8 +111,6 @@ export default function Tipping() {
           <img src={artwork3} alt={`${caseStudyTitle} — interface screen 2`} loading="lazy" decoding="async" />
           <img src={artwork4} alt={`${caseStudyTitle} — interface screen 3`} loading="lazy" decoding="async" />
           <img src={artwork5} alt={`${caseStudyTitle} — interface screen 4`} loading="lazy" decoding="async" />
-          </div>
-          <div className="case-study-gallery">
           <img src={artwork6} alt={`${caseStudyTitle} — interface screen 6`} loading="lazy" decoding="async" />
           <img src={artwork7} alt={`${caseStudyTitle} — interface screen 7`} loading="lazy" decoding="async" />
           <img src={artwork8} alt={`${caseStudyTitle} — interface screen 8`} loading="lazy" decoding="async" />
@@ -128,7 +126,7 @@ export default function Tipping() {
           <p className="section-content">{"Track the percentage of customers who use the tip feature after rating \"Very Satisfied\" or \"Satisfied.\""}</p>
           <p className="section-content">{"Measure any increase in the percentage of \"Very Satisfied\" ratings following the introduction of the tip feature. Measure any increase in the percentage of \"Very Satisfied\" ratings following the introduction of the tip feature."}</p>
           <h3 className="case-study-heading">{"Detailed metrics  for February, March, and April, 2024"}</h3>
-          <img src={artwork11} alt={`${caseStudyTitle} — Chart2`} loading="lazy" decoding="async" />
+          <ConsultationChart title="February to April consultation metrics" data={consultationMetrics.followUp} />
           <p className="case-study-caption">{"Number of successful orders and orders with a customer satisfaction rating in Fed, Mar, Apr"}</p>
           <ul className="case-study-legend">
           <li>

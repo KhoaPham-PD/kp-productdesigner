@@ -1,8 +1,8 @@
 import { medigoCaseStudies } from "../../data/medigo-case-studies";
 import CaseStudy from "../medigo/CaseStudy";
+import ConsultationChart from '../tipping/ConsultationChart';
 import "./doctor.css";
 import artwork0 from "../../assets/images/medigo/doctor/Cons-doctor.png";
-import artwork1 from "../../assets/images/medigo/doctor/chart-cons.png";
 import artwork2 from "../../assets/images/medigo/doctor/user-flow-cons.png";
 import artwork3 from "../../assets/images/medigo/doctor/screen-2.png";
 import artwork4 from "../../assets/images/medigo/doctor/screen-3.png";
@@ -10,9 +10,26 @@ import artwork5 from "../../assets/images/medigo/doctor/screen-6.png";
 import artwork6 from "../../assets/images/medigo/doctor/screen-4.png";
 import artwork7 from "../../assets/images/medigo/doctor/screen-7.png";
 import artwork8 from "../../assets/images/medigo/doctor/screen-8.png";
-import artwork9 from "../../assets/images/medigo/doctor/chart-q3.png";
 
 const caseStudyTitle = medigoCaseStudies.find((study) => study.href === "/doctor").title;
+
+// Preserve the numeric labels from the original Q2 and Q3 chart artwork.
+const appointmentMetrics = {
+  q2: [
+    { month: 'April', successful: 172, cancelled: 35 },
+    { month: 'May', successful: 139, cancelled: 36 },
+    { month: 'June', successful: 160, cancelled: 38 },
+  ],
+  q3: [
+    { month: 'July', successful: 190, cancelled: 22 },
+    { month: 'August', successful: 154, cancelled: 18 },
+    { month: 'September', successful: 178, cancelled: 20 },
+  ],
+};
+const appointmentSeries = [
+  { key: 'successful', label: 'Successful Consultations' },
+  { key: 'cancelled', label: 'Cancelled Consultations' },
+];
 
 export default function Doctor() {
   return (
@@ -39,7 +56,7 @@ export default function Doctor() {
           <h3 className="case-study-heading">{"The current doctor consultation booking flow on Medigo:"}</h3>
           <p className="section-content">{"Once users select a suitable doctor, they proceed with payment via e-wallet. Afterward, the system will connect them with an available doctor. In cases where the system cannot establish a connection with a doctor within the designated time, it automatically refunds the payment to the user’s e-wallet."}</p>
           <p className="section-content">{"After launching this feature and reviewing order data, we noticed that the refund rate reached 22.25% in Q2."}</p>
-          <img src={artwork1} alt={`${caseStudyTitle} — chart cons`} loading="lazy" decoding="async" />
+          <ConsultationChart title="Doctor consultation volume in Q2" data={appointmentMetrics.q2} series={appointmentSeries} className="appointment-chart" />
           <p className="case-study-caption">{"Doctor consultation volume in Q2"}</p>
           <ul className="case-study-legend">
           <li>
@@ -79,12 +96,10 @@ export default function Doctor() {
         <h2 className="section-title" id="doctor-section-4" data-reveal="up">{"Visual Design"}</h2>
         <div className="case-study-body">
           <p className="section-content">{"Here are some of the final design screens that we share"}</p>
-          <div className="case-study-gallery">
+          <div className="case-study-gallery doctor-visual-gallery">
           <img src={artwork3} alt={`${caseStudyTitle} — interface screen 2`} loading="lazy" decoding="async" />
           <img src={artwork4} alt={`${caseStudyTitle} — interface screen 3`} loading="lazy" decoding="async" />
           <img src={artwork5} alt={`${caseStudyTitle} — interface screen 6`} loading="lazy" decoding="async" />
-          </div>
-          <div className="case-study-gallery">
           <img src={artwork6} alt={`${caseStudyTitle} — interface screen 4`} loading="lazy" decoding="async" />
           <img src={artwork7} alt={`${caseStudyTitle} — interface screen 7`} loading="lazy" decoding="async" />
           <img src={artwork8} alt={`${caseStudyTitle} — interface screen 8`} loading="lazy" decoding="async" />
@@ -98,7 +113,7 @@ export default function Doctor() {
           <p className="section-content">{"Before implementation, the refund rate in Q2 was 22.25%. After applying the new feature in Q3, this rate significantly dropped to 10.24%, meeting the targeted objective."}</p>
           <p className="section-content">{"Additionally, the success rate of doctor consultation bookings increased by 8%, from 81.8% to 89.8%, demonstrating a considerable improvement in connecting users with specialized doctors."}</p>
           <h3 className="case-study-heading">{"Detailed metrics in Q3:"}</h3>
-          <img src={artwork9} alt={`${caseStudyTitle} — chart q3`} loading="lazy" decoding="async" />
+          <ConsultationChart title="Doctor consultation volume in Q3" data={appointmentMetrics.q3} series={appointmentSeries} className="appointment-chart" />
           <p className="case-study-caption">{"Doctor consultation volume in Q3"}</p>
           <ul className="case-study-legend">
           <li>
@@ -109,7 +124,7 @@ export default function Doctor() {
           <h3 className="case-study-heading">{"Potential Risks"}</h3>
           <ul className="content-list">
           <li className="list-content">{"Users purchasing consultation sessions but not utilizing them: Solution: We will send periodic reminders through the app, encouraging users to return and use their remaining consultation credits. This ensures they do not miss opportunities for healthcare consultations."}</li>
-          <li className="list-content">{"Solution: Conduct surveys to assess the quality of consultations, gathering feedback from users after each session to improve the service. This feedback will help enhance care quality and ensure user satisfaction."}</li>
+          <li className="list-content" data-reveal="none" style={{ opacity: 1 }}>{"Solution: Conduct surveys to assess the quality of consultations, gathering feedback from users after each session to improve the service. This feedback will help enhance care quality and ensure user satisfaction."}</li>
           </ul>
         </div>
       </section>

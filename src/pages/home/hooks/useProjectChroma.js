@@ -1,10 +1,10 @@
 import { useEffect } from 'react';
 
 // One shared spotlight crosses project images without changing page scrolling.
-export default function useProjectChroma(root) {
+export default function useProjectChroma(root, areaSelector = '.portfolio-journey', imageSelector = '.portfolio-job-project', activeClass = 'has-project-chroma', radius = 320) {
   useEffect(() => {
-    const area = root.current.querySelector('.portfolio-journey');
-    const images = [...area.querySelectorAll('.portfolio-job-project')];
+    const area = areaSelector ? root.current.querySelector(areaSelector) : root.current;
+    const images = [...area.querySelectorAll(imageSelector)];
     const pointer = matchMedia('(hover: hover) and (pointer: fine)');
     const reduced = matchMedia('(prefers-reduced-motion: reduce)');
     const supported = CSS.supports('mask-image', 'radial-gradient(black, transparent)')
@@ -31,7 +31,7 @@ export default function useProjectChroma(root) {
         }
       });
       boundsDirty = true;
-    }, { rootMargin: '320px' });
+    }, { rootMargin: `${radius}px` });
     images.forEach(image => visibility.observe(image));
     const enabled = () => supported && pointer.matches && !reduced.matches;
     const paint = () => {
@@ -42,8 +42,8 @@ export default function useProjectChroma(root) {
         boundsDirty = false;
       }
       bounds.forEach(({ image, box }) => {
-        if (!power || x < box.left - 320 || x > box.right + 320
-          || y < box.top - 320 || y > box.bottom + 320) {
+        if (!power || x < box.left - radius || x > box.right + radius
+          || y < box.top - radius || y > box.bottom + radius) {
           if (lit.delete(image)) image.style.removeProperty('--chroma-power');
           return;
         }
@@ -69,7 +69,8 @@ export default function useProjectChroma(root) {
     };
     const wake = () => { if (!frame) frame = requestAnimationFrame(tick); };
     const move = event => {
-      if (!enabled() || event.target.closest('[data-job-revealing]') || event.pointerType === 'touch') return;
+      if (!enabled() || document.documentElement.hasAttribute('data-route-transition')
+        || event.target.closest('[data-job-revealing]') || event.pointerType === 'touch') return;
       targetX = event.clientX;
       targetY = event.clientY;
       if (!primed || power < 0.02) { x = targetX; y = targetY; primed = true; }
@@ -89,11 +90,12 @@ export default function useProjectChroma(root) {
     };
     const preference = () => {
       reset();
-      area.classList.toggle('has-project-chroma', enabled());
+      area.classList.toggle(activeClass, enabled());
     };
     preference();
     const host = root.current;
     host.addEventListener('portfolio:project-layout', reset);
+    host.addEventListener('portfolio:route-visibility', reset);
     const layout = new ResizeObserver(() => { boundsDirty = true; });
     layout.observe(area);
     images.forEach(image => layout.observe(image));
@@ -108,14 +110,15 @@ export default function useProjectChroma(root) {
     return () => {
       reset();
       host.removeEventListener('portfolio:project-layout', reset);
+      host.removeEventListener('portfolio:route-visibility', reset);
       visibility.disconnect();
       layout.disconnect();
-      area.classList.remove('has-project-chroma');
+      area.classList.remove(activeClass);
       images.forEach(image => {
         image.style.removeProperty('--chroma-x');
         image.style.removeProperty('--chroma-y');
       });
       listeners.forEach(([target, event, handler]) => target.removeEventListener(event, handler));
     };
-  }, [root]);
+  }, [root, areaSelector, imageSelector, activeClass, radius]);
 }

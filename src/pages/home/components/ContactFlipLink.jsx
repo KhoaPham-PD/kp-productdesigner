@@ -4,7 +4,7 @@ import gsap from 'gsap';
 // Two faces per glyph, inspired by Magic UI Text 3D Flip's top rotation.
 export default function ContactFlipLink({
   as: Tag = 'a', href, children, className = 'contact-flip-link',
-  textClassName = '', prefix, ref: forwardedRef, 'aria-label': ariaLabel, ...props
+  textClassName = '', prefix, reveal = false, ref: forwardedRef, 'aria-label': ariaLabel, ...props
 }) {
   const link = useRef(null);
   const animation = useRef(null);
@@ -38,10 +38,7 @@ export default function ContactFlipLink({
       .set(rotors, { clearProps: 'transform' });
   };
 
-  return <Tag {...props} ref={link} className={className} href={href} aria-label={ariaLabel ?? text}
-    onMouseEnter={() => {
-      if (matchMedia('(hover: hover) and (pointer: fine)').matches) flip();
-    }} onFocus={flip}>
+  const content = <>
     {prefix}
     <span className={`portfolio-contact-mask ${textClassName}`} aria-hidden="true">
       <span className="portfolio-contact-line">
@@ -55,5 +52,12 @@ export default function ContactFlipLink({
         </span>)}
       </span>
     </span>
+  </>;
+
+  return <Tag {...props} ref={link} className={className} href={href} aria-label={ariaLabel ?? text}
+    onMouseEnter={() => {
+      if (matchMedia('(hover: hover) and (pointer: fine)').matches) flip();
+    }} onFocus={flip}>
+    {reveal ? <span className="portfolio-menu-reveal">{content}</span> : content}
   </Tag>;
 }
