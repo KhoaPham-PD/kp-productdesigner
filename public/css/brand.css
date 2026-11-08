@@ -1,0 +1,5 @@
+.khoa-wordmark { display: block; width: 100%; height: auto; overflow: visible; fill: currentColor; }
+.khoa-wordmark text { font-family: Geist, Arial, sans-serif; font-size: 180px; font-weight: 700; letter-spacing: -10px; }
+.logo_hero-wrapper, .logo_footer { gap: 0; }
+.loader__logo-item .khoa-wordmark { width: 100%; height: 100%; }
+.loader__logo-item { color: var(--light-bg); }
