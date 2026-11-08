@@ -99,6 +99,7 @@ html.lenis body {
 }
 </style>
   <link href="/css/brand.css" rel="stylesheet">
+  <link href="/css/career.css" rel="stylesheet">
 </head>
 <body data-theme-nav="light" data-bg-nav="light" class="body">
   <div class="code-embed w-embed">
@@ -1207,144 +1208,25 @@ document.addEventListener('DOMContentLoaded', function() {
         </div>
         <div data-rows-mobile="6" data-shutter-scroll-transition="" data-rows="16" data-rows-tablet="10" class="shutter-scroll-transition"></div>
       </section>
-      <section id="services" data-theme-section="dark" class="services_wrap section-dark">
-        <div class="container">
-          <div class="services_label-wrap">
-            <div class="label light">Career Journey</div>
-            <div class="divider_wrap">
-              <div id="w-node-_182281a3-5fa6-01b0-05e7-705d4cb0cd9f-52d1f8b2" class="work_divider light"></div>
-            </div>
-          </div>
-          <div class="services_grid-wrap">
-            <div id="w-node-_93719673-cf5a-1e6e-4b08-89809129d45f-52d1f8b2" class="services_img-wrap"><img data-service-image="0" class="services_img-item" src="/images/R-mockups-MacBook-Air-15-inch-small.webp" alt="Open laptop on an orange cushioned chair showing a webpage titled &#x27;About Japan Series: Documentary&#x27; with text describing photography in Japan." sizes="(max-width: 1125px) 100vw, 1125px" loading="lazy" srcset="/images/R-mockups-MacBook-Air-15-inch-small-p-500.webp 500w, /images/R-mockups-MacBook-Air-15-inch-small-p-800.webp 800w, /images/R-mockups-MacBook-Air-15-inch-small.webp 1125w"><img data-service-image="1" class="services_img-item" src="/images/scene_2026-07-16.webp" alt="Hand holding a tablet displaying an underwater fashion website with models swimming and a promotional black and white image of a woman in a swimsuit with a &#x27;Shop Now&#x27; button." sizes="(max-width: 1500px) 100vw, 1500px" loading="lazy" srcset="/images/e5739d99d0e44d0c86fb8c6d981cbc4c_scene_2026-07-16-p-500.webp 500w, /images/e5739d99d0e44d0c86fb8c6d981cbc4c_scene_2026-07-16-p-800.webp 800w, /images/e5739d99d0e44d0c86fb8c6d981cbc4c_scene_2026-07-16-p-1080.webp 1080w, /images/scene_2026-07-16.webp 1500w"><img data-service-image="2" class="services_img-item" src="/images/iPhone-16-Pro.webp" alt="Smartphone laying on a concrete surface displaying a webpage about Japanese series documentaries and street opera with an image of a car on a city street at night." sizes="(max-width: 1500px) 100vw, 1500px" loading="lazy" srcset="/images/3d3f59f37055c5d4edcc649cd0990b30_iPhone-16-Pro-p-500.webp 500w, /images/3d3f59f37055c5d4edcc649cd0990b30_iPhone-16-Pro-p-800.webp 800w, /images/3d3f59f37055c5d4edcc649cd0990b30_iPhone-16-Pro-p-1080.webp 1080w, /images/iPhone-16-Pro.webp 1500w">
-              <div data-service-image="3" class="services_img-item video"><img src="/images/DSCF5224.webp" loading="lazy" sizes="100vw" srcset="/images/DSCF5224-p-500.webp 500w, /images/DSCF5224-p-800.webp 800w, /images/DSCF5224-p-1080.webp 1080w, /images/DSCF5224.webp 1560w" alt="Living room with a large maroon sofa with cushions, wooden floor, sheer curtains letting sunlight through a window and door, framed bird artwork on the wall, a small black side table in front of the sofa, and a wall-mounted TV on the right with some plants nearby. " class="services_img-item mobile-only">
-                <div class="embed-video w-embed"><video muted="" loop="" playsinline="" preload="none" poster="/images/DSCF5224.webp" data-src="/videos/Vergnani-Clip-Casa-Compressed-1.mp4" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; display: block"></video></div>
-              </div>
-            </div>
-            <div id="w-node-_93719673-cf5a-1e6e-4b08-89809129d464-52d1f8b2" class="services_list-wrap">
-              <div data-service-trigger="0" class="service_list-element">Website Strategy</div>
-              <div data-service-trigger="1" class="service_list-element">Website Design</div>
-              <div data-service-trigger="2" class="service_list-element">Website Development</div>
-              <div data-service-trigger="3" class="service_list-element">Images and Video</div>
-            </div>
-            <div class="code-embed w-embed w-script">
-              <script>
-const triggers = document.querySelectorAll('[data-service-trigger]');
-const images = document.querySelectorAll('[data-service-image]');
-const serviceVideo = document.querySelector('[data-service-image="3"] video');
-let currentIndex = null;
-let videoLoaded = false;
-const isTouchDevice = () => window.matchMedia('(hover: none)').matches;
-const videoEnabled = () => window.innerWidth > 991;
-function loadServiceVideo() {
-  if (videoLoaded || !serviceVideo || !videoEnabled()) return;
-  videoLoaded = true;
-  serviceVideo.preload = 'auto';
-  serviceVideo.src = serviceVideo.dataset.src;
-  serviceVideo.load();
-}
-function activate(index) {
-  if (index === currentIndex) return;
-  const target = document.querySelector(`[data-service-image="${index}"]`);
-  const activeTrigger = document.querySelector(`[data-service-trigger="${index}"]`);
-  gsap.to(images, { opacity: 0, duration: 0.3, ease: 'power2.out' });
-  gsap.to(target, { opacity: 1, duration: 0.3, ease: 'power2.out' });
-  triggers.forEach((t) => t.classList.remove('is-active'));
-  if (activeTrigger) activeTrigger.classList.add('is-active');
-  if (serviceVideo && videoEnabled()) {
-    if (String(index) === '3') {
-      loadServiceVideo();
-      const p = serviceVideo.play();
-      if (p) p.catch(() => {});
-    } else {
-      serviceVideo.pause();
-    }
-  }
-  currentIndex = index;
-}
-document.addEventListener('DOMContentLoaded', () => activate('0'));
-triggers.forEach((trigger) => {
-  trigger.addEventListener('mouseenter', () => {
-    if (!isTouchDevice()) {
-      loadServiceVideo();
-      activate(trigger.getAttribute('data-service-trigger'));
-    }
-  });
-  trigger.addEventListener('click', () => {
-    if (isTouchDevice()) {
-      activate(trigger.getAttribute('data-service-trigger'));
-    }
-  });
-});
-  const servicesSection = serviceVideo ? serviceVideo.closest('section') : null;
-if (servicesSection && 'IntersectionObserver' in window) {
-  const io = new IntersectionObserver((entries) => {
-    if (entries[0].isIntersecting) {
-      loadServiceVideo();
-      io.disconnect();
-    }
-  }, { rootMargin: '600px 0px' });
-  io.observe(servicesSection);
-}
-</script>
-            </div>
-            <div class="code-embed w-embed">
-              <style>
-  [data-service-trigger] {
-    display: flex;
-    align-items: center;
-    gap: 0.5em;
-  }
-  [data-service-trigger]::after {
-    content: '';
-    width: 0.2em;
-    height: 0.2em;
-    border-radius: 50%;
-    background-color: currentColor;
-    flex-shrink: 0;
-    opacity: 0;
-    transform: translateX(0.5em);
-    transition:
-      opacity 0.2s cubic-bezier(0.4, 0, 0.2, 1),
-      transform 0.2s cubic-bezier(0.4, 0, 0.2, 1);
-    align-self: center;
-    margin-bottom: -0.125em;
-  }
-  [data-service-trigger].is-active::after {
-    opacity: 1;
-    transform: translateX(0);
-  }
-  [data-service-trigger] {
-    opacity: 0.4;
-    transition: opacity 0.3s ease;
-  }
-  [data-service-trigger].is-active {
-    opacity: 1;
-  }
-.mobile-only {
-  display: none;
-}
-@media (max-width: 991px) {
-  .mobile-only {
-    display: block;
-  }
-  [data-service-image="3"] video {
-    display: none;
-  }
-}
-.services_img-item.mobile-only {
-  opacity: 1 !important;
-}
-</style>
-            </div>
-          </div>
-          <div class="services_slogan-wrap">
-            <div id="w-node-_668d90f7-c990-efb8-3abc-8bccda607bbd-52d1f8b2" class="slogan_wrap-inner">
-              <div data-highlight-text="" class="slogan_text">One point of contact, from start to finish.<br>Nothing gets lost between different suppliers.<br><br>From strategy to post-launch support, everything works toward one thing: a website that holds together and actually delivers.</div>
-            </div>
-          </div>
-        </div>
-      </section>
+      <section id="services" data-theme-section="dark" class="services_wrap section-dark career-journey" aria-labelledby="journey-title"><div class="container" id="career-journey"><div class="career-heading"><h2 id="journey-title">Career Journey</h2><span class="career-heading-line" aria-hidden="true"></span></div><div class="career-jobs">
+<article class="career-job" aria-label="Nobiware"><div class="career-job-meta"><p class="career-dates">2025 <span aria-hidden="true">—</span> Present</p><h3>Nobiware</h3></div><ul class="career-projects" aria-label="Projects at Nobiware">
+<li><div class="career-project"><div class="career-image-wrap" style="--project-image: url('/images/career/banner-emr.webp')"><img src="/images/career/banner-emr.webp" alt="eChart - Electronic Medical Records (EMR) Management System" loading="lazy" width="800" height="500"></div><h4>eChart - Electronic Medical Records (EMR) Management System</h4></div></li>
+<li><div class="career-project"><div class="career-image-wrap" style="--project-image: url('/images/career/banner-solidchart.webp')"><img src="/images/career/banner-solidchart.webp" alt="SolidChart - Patient Medical Records Management App" loading="lazy" width="800" height="500"></div><h4>SolidChart - Patient Medical Records Management App</h4></div></li>
+</ul></article>
+<article class="career-job" aria-label="Medigo Software"><div class="career-job-meta"><p class="career-dates">2023 <span aria-hidden="true">—</span> 2025</p><h3>Medigo Software</h3></div><ul class="career-projects" aria-label="Projects at Medigo Software">
+<li><div class="career-project"><div class="career-image-wrap" style="--project-image: url('/images/career/banner-medigo.webp')"><img src="/images/career/banner-medigo.webp" alt="Rethinking the cost of logging in" loading="lazy" width="800" height="500"></div><h4>Rethinking the cost of logging in</h4></div></li>
+<li><div class="career-project"><div class="career-image-wrap" style="--project-image: url('/images/career/banner-doctor.webp')"><img src="/images/career/banner-doctor.webp" alt="More Appointments, Fewer Cancellations" loading="lazy" width="800" height="500"></div><h4>More Appointments, Fewer Cancellations</h4></div></li>
+<li><div class="career-project"><div class="career-image-wrap" style="--project-image: url('/images/career/banner-tips.webp')"><img src="/images/career/banner-tips.webp" alt="Making room for a little extra thanks" loading="lazy" width="800" height="500"></div><h4>Making room for a little extra thanks</h4></div></li>
+</ul></article>
+<article class="career-job" aria-label="Antoree"><div class="career-job-meta"><p class="career-dates">2022 <span aria-hidden="true">—</span> 2023</p><h3>Antoree</h3></div><ul class="career-projects" aria-label="Projects at Antoree">
+<li><div class="career-project"><div class="career-image-wrap" style="--project-image: url('/images/career/banner-cms.webp')"><img src="/images/career/banner-cms.webp" alt="Courses Management App" loading="lazy" width="800" height="500"></div><h4>Courses Management App</h4></div></li>
+</ul></article>
+<article class="career-job" aria-label="Alta Media"><div class="career-job-meta"><p class="career-dates">2020 <span aria-hidden="true">—</span> 2022</p><h3>Alta Media</h3></div><ul class="career-projects" aria-label="Projects at Alta Media">
+<li><div class="career-project"><div class="career-image-wrap" style="--project-image: url('/images/career/banner-nuti.webp')"><img src="/images/career/banner-nuti.webp" alt="Nutrition House VR 360" loading="lazy" width="800" height="500"></div><h4>Nutrition House VR 360</h4></div></li>
+<li><div class="career-project"><div class="career-image-wrap" style="--project-image: url('/images/career/banner-llv.webp')"><img src="/images/career/banner-llv.webp" alt="Lac Loc Vang Campaign" loading="lazy" width="800" height="500"></div><h4>Lac Loc Vang Campaign</h4></div></li>
+<li><div class="career-project"><div class="career-image-wrap" style="--project-image: url('/images/career/banner-pepsi.webp')"><img src="/images/career/banner-pepsi.webp" alt="Pepsi Karaoke Challenge" loading="lazy" width="800" height="500"></div><h4>Pepsi Karaoke Challenge</h4></div></li>
+</ul></article>
+</div></div></section>
       <div class="faq_footer-main">
         
         <footer id="contact" data-theme-section="light" data-footer-parallax="" class="footer-wrap">
@@ -1995,5 +1877,6 @@ gsap.from('.logo_hero-wrapper', {
     initHighlightText();
   });
 </script>
+  <script src="/js/career.js" defer></script>
 </body>
 </html>
