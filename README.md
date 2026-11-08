@@ -11,7 +11,6 @@ npm run dev
 ```
 
 Open http://localhost:5173/en. English is also available at `/`.
-The Italian version is `/it.html`.
 
 ```sh
 npm run build
@@ -23,7 +22,6 @@ The deployable output is `dist/`, with an explicit `/en/index.html`.
 ## Source
 
 - `index.html`: English markup and inline interactions.
-- `public/it.html`: Italian markup.
 - `public/css/`: original responsive styles.
 - `public/fonts/`, `public/images/`, `public/videos/`: local media.
 - `public/js/`, `public/vendor/`: Webflow and animation runtimes.

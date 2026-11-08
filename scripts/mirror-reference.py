@@ -43,6 +43,8 @@ def main():
     html = re.sub(r'((?:src|href|poster)=\")(images/|css/|js/)', r'\1/\2', html)
     html = re.sub(r'(srcset=\")([^\"]+)', lambda m: m[1] + re.sub(r'(?<![/\w])images/', '/images/', m[2]), html)
     html = html.replace('lang="it"', 'lang="en"', 1)
+    html = re.sub(r"<a class='english-button w-button' href='/'>IT</a>", '', html)
+    html = re.sub(r'<link[^>]*hreflang="(?:it|x-default)"[^>]*>', '', html)
     (ROOT / 'index.html').write_text(html)
     parser = Assets()
     parser.feed(html)
