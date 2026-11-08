@@ -1,39 +1,21 @@
 @font-face {
-  font-family: Geist;
-  src: url('../fonts/Geist-Medium.woff2') format("woff2");
-  font-weight: 500;
+  font-family: 'Switzer';
+  src: url('/fonts/Switzer/Switzer-Variable.woff2') format('woff2');
+  font-weight: 100 900;
   font-style: normal;
   font-display: swap;
 }
-
 @font-face {
-  font-family: Geist;
-  src: url('../fonts/Geist-SemiBold.woff2') format("woff2");
-  font-weight: 600;
-  font-style: normal;
+  font-family: 'Switzer';
+  src: url('/fonts/Switzer/Switzer-VariableItalic.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: italic;
   font-display: swap;
 }
-
 @font-face {
-  font-family: Geist;
-  src: url('../fonts/Geist-Bold.woff2') format("woff2");
-  font-weight: 700;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: Geistmono;
-  src: url('../fonts/GeistMono-SemiBold.woff2') format("woff2");
-  font-weight: 600;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: Funneldisplay Variablefont Wght;
-  src: url('../fonts/FunnelDisplay-VariableFont_wght.ttf') format("truetype");
-  font-weight: 300 800;
+  font-family: 'Cabinet Grotesk';
+  src: url('/fonts/CabinetGrotesk/Fonts/WEB/fonts/CabinetGrotesk-Variable.woff2') format('woff2');
+  font-weight: 100 900;
   font-style: normal;
   font-display: swap;
 }
@@ -70,7 +52,7 @@ h3 {
 
 .body {
   background-color: var(--light-bg);
-  font-family: Geist, Arial, sans-serif;
+  font-family: Switzer, Arial, sans-serif;
   font-weight: 600;
 }
 
@@ -212,7 +194,7 @@ h3 {
 
 .button-043__text {
   letter-spacing: -.04em;
-  font-family: Geist, Arial, sans-serif;
+  font-family: Switzer, Arial, sans-serif;
   font-size: 1em;
   font-weight: 500;
 }
@@ -295,7 +277,7 @@ h3 {
   letter-spacing: -.04em;
   margin-top: 0;
   margin-bottom: 0;
-  font-family: Geist, Arial, sans-serif;
+  font-family: Switzer, Arial, sans-serif;
   font-size: 1.3em;
   font-weight: 600;
   line-height: 1.2em;
@@ -441,13 +423,13 @@ h3 {
   max-width: 23.5em;
   color: var(--p_paragraph-darker);
   margin-bottom: 0;
-  font-family: Geist, Arial, sans-serif;
+  font-family: Switzer, Arial, sans-serif;
   line-height: 1.2em;
 }
 
 .work_number {
   color: var(--p_paragraph-darker);
-  font-family: Geistmono, Arial, sans-serif;
+  font-family: Switzer, Arial, sans-serif;
   font-size: .75em;
   line-height: 1em;
 }
@@ -456,7 +438,7 @@ h3 {
   color: var(--dark-bg);
   margin-top: 0;
   margin-bottom: 0;
-  font-family: Geist, Arial, sans-serif;
+  font-family: Switzer, Arial, sans-serif;
   font-size: 2em;
   font-weight: 600;
 }
@@ -473,7 +455,7 @@ h3 {
   color: var(--tag_text);
   border-radius: .2em;
   padding: .5em;
-  font-family: Geist, Arial, sans-serif;
+  font-family: Switzer, Arial, sans-serif;
   font-size: .75em;
   line-height: 1.1em;
 }
@@ -579,7 +561,7 @@ h3 {
 }
 
 .slogan_text {
-  font-family: Geist, Arial, sans-serif;
+  font-family: Switzer, Arial, sans-serif;
   line-height: 1.2;
 }
 
@@ -638,7 +620,7 @@ h3 {
 
 .label {
   color: var(--dark-bg);
-  font-family: Geist, Arial, sans-serif;
+  font-family: Switzer, Arial, sans-serif;
   font-size: 1.2em;
   font-weight: 600;
 }
@@ -653,7 +635,7 @@ h3 {
   letter-spacing: -.04em;
   margin-top: 0;
   margin-bottom: 0;
-  font-family: Geist, Arial, sans-serif;
+  font-family: Switzer, Arial, sans-serif;
   font-size: 4em;
   line-height: 1.1;
 }
@@ -674,7 +656,7 @@ h3 {
 .faq-q-text {
   color: var(--light-bg);
   letter-spacing: -.04em;
-  font-family: Geist, Arial, sans-serif;
+  font-family: Switzer, Arial, sans-serif;
 }
 
 .c-faq-a {
@@ -717,7 +699,7 @@ h3 {
   color: var(--p_paragraph);
   letter-spacing: -.04em;
   margin-bottom: 0;
-  font-family: Geist, Arial, sans-serif;
+  font-family: Switzer, Arial, sans-serif;
   font-size: .8em;
   line-height: 1.6em;
 }
@@ -767,7 +749,7 @@ h3 {
 .cta_text {
   color: var(--light-bg);
   letter-spacing: -.04em;
-  font-family: Geist, Arial, sans-serif;
+  font-family: Switzer, Arial, sans-serif;
   font-size: 2em;
   line-height: 1;
 }
@@ -835,7 +817,7 @@ h3 {
   align-items: center;
   margin-bottom: 0;
   padding: 0;
-  font-family: Geistmono, Arial, sans-serif;
+  font-family: Switzer, Arial, sans-serif;
   font-size: .75em;
   font-weight: 600;
   line-height: 1;
@@ -846,7 +828,7 @@ h3 {
   color: var(--dark-bg);
   letter-spacing: -.04em;
   padding-bottom: 1px;
-  font-family: Geist, Arial, sans-serif;
+  font-family: Switzer, Arial, sans-serif;
   font-weight: 600;
   line-height: 1;
   text-decoration: none;
@@ -906,7 +888,7 @@ h3 {
   justify-content: flex-start;
   align-items: center;
   margin-bottom: 0;
-  font-family: Geistmono, Arial, sans-serif;
+  font-family: Switzer, Arial, sans-serif;
   font-size: .75em;
   line-height: 1;
   text-decoration: none;
@@ -948,7 +930,7 @@ h3 {
 
 .service_list-element {
   padding-bottom: .14em;
-  font-family: Geist, Arial, sans-serif;
+  font-family: Switzer, Arial, sans-serif;
   position: relative;
 }
 
@@ -1041,7 +1023,7 @@ h3 {
   align-items: center;
   margin-bottom: 0;
   padding: 0;
-  font-family: Geist, Arial, sans-serif;
+  font-family: Switzer, Arial, sans-serif;
   font-weight: 600;
   line-height: 1;
   display: flex;
@@ -1058,7 +1040,7 @@ h3 {
   align-items: center;
   margin-bottom: 0;
   padding: 0;
-  font-family: Geistmono Wght;
+  font-family: Switzer;
   font-size: .75em;
   font-weight: 600;
   line-height: 1;
@@ -1197,7 +1179,7 @@ h3 {
   user-select: none;
   margin-top: 0;
   margin-bottom: 0;
-  font-family: Geist, Arial, sans-serif;
+  font-family: Switzer, Arial, sans-serif;
   font-size: 4em;
   font-weight: 600;
   line-height: 1;
@@ -1308,7 +1290,7 @@ h3 {
 .nav-logo-text {
   letter-spacing: -.06em;
   padding-right: .1em;
-  font-family: Funneldisplay Variablefont Wght, Trebuchet MS, sans-serif;
+  font-family: 'Cabinet Grotesk', Trebuchet MS, sans-serif;
   font-size: 1.1em;
   font-weight: 600;
   line-height: 1;
@@ -1357,7 +1339,7 @@ h3 {
 }
 
 .nav_link-text.copia {
-  font-family: Geist, Arial, sans-serif;
+  font-family: Switzer, Arial, sans-serif;
   position: absolute;
   top: 0%;
 }
@@ -1398,7 +1380,7 @@ h3 {
   flex-flow: column;
   justify-content: center;
   align-items: center;
-  font-family: Geistmono, Arial, sans-serif;
+  font-family: Switzer, Arial, sans-serif;
   font-size: .75em;
   font-weight: 500;
   line-height: 1;
@@ -1493,7 +1475,7 @@ h3 {
   justify-content: flex-start;
   align-items: center;
   margin-bottom: 0;
-  font-family: Geistmono, Arial, sans-serif;
+  font-family: Switzer, Arial, sans-serif;
   font-size: .75em;
   line-height: 1;
   text-decoration: none;
@@ -2514,38 +2496,3 @@ h3 {
 }
 
 
-@font-face {
-  font-family: 'Geist';
-  src: url('../fonts/Geist-Medium.woff2') format('woff2');
-  font-weight: 500;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: 'Geist';
-  src: url('../fonts/Geist-SemiBold.woff2') format('woff2');
-  font-weight: 600;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: 'Geist';
-  src: url('../fonts/Geist-Bold.woff2') format('woff2');
-  font-weight: 700;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: 'Geistmono';
-  src: url('../fonts/GeistMono-SemiBold.woff2') format('woff2');
-  font-weight: 600;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: 'Funneldisplay Variablefont Wght';
-  src: url('../fonts/FunnelDisplay-VariableFont_wght.ttf') format('truetype');
-  font-weight: 300 800;
-  font-style: normal;
-  font-display: swap;
-}
