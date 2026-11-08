@@ -4,12 +4,6 @@
 .loader__logo-item .khoa-wordmark { width: 100%; height: 100%; }
 .loader__logo-item { color: var(--light-bg); }
 .nav_btn-wrap { display: none; }
-@media screen and (max-width: 767px) {
-  .underlay-nav__container { grid-template-columns: auto 1fr; gap: 12px; }
-  .underlay-nav__container > .nav_logo-wrap,
-  .underlay-nav__container > .nav_link-wrap { grid-area: auto !important; }
-  .underlay-nav__container > .nav_link-wrap { display: flex; justify-content: flex-end; gap: 4px; font-size: 12px; white-space: nowrap; }
-}
 
 .nav-logo-image { display: block; width: 40px; height: 40px; object-fit: contain; }
 
@@ -32,3 +26,30 @@
   font-weight: 800;
 }
 #contact { scroll-margin-top: 80px; }
+
+/* Let the navigation use its natural width instead of two fixed grid columns. */
+.underlay-nav__container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+}
+.nav_logo-wrap { flex: 0 0 auto; }
+.underlay-nav__container > .nav_link-wrap {
+  display: flex;
+  flex: 0 0 auto;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 8px;
+  width: max-content;
+}
+.nav_link, .nav-underlink-link {
+  flex: 0 0 auto;
+  white-space: nowrap;
+}
+.nav_link-text { white-space: nowrap; }
+.nav_link-text.copia { left: .5em; width: max-content; }
+@media screen and (max-width: 767px) {
+  .underlay-nav__container { gap: 12px; padding: 16px; }
+  .underlay-nav__container > .nav_link-wrap { gap: 4px; font-size: 12px; }
+}
