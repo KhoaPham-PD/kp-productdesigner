@@ -12,7 +12,7 @@ export default function useHomeLineReveal(root) {
     if (!('IntersectionObserver' in window)) return;
     const targets = [...host.querySelectorAll(
       '.portfolio-intro h1, .portfolio-heading > p, .portfolio-intro-copy > p, '
-      + '.portfolio-about h2, .portfolio-bio, .portfolio-about blockquote',
+      + '.portfolio-about h2, .portfolio-about blockquote',
     )];
     const media = gsap.matchMedia();
     media.add('(prefers-reduced-motion: no-preference)', () => {
@@ -61,10 +61,11 @@ export default function useHomeLineReveal(root) {
           if (split) splits.push(split);
           const masks = split ? split.masks : fixedMasks;
           const lines = split ? split.lines : fixedMasks.map(mask => mask.firstElementChild);
+          const isHero = !!owner.closest('.portfolio-intro');
           lines.forEach((line, index) => {
-            const animation = gsap.fromTo(line, { yPercent: 115, opacity: 0 }, {
-              yPercent: 0, opacity: 1, duration: 0.9,
-              delay: Math.min(index * 0.1, 0.3), ease: 'power3.out', paused: true,
+            const animation = gsap.fromTo(line, { yPercent: isHero ? 110 : 115, opacity: isHero ? 1 : 0 }, {
+              yPercent: 0, opacity: 1, duration: isHero ? 0.8 : 0.9,
+              delay: Math.min(index * (isHero ? 0.08 : 0.1), 0.3), ease: isHero ? 'expo.out' : 'power3.out', paused: true,
               clearProps: 'transform,opacity', onComplete: () => observer.unobserve(masks[index]),
             });
             entries.set(masks[index], { owner, line, animation });

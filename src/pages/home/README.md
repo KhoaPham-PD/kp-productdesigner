@@ -2,13 +2,41 @@
 
 Home uses native document scrolling. `useHomeNavigation` updates the active menu
 section, jumps to menu destinations, and restores the Career Journey deep link.
-There are no page transitions, scroll snapping, or sticky content headings.
+Home sections have no scroll snapping or sticky content headings. Route changes
+use the existing slice overlay independently of the Intro-to-About scroll shutter.
+
+## Hero atmosphere and section transition
+
+`useHeroMotion` owns 0–40% parallax on the decorative background, with linear ease,
+scrub true and clamp(top top) → clamp(bottom top). Heading/copy have no additional
+scroll transforms. Intro lines rise from 110% using a 0.8s expo-out reveal with an
+80ms line stagger. The decorative CSS gradient uses cream/beige/charcoal tones,
+slow transform-only loops and a gentle desktop pointer offset. It is an original
+CSS background rather than a copied Unicorn Studio export. Ambient loops pause
+offscreen, while menus/routes cover the page, and in hidden tabs.
+
+The Intro-to-About shutter scrubs reversible horizontal strips from bottom to top,
+using 16/10/6 strips at desktop/tablet/mobile widths. It is positioned inside Intro
+and matches the reference timing: bottom 60% → bottom top, scrub 2.3,
+duration 0.1 and a 0.01 stagger per strip from the end. It is independent of routes
+and does not change section heights or navigation offsets. Reduced motion disables
+parallax, pointer movement, gradient loops and the shutter, retaining a static
+background and readable content. Native document scrolling is retained.
+
+`useSectionMotion` applies the same cover timing to About → Career, using the
+Career background color. About retains its layout with a subtle dot pattern;
+its bio now uses a reversible character highlight (20% → 100% opacity,
+top 90% → center 40%, scrub true) rather than a competing line entrance.
+Desktop portraits and project images move inside their clipped frames; parent
+row entrances remain independent. No new sections or footer content are added.
+All section scroll effects are reverted on unmount or reduced-motion changes.
 
 ## Motion ownership and timing
 
 | Content | Owner | Trigger | Motion |
 | --- | --- | --- | --- |
-| Hero / About text | `useHomeLineReveal` | Each line, 35% visible above the bottom 10% inset | Line mask + fade, 0.9s, 0.1s line stagger |
+| Hero / About headings and quote | `useHomeLineReveal` | Each line, 35% visible above the bottom 10% inset | Hero: 0.8s/0.08s; About: 0.9s/0.1s |
+| About bio / image / Career images | `useSectionMotion` | Scroll position | Character highlight and desktop image parallax |
 | Career Journey heading | `useCareerRowReveal` | The actual heading enters the viewport | Fixed line mask + fade, 0.9s |
 | Date / divider / company / project cards | `useCareerRowReveal` | Each company row enters the viewport, after 65% of the heading animation | One shared 24px rise/fade, 0.75s, no stagger |
 | Contact / scroll to explore | `useFooterReveal` | Controls enter the full viewport | Fixed mask + fade, 0.85s |

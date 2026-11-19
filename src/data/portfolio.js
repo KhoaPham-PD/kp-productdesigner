@@ -54,5 +54,5 @@ export const careerProjects = [
     .filter(([company]) => company !== 'Medigo Software')
     .map(([company, title, path, banner]) => [company, title, path, homeThumbnails[path] ?? banner]),
   ...medigoCaseStudies.map(({ title, href }) => ['Medigo Software', title, href, homeThumbnails[href]]),
-  ['Nobiware', 'SolidChart - Patient Medical Records Management App', '/solidchart', homeThumbnails['/solidchart']],
+  ['Nobiware', 'SolidChart - Connecting Patients with Clinics Before and After Every Visit', '/solidchart', homeThumbnails['/solidchart']],
 ];

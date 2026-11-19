@@ -4,6 +4,8 @@ import useHomeNavigation from './hooks/useHomeNavigation';
 import useProjectChroma from './hooks/useProjectChroma';
 import useHomeLineReveal from './hooks/useHomeLineReveal';
 import useAvatarReveal from './hooks/useAvatarReveal';
+import useHeroMotion from './hooks/useHeroMotion';
+import useSectionMotion from './hooks/useSectionMotion';
 import useFooterReveal from './hooks/useFooterReveal';
 import useCareerRowReveal from './hooks/useCareerRowReveal';
 import useMenuTransition from './hooks/useMenuTransition';
@@ -44,6 +46,8 @@ export default function Home() {
   useProjectChroma(root, null, '.portfolio-placeholder', 'has-avatar-chroma', 400);
   useHomeLineReveal(root);
   useAvatarReveal(root);
+  useHeroMotion(root);
+  useSectionMotion(root);
   useFooterReveal(root);
   useCareerRowReveal(root);
 
@@ -85,11 +89,13 @@ export default function Home() {
       <div className="portfolio-viewport" inert={menuOpen} tabIndex={0} aria-label="Portfolio sections">
         <div ref={track} className="portfolio-track">
           <section className="portfolio-panel portfolio-intro" data-panel="0" aria-labelledby="portfolio-title">
+            <div className="portfolio-hero-atmosphere" aria-hidden="true"><div className="portfolio-hero-flow"><div className="portfolio-hero-cloud portfolio-hero-cloud--warm" /><div className="portfolio-hero-cloud portfolio-hero-cloud--ink" /></div></div>
             <div className="portfolio-hero-body">
               <div className="portfolio-heading"><h1 id="portfolio-title" aria-label="KHOA PHAM"><span className="portfolio-name-mask" aria-hidden="true"><span className="portfolio-name-line">KHOA</span></span><span className="portfolio-name-mask" aria-hidden="true"><span className="portfolio-name-line">PHAM</span></span></h1><p>Product Designer</p></div>
               <div className="portfolio-intro-copy"><p>Product Designer based in Ho Chi Minh City - turning complex problems into simple, intuitive experiences.</p><div className="portfolio-placeholder"><img src={avatar} alt="Chân dung Khoa Pham" /><img className="portfolio-avatar-color" src={avatar} alt="" aria-hidden="true" /></div></div>
             </div>
             {footer()}
+            <div className="portfolio-section-shutter" aria-hidden="true">{Array.from({ length: 16 }, (_, index) => <span key={index} />)}</div>
           </section>
           <section className="portfolio-panel portfolio-about" data-panel="1" aria-labelledby="about-title">
             <div className="portfolio-about-body">
@@ -100,6 +106,7 @@ export default function Home() {
                 <blockquote>“Less is more”</blockquote>
               </div>
             </div>
+            <div className="portfolio-section-shutter portfolio-section-shutter--dark" aria-hidden="true">{Array.from({ length: 16 }, (_, index) => <span key={index} />)}</div>
           </section>
           <section className="portfolio-panel portfolio-journey" id="career-journey" data-panel="2" aria-labelledby="journey-title">
                 <div className="portfolio-journey-body">
