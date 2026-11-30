@@ -1,0 +1,96 @@
+#top.page--home > .hero,
+#top.page--home #services > .container {
+  /* Let project cards share the stacking context of the fixed grain overlay. */
+  z-index: auto;
+}
+#top.page--home #services .portfolio-job-project-link {
+  position: relative;
+  z-index: 1000; /* Above .grain (999). */
+}
+
+#services .portfolio-jobs { margin-top: 40px; color: var(--light-bg); }
+#services .portfolio-job { display: grid; grid-template-columns: minmax(160px, 1fr) minmax(0, 3fr); gap: 32px; padding-block: 32px; border-top: 1px solid #d9d9d933; }
+#services .portfolio-job:first-child { border-top: 0; padding-top: 0; }
+#services .portfolio-dates { display: flex; align-items: center; gap: 8px; margin: 0 0 12px; color: #fff; font-size: 14px; font-weight: 500; }
+#services .portfolio-date-divider, #services .portfolio-inline-mask, #services .portfolio-inline-line { display: inline-flex; align-items: center; }
+#services .portfolio-job-company { font-size: 22px; line-height: 1.2; font-weight: 600; letter-spacing: -.03em; margin: 0; }
+#services .portfolio-job-projects { min-width: 0; }
+#services .portfolio-job-projects ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+#services .portfolio-job-project-link { display: block; color: inherit; text-decoration: none; }
+#services .portfolio-job-project { display: block; width: 100%; aspect-ratio: 1.6; background: var(--project-image) center / cover no-repeat; border-radius: 0; }
+#services .portfolio-project-title h3 { margin: 14px 0 0; font: 500 17px/1.4 Switzer, sans-serif; letter-spacing: -.02em; }
+#services .portfolio-job-project-link,
+#services .portfolio-job-project-link:hover,
+#services .portfolio-job-project-link:focus,
+#services .portfolio-job-project-link:focus-visible,
+#services .portfolio-job-project-link:active,
+#services .portfolio-job-project {
+  border: 0;
+  border-radius: 0;
+  outline: none;
+  box-shadow: none;
+}
+#services .portfolio-job-project-link:focus-visible .portfolio-project-title h3 {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+@media (max-width: 991px) { #services .portfolio-job { grid-template-columns: 160px minmax(0, 1fr); gap: 24px; } #services .portfolio-job-projects ul { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px) { #services .portfolio-job { grid-template-columns: 1fr; } #services .portfolio-job-projects ul { gap: 24px 16px; } #services .portfolio-project-title h3 { font-size: 15px; } }
+@media (max-width: 380px) { #services .portfolio-job-projects ul { grid-template-columns: 1fr; } }
+
+/* React Bits Chroma Grid spotlight, adapted without changing the timeline layout. */
+#services .project-chroma-enabled {
+  --chroma-power: 0;
+  --chroma-radius: 260px;
+  --chroma-accent: var(--tag_bg);
+}
+#services .project-chroma-enabled .portfolio-job-project-link {
+  position: relative;
+  isolation: isolate;
+  border-radius: 0;
+}
+#services .project-chroma-enabled .portfolio-job-project {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  background-image: none;
+}
+#services .project-chroma-enabled .portfolio-job-project::before,
+#services .project-chroma-enabled .portfolio-job-project::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 0;
+  box-shadow: none;
+  background: var(--project-image) center / cover no-repeat;
+  pointer-events: none;
+}
+#services .project-chroma-enabled .portfolio-job-project::before {
+  filter: grayscale(1) brightness(.88);
+}
+#services .project-chroma-enabled .portfolio-job-project::after {
+  opacity: var(--chroma-power, 0);
+  -webkit-mask-image: radial-gradient(circle var(--chroma-radius) at var(--chroma-x, -9999px) var(--chroma-y, -9999px), var(--chroma-stops));
+  mask-image: radial-gradient(circle var(--chroma-radius) at var(--chroma-x, -9999px) var(--chroma-y, -9999px), var(--chroma-stops));
+}
+
+#services .project-chroma-enabled .portfolio-job-project-link:focus-visible .portfolio-job-project::after {
+  opacity: 1;
+  -webkit-mask-image: none;
+  mask-image: none;
+}
+
+/* Equal-width images: even height is exactly half the odd height. */
+#services .portfolio-job-projects li:nth-child(odd) .portfolio-job-project {
+  aspect-ratio: auto;
+  height: 0;
+  padding-top: calc(125% + 16px);
+}
+#services .portfolio-job-projects li:nth-child(even) .portfolio-job-project {
+  aspect-ratio: auto;
+  height: 0;
+  padding-top: calc(62.5% + 8px);
+}
+#services .portfolio-job-projects ul {
+  align-items: start;
+}

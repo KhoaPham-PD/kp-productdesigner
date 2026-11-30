@@ -1,0 +1,124 @@
+{
+  "browser": "Chrome headless",
+  "before": {
+    "results": [
+      {
+        "width": 1440,
+        "scrollWidth": 1425,
+        "height": 7987,
+        "loader": "none",
+        "aboutColumns": "648.844px 648.844px",
+        "aboutParagraphs": 4,
+        "filter": "grayscale(1) brightness(0.88)",
+        "divider": "0.984375px",
+        "bg": "rgb(241, 235, 221)",
+        "fonts": [
+          "Switzer",
+          "Cabinet Grotesk"
+        ],
+        "heroCanvas": true,
+        "wave": true,
+        "chroma": true
+      },
+      {
+        "width": 834,
+        "scrollWidth": 819,
+        "height": 9330,
+        "loader": "none",
+        "aboutColumns": "362.078px 362.078px",
+        "aboutParagraphs": 4,
+        "filter": "grayscale(1) brightness(0.88)",
+        "divider": "0.96875px",
+        "bg": "rgb(241, 235, 221)",
+        "fonts": [
+          "Switzer",
+          "Cabinet Grotesk"
+        ],
+        "heroCanvas": true,
+        "wave": true,
+        "chroma": true
+      },
+      {
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 7865,
+        "loader": "none",
+        "aboutColumns": "358px",
+        "aboutParagraphs": 4,
+        "filter": "grayscale(1) brightness(0.88)",
+        "divider": "1px",
+        "bg": "rgb(241, 235, 221)",
+        "fonts": [
+          "Switzer",
+          "Cabinet Grotesk"
+        ],
+        "heroCanvas": true,
+        "wave": true,
+        "chroma": false
+      }
+    ],
+    "errors": [],
+    "failedRequests": []
+  },
+  "productionAfter": {
+    "results": [
+      {
+        "width": 1440,
+        "scrollWidth": 1425,
+        "height": 7987,
+        "loader": "none",
+        "aboutColumns": "648.844px 648.844px",
+        "aboutParagraphs": 4,
+        "filter": "grayscale(1) brightness(0.88)",
+        "divider": "0.984375px",
+        "bg": "rgb(241, 235, 221)",
+        "fonts": [
+          "Switzer",
+          "Cabinet Grotesk"
+        ],
+        "heroCanvas": true,
+        "wave": true,
+        "chroma": true
+      },
+      {
+        "width": 834,
+        "scrollWidth": 819,
+        "height": 9330,
+        "loader": "none",
+        "aboutColumns": "362.078px 362.078px",
+        "aboutParagraphs": 4,
+        "filter": "grayscale(1) brightness(0.88)",
+        "divider": "0.96875px",
+        "bg": "rgb(241, 235, 221)",
+        "fonts": [
+          "Switzer",
+          "Cabinet Grotesk"
+        ],
+        "heroCanvas": true,
+        "wave": true,
+        "chroma": true
+      },
+      {
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 7865,
+        "loader": "none",
+        "aboutColumns": "358px",
+        "aboutParagraphs": 4,
+        "filter": "grayscale(1) brightness(0.88)",
+        "divider": "1px",
+        "bg": "rgb(241, 235, 221)",
+        "fonts": [
+          "Switzer",
+          "Cabinet Grotesk"
+        ],
+        "heroCanvas": true,
+        "wave": true,
+        "chroma": false
+      }
+    ],
+    "errors": [],
+    "failedRequests": []
+  },
+  "layoutMetricsIdentical": true
+}

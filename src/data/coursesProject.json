@@ -1,0 +1,1652 @@
+{
+  "hero": "cms.png",
+  "year": "2023",
+  "role": "Product Designer",
+  "overview": [
+    "Course Management App is an app for learners taking online English classes at Antoree. It helps them track their courses, manage class schedules, and review what they have learned.",
+    "The app focuses on tasks that learners typically need help from their class coordinator to complete: checking their remaining lesson hours, reporting an absence, requesting a schedule change, and confirming lessons. By bringing course information and these tasks into the app, learners can manage them independently."
+  ],
+  "goals": [
+    {
+      "title": "Students can manage their own learning path and keep track of the upcoming class schedule",
+      "items": [
+        "Manage the course: see the name of the teacher, the timetable, the duration of the course (number of hours studied, number of hours not studied), the status of the course.",
+        "Manage resources: learning materials, teaching videos, exercises.",
+        "Manage learning results: tests, test results.",
+        "Update information: change class time, change teacher."
+      ]
+    },
+    {
+      "title": "Students can report their absence and change their schedule",
+      "items": [
+        "Allow students to report absences or change class schedules directly on the app.",
+        "Notify teachers and class administrators when there is a request to report absence or schedule changes.",
+        "Update information: class time after change."
+      ]
+    },
+    {
+      "title": "Confirm the lesson /class time",
+      "items": [
+        "Study time management: students can confirm whether the session has been completed or not.",
+        "Update information: update the status of the session, the duration of the course."
+      ]
+    },
+    {
+      "title": "Review of the session",
+      "items": [
+        "Review to evaluate the quality of each session."
+      ]
+    }
+  ],
+  "process": {
+    "description": "Throughout product development. I follow a user-centric interaction design (UCD) process, addressing their needs at each design stage through relevant and accessible features close to users",
+    "cards": [
+      {
+        "title": "Discover",
+        "icon": "compass.png",
+        "paragraphs": [
+          "User Research",
+          "Problem Research",
+          "Empathize",
+          "Design Strategy"
+        ],
+        "items": []
+      },
+      {
+        "title": "Define",
+        "icon": "search.png",
+        "paragraphs": [
+          "Data Gathering",
+          "Empathy Mapping",
+          "User Interview",
+          "User Persona"
+        ],
+        "items": []
+      },
+      {
+        "title": "Ideate",
+        "icon": "lighting-bulb.png",
+        "paragraphs": [
+          "Brain Storming",
+          "User Flow",
+          "Information Architecture",
+          "Paper Sketch"
+        ],
+        "items": []
+      },
+      {
+        "title": "Design",
+        "icon": "palette.png",
+        "paragraphs": [
+          "Low-Fi Wireframe",
+          "Hi-Fi Wireframe",
+          "Visual Design",
+          "Interaction"
+        ],
+        "items": []
+      }
+    ]
+  },
+  "timeline": {
+    "description": "Research & Design takes two weeks. Development & Collaboration takes six weeks, with release planned for the end of Month 2.",
+    "months": [
+      "Month 1",
+      "Month 2"
+    ],
+    "phases": [
+      {
+        "label": "Research & Design",
+        "weekLabel": "2 weeks"
+      },
+      {
+        "label": "Development & Collaboration",
+        "weekLabel": "6 weeks"
+      },
+      {
+        "label": "Release",
+        "weekLabel": "Release milestone",
+        "milestone": true
+      }
+    ]
+  },
+  "users": [
+    {
+      "title": "Students",
+      "icon": "student.png",
+      "paragraphs": [
+        "Ultimate users are students, they are the ones who directly pay to use the service."
+      ],
+      "items": []
+    },
+    {
+      "title": "Teachers",
+      "icon": "briefcase.png",
+      "paragraphs": [
+        "Teachers a partners with the center to find and teach students."
+      ],
+      "items": []
+    },
+    {
+      "title": "Administrator",
+      "icon": "monitor copy.png",
+      "paragraphs": [
+        "Administrator will manage all data information from students and teachers."
+      ],
+      "items": []
+    }
+  ],
+  "research": {
+    "description": "For my research plan, I first defined my target audience, which consists of students enrolled at the center. Then, I proceeded to identify the difficulties students face during the learning process. I found that more than 60% of our students want to manage their study time, materials, and course content, 30% of students think it is okay but not a priority, and 10% of students are indifferent to this matter.",
+    "cards": [
+      {
+        "title": "Problems",
+        "icon": "error.png",
+        "paragraphs": [],
+        "items": [
+          "It is difficult for students to keep track of courses such as class time, class schedule, course duration, ...",
+          "Students forget to come to class.",
+          "Students can't manage the content they have learned, exercise files, learning materials.",
+          "Requests to absence , change class schedules must contact the class manager themselves (it takes time, class managers may forget to process student requests).",
+          "Students have no control over whether the lesson actually takes place."
+        ]
+      },
+      {
+        "title": "Solutions",
+        "icon": "puzzle.png",
+        "paragraphs": [],
+        "items": [
+          "Display detailed course information including: Teacher's name, course duration, class schedule, study topic, content, exercise file, learning materials of each session when the teacher updates.",
+          "Notice to remind students before class on the app.",
+          "Submit an application for leave or reschedule directly on the application, the request will be notified via email or notified on the system for class administrator and notified via email or on the application for teachers.",
+          "Students have the right to confirm session directly on the application whether the lesson really took place or not."
+        ]
+      }
+    ]
+  },
+  "interviews": {
+    "description": "Our team held an interview with a user group of 4 to 6 people ranging in age from 12 to 35 years old.",
+    "groups": [
+      {
+        "title": "List of interview questions for Students",
+        "items": [
+          "Have you ever had trouble managing your online learning path?",
+          "Have you ever encountered problems with resources (such as books, documents, software, learning tools) during online learning?",
+          "Do you find it difficult to use technology to manage your online learning path?",
+          "Have you ever had trouble assessing your learning progress and determining what to learn next?",
+          "Have you ever had problems with missing classes or changing your online class schedule?",
+          "Do you feel that the information about the policy of reporting absence or changing the online class schedule is provided fully and clearly?",
+          "Would you like to see an overview of your learning history, including total study hours, completed lessons, grades, and progress metrics?",
+          "What information do you want to see when you log in to the route management application?",
+          "Would you like to see an overview of your study history such as total hours of study, lessons completed, grades or progress metrics?",
+          "Do you want to know the study time, learning method, learning content or the start and end time of the course on the learning route management application?"
+        ]
+      },
+      {
+        "title": "List of interview questions for Stakeholders",
+        "items": [
+          "Does letting students actively manage their learning path help them complete their work more efficiently?",
+          "Difficulties encountered in the process of supporting student care?",
+          "What features will support the student care process?",
+          "Why did you choose these features and how will it help you?"
+        ]
+      }
+    ]
+  },
+  "surveys": {
+    "description": "In this section, I surveyed over 100 students to get a better understanding of the user problem. Some survey questions and statistical results are given below.",
+    "cards": [
+      {
+        "title": "During your studies, how will you manage your study path?",
+        "image": "Chart/11.png",
+        "answers": [
+          {
+            "label": "Reminders from others (65%)",
+            "color": "#373aff",
+            "value": 65.0
+          },
+          {
+            "label": "Management application (20%)",
+            "color": "#fa192e",
+            "value": 20.0
+          },
+          {
+            "label": "Sticky note (10%)",
+            "color": "#feb80b",
+            "value": 10.0
+          },
+          {
+            "label": "Use nothing (5%)",
+            "color": "#21b16c",
+            "value": 5.0
+          }
+        ]
+      },
+      {
+        "title": "What do you think about a study time management application ?",
+        "image": "Chart/22.png",
+        "answers": [
+          {
+            "label": "It will support me a lot (58%)",
+            "color": "#373aff",
+            "value": 58.0
+          },
+          {
+            "label": "I don't know, but I will try it (26%)",
+            "color": "#fa192e",
+            "value": 26.0
+          },
+          {
+            "label": "I don’t use (16%)",
+            "color": "#feb80b",
+            "value": 16.0
+          }
+        ]
+      },
+      {
+        "title": "Do you want to manage your entire learning schedule ?",
+        "image": "Chart/33.png",
+        "answers": [
+          {
+            "label": "Yes(75%)",
+            "color": "#373aff",
+            "value": 75.0
+          },
+          {
+            "label": "No(25%)",
+            "color": "#fa192e",
+            "value": 25.0
+          }
+        ]
+      },
+      {
+        "title": "Do you want the application to have any more features?",
+        "image": "Chart/44.png",
+        "answers": [
+          {
+            "label": "Notice before class time (33%)",
+            "color": "#373aff",
+            "value": 33.0
+          },
+          {
+            "label": "Looking for a new teacher (12%)",
+            "color": "#fa192e",
+            "value": 12.0
+          },
+          {
+            "label": "Review old post content (38%)",
+            "color": "#feb80b",
+            "value": 38.0
+          },
+          {
+            "label": "View past tests (17%)",
+            "color": "#21b16c",
+            "value": 17.0
+          }
+        ]
+      }
+    ]
+  },
+  "persona": {
+    "name": "Minh Tri",
+    "image": "research/man-mama.webp",
+    "details": [
+      [
+        "Age:",
+        "26 year old"
+      ],
+      [
+        "Occupation:",
+        "Tour guide"
+      ],
+      [
+        "Location:",
+        "Ha Noi"
+      ],
+      [
+        "Relationship:",
+        "Single"
+      ]
+    ],
+    "sections": [
+      {
+        "title": "About him",
+        "paragraphs": [
+          "He is currently working as a tour guide. His job requires frequent contact with people. His upcoming plan is to become a tour guide with foreign guests, this is also a new development in his career. So he needed to improve his foreign language skills, but he didn't have much time, so he chose to learn English online."
+        ],
+        "items": []
+      },
+      {
+        "title": "Hobbies",
+        "paragraphs": [
+          "Travel, take photos, meet and connect with people"
+        ],
+        "items": []
+      },
+      {
+        "title": "Technology",
+        "paragraphs": [
+          "Smartphone (IOS), Laptop (MacOS)."
+        ],
+        "items": []
+      },
+      {
+        "title": "Good",
+        "paragraphs": [],
+        "items": [
+          "Want to check the duration of the course, remind the upcoming class directly on your phone.",
+          "Please absent easily and quickly, without notifying the class administrator.",
+          "Review the lesson content."
+        ]
+      },
+      {
+        "title": "Frustration",
+        "paragraphs": [],
+        "items": [
+          "It's hard for him to want to check the course duration.",
+          "Unable to contact the class administrator to ask for please absent due to business.",
+          "Sometimes he forgets class time."
+        ]
+      }
+    ]
+  },
+  "business": {
+    "description": "The features of the application, in addition to supporting students, also bring value to businesses.",
+    "cards": [
+      {
+        "title": "Courses Management",
+        "rows": [
+          {
+            "label": "Who gets what benefit from this feature?",
+            "paragraphs": [
+              "Students manage course time. Save time for class administrator."
+            ]
+          },
+          {
+            "label": "Output:",
+            "paragraphs": [
+              "Reduce the 280 cases where students contacted the class administrator to ask about study hours, lesson content, and remaining class time."
+            ]
+          },
+          {
+            "label": "Actions/month:",
+            "paragraphs": [
+              "Among every 100 classes, about 25.7% of students reach out to the administrator to inquire about the teacher or class-related matters."
+            ]
+          },
+          {
+            "label": "Time/action:",
+            "paragraphs": [
+              "5 minutes / time."
+            ]
+          },
+          {
+            "label": "Total time",
+            "paragraphs": [
+              "20.4 hours/month."
+            ]
+          },
+          {
+            "label": "Actions/month:",
+            "paragraphs": [
+              "Reduce 280 cases of contacting the class administrator to ask about the amount of study, lesson content, and remaining hours. 6,4% reduction in working hours/month for class administrator."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Absence",
+        "rows": [
+          {
+            "label": "Who gets what benefit from this feature?",
+            "paragraphs": [
+              "Students do not lose session, tuition fees. Teachers do not lose session, are not penalized. Save working time for class administrator."
+            ]
+          },
+          {
+            "label": "Output:",
+            "paragraphs": [
+              "Reduce 540 cases of reschedule in 1 month."
+            ]
+          },
+          {
+            "label": "Actions/month:",
+            "paragraphs": [
+              "540 cases occur every 1 month."
+            ]
+          },
+          {
+            "label": "Time/action:",
+            "paragraphs": [
+              "5 minutes / time."
+            ]
+          },
+          {
+            "label": "Total time",
+            "paragraphs": [
+              "45 hour / month."
+            ]
+          },
+          {
+            "label": "Actions/month:",
+            "paragraphs": [
+              "Reduce 540 absences by calling class administrators directly. 21.7% reduction in working hours/month for class administrator"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Reschedule",
+        "rows": [
+          {
+            "label": "Who gets what benefit from this feature?",
+            "paragraphs": [
+              "Students: flexible scheduling helps avoid missing classes when busy. Teachers: easier to manage teaching time and reduce make-up sessions. Administrators: fewer student inquiries about schedules, saving support time."
+            ]
+          },
+          {
+            "label": "Output:",
+            "paragraphs": [
+              "Reduce 350 cases of reschedule in 1 month."
+            ]
+          },
+          {
+            "label": "Actions/month:",
+            "paragraphs": [
+              "350 cases occur every 1 month"
+            ]
+          },
+          {
+            "label": "Time/action:",
+            "paragraphs": [
+              "20 minutes / time"
+            ]
+          },
+          {
+            "label": "Total time",
+            "paragraphs": [
+              "22.5 hour / month."
+            ]
+          },
+          {
+            "label": "Actions/month:",
+            "paragraphs": [
+              "Reduce 350 cases of reschedule. 8% reduction in working hours/month for class administrator"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Confirm Session",
+        "rows": [
+          {
+            "label": "Who gets what benefit from this feature?",
+            "paragraphs": [
+              "Students can manage their sessions. Save working time for class administrator."
+            ]
+          },
+          {
+            "label": "Output:",
+            "paragraphs": [
+              "Reduce the 190 complaints from students who were absent but still had their class hours deducted due to teacher misconduct."
+            ]
+          },
+          {
+            "label": "Actions/month:",
+            "paragraphs": [
+              "190 cases occur every 1 month"
+            ]
+          },
+          {
+            "label": "Time/action:",
+            "paragraphs": [
+              "5 minutes / time"
+            ]
+          },
+          {
+            "label": "Total time",
+            "paragraphs": [
+              "16.5 hours/month"
+            ]
+          },
+          {
+            "label": "Actions/month:",
+            "paragraphs": [
+              "Reduce 10 cases. 6% reduction in working hours/month for class administrator"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "architecture": "flows/information-architecture.webp",
+  "flow": {
+    "description": "User flow reflects the user's process from launching the application to discovering all the functions in the application and performing some action on the application.",
+    "image": "flows/user-flow.webp"
+  },
+  "typography": {
+    "image": "research/typo.webp",
+    "name": "Montserrat",
+    "description": [
+      "Sans-serif",
+      "Montserrat is a typeface designed by Julieta Ulanovsky, inspired by old posters and signs from the Montserrat neighborhood in Buenos Aires. The project aims to preserve and revive the beauty of urban typography from the first half of the 20th century, which is gradually disappearing due to urban development. Released under the SIL Open Font License, Montserrat is free to use. In addition to the regular Montserrat family, there are two sister families: Alternates (featuring unique letterforms) and Subrayada (meaning “underlined” in Spanish, with integrated underline elements in the letters). In 2017, the font was redrawn by Jacques Le Bailly to improve its readability for longer texts. The team also expanded support for Cyrillic script, with contributions from several type experts."
+    ],
+    "weights": [
+      "Regular",
+      "Medium",
+      "Semibold",
+      "Bold"
+    ]
+  },
+  "icons": [
+    "Icon/add-circle.png",
+    "Icon/add.png",
+    "Icon/arrow-left.png",
+    "Icon/arrow-right-1.png",
+    "Icon/arrow-right.png",
+    "Icon/book-1.png",
+    "Icon/book.png",
+    "Icon/brifecase-tick.png",
+    "Icon/calendar-edit.png",
+    "Icon/calendar-remove.png",
+    "Icon/calendar-tick.png",
+    "Icon/calendar.png",
+    "Icon/call-calling.png",
+    "Icon/call-help.png",
+    "Icon/call.png",
+    "Icon/category.png",
+    "Icon/chart.png",
+    "Icon/clock.png",
+    "Icon/close-circle.png",
+    "Icon/cup.png",
+    "Icon/danger.png",
+    "Icon/edit-2.png",
+    "Icon/eye-slash.png",
+    "Icon/eye.png",
+    "Icon/filter-search.png",
+    "Icon/gift.png",
+    "Icon/history.png",
+    "Icon/info-circle.png",
+    "Icon/like-dislike.png",
+    "Icon/lock.png",
+    "Icon/login.png",
+    "Icon/medal-star.png",
+    "Icon/menu.png",
+    "Icon/message-question.png",
+    "Icon/message-text.png",
+    "Icon/minus-cirlce.png",
+    "Icon/moon.png",
+    "Icon/notification.png",
+    "Icon/password-refresh.png",
+    "Icon/profile-2user.png",
+    "Icon/profile-add.png",
+    "Icon/profile.png",
+    "Icon/search-normal.png",
+    "Icon/star.png",
+    "Icon/sun.png",
+    "Icon/task-square.png",
+    "Icon/teacher.png",
+    "Icon/tick-circle.png"
+  ],
+  "colors": [
+    {
+      "title": "Primary colors",
+      "colors": [
+        {
+          "name": "Malachite Green",
+          "hex": "#19DE5E",
+          "gradient": {
+            "fromShade": 500,
+            "toShade": 300,
+            "end": "#7FF6A8"
+          }
+        },
+        {
+          "name": "Pigment Green",
+          "hex": "#14B24C",
+          "gradient": {
+            "fromShade": 600,
+            "toShade": 400,
+            "end": "#47E17D"
+          }
+        },
+        {
+          "name": "Forest Green",
+          "hex": "#0F8A3A",
+          "gradient": {
+            "fromShade": 700,
+            "toShade": 500,
+            "end": "#18CF57"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Secondary colors",
+      "colors": [
+        {
+          "name": "Asparagus Green",
+          "hex": "#61A35A",
+          "gradient": {
+            "fromShade": 500,
+            "toShade": 300,
+            "end": "#A9D0A5"
+          }
+        },
+        {
+          "name": "Fern Green",
+          "hex": "#4B7E45",
+          "gradient": {
+            "fromShade": 600,
+            "toShade": 400,
+            "end": "#7FB078"
+          }
+        },
+        {
+          "name": "Hunter Green",
+          "hex": "#345830",
+          "gradient": {
+            "fromShade": 800,
+            "toShade": 600,
+            "end": "#437D3C"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Tertiary color",
+      "colors": [
+        {
+          "name": "Celtic Blue",
+          "hex": "#3172D2",
+          "gradient": {
+            "fromShade": 600,
+            "toShade": 400,
+            "end": "#72B2E8"
+          }
+        },
+        {
+          "name": "Sapphire Blue",
+          "hex": "#2559A7",
+          "gradient": {
+            "fromShade": 600,
+            "toShade": 400,
+            "end": "#5A90D6"
+          }
+        },
+        {
+          "name": "Yale Blue",
+          "hex": "#1B4079",
+          "gradient": {
+            "fromShade": 900,
+            "toShade": 700,
+            "end": "#1E68D7"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Text color",
+      "colors": [
+        {
+          "name": "Night",
+          "hex": "#141414"
+        },
+        {
+          "name": "Silver",
+          "hex": "#A5A6A4"
+        },
+        {
+          "name": "Raseda Green",
+          "hex": "#72745B"
+        }
+      ]
+    },
+    {
+      "title": "Custom color",
+      "colors": [
+        {
+          "name": "Bittersweet Red",
+          "hex": "#FF4D4D"
+        },
+        {
+          "name": "Mikado Yellow",
+          "hex": "#FFC700"
+        },
+        {
+          "name": "Emerald Green",
+          "hex": "#2CD997"
+        },
+        {
+          "name": "Pumpkin Orange",
+          "hex": "#F2742D"
+        },
+        {
+          "name": "Azure Blue",
+          "hex": "#3883F4"
+        },
+        {
+          "name": "Veronica Violet",
+          "hex": "#8247FF"
+        }
+      ]
+    }
+  ],
+  "components": [
+    {
+      "title": "Top Navigator Bar",
+      "entries": [
+        {
+          "label": "Top Navigator Bar",
+          "images": [
+            "Component/1.png",
+            "Component/2.png",
+            "Component/3.png",
+            "Component/4.png"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Bottom Navigator Bar",
+      "entries": [
+        {
+          "label": "Bottom Navigator Bar",
+          "images": [
+            "Component/00.png",
+            "Component/000.png",
+            "Component/0000.png",
+            "Component/00000.png"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Button",
+      "entries": [
+        {
+          "label": "Primary",
+          "images": [
+            "Component/primary.png",
+            "Component/disable.png"
+          ]
+        },
+        {
+          "label": "Secondary",
+          "images": [
+            "Component/secondary.png",
+            "Component/disable-1.png"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Text Field",
+      "entries": [
+        {
+          "label": "Default",
+          "images": [
+            "Component/Enable.png"
+          ]
+        },
+        {
+          "label": "Focused",
+          "images": [
+            "Component/Focused.png"
+          ]
+        },
+        {
+          "label": "Filled",
+          "images": [
+            "Component/Text fileds.png"
+          ]
+        },
+        {
+          "label": "Error",
+          "images": [
+            "Component/Error.png"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Card",
+      "entries": [
+        {
+          "label": "Card",
+          "images": [
+            "Component/card.png"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Dialogs & Bottom Sheet",
+      "entries": [
+        {
+          "label": "Dialogs & Bottom Sheet",
+          "images": [
+            "Component/Dialogs.png"
+          ]
+        }
+      ]
+    }
+  ],
+  "wireframes": {
+    "image": "wireframes/mockup-wireframe.webp",
+    "description": "Here are some wireframe screens that we have shared.",
+    "images": [
+      "wireframe/Login.png",
+      "wireframe/OTP.png",
+      "wireframe/Schedule.png",
+      "wireframe/Course.png",
+      "wireframe/Result.png",
+      "wireframe/Profile 2.png",
+      "wireframe/Absence list units.png",
+      "wireframe/Absence.png",
+      "wireframe/Add schedule.png",
+      "wireframe/Change schedule 1.png",
+      "wireframe/Change schedule.png",
+      "wireframe/Course detail unconfirm.png",
+      "wireframe/Course detail-1.png",
+      "wireframe/Course detail.png",
+      "wireframe/History.png",
+      "wireframe/Kết quả học tập chi tiết ( trẻ em ).png",
+      "wireframe/Session details đã đánh giá.png",
+      "wireframe/Units detail.png"
+    ]
+  },
+  "visual": {
+    "description": "Here are some of the final design screens that we share",
+    "groups": [
+      {
+        "title": "Sign In - Forgot Password",
+        "paragraphs": [
+          "After downloading the application, students can log in using the email or phone number they used during registration. If they forget their password, they can click the \"Forgot Password\" link and enter their registered email or phone number to reset it."
+        ],
+        "images": [
+          "screens/splash-screen.webp",
+          "screens/login-1.webp",
+          "screens/login-2.webp",
+          "screens/iphone14-1.webp",
+          "screens/iphone14.webp",
+          "screens/reset-password-3.webp"
+        ]
+      },
+      {
+        "title": "Learning schedule - My Courses",
+        "paragraphs": [
+          "After logging in, the main screen will display your weekly class schedule, making it easy to track and plan your participation. In the course section, you can conveniently manage all courses, including their status, duration, and each student's learning progress."
+        ],
+        "images": [
+          "screens/schedule-2.webp",
+          "screens/course-1.webp",
+          "screens/course-2.webp",
+          "screens/course-3.webp",
+          "screens/course-4.webp",
+          "screens/course-4-2.webp",
+          "screens/course-5.webp",
+          "screens/course-6.webp",
+          "screens/course-7.webp",
+          "screens/course-8.webp",
+          "screens/course-9.webp",
+          "screens/course-10.webp"
+        ]
+      },
+      {
+        "title": "Find a Teacher",
+        "paragraphs": [
+          "Students can search for teachers here. The platform displays teacher profiles of those currently teaching at the center, including their class schedules, ratings, and more. Students can also book trial lessons directly from this section."
+        ],
+        "images": [
+          "screens/search-teachers.webp",
+          "screens/search-teachers-2.webp",
+          "screens/availability.webp",
+          "screens/teacher-information.webp",
+          "screens/select-a-time.webp",
+          "screens/modal.webp"
+        ]
+      },
+      {
+        "title": "Leave of Absence",
+        "paragraphs": [
+          "This feature allows students to notify both the center and their teacher in advance when they are unable to attend a class. Students can select the specific class, provide a reason, and submit their absence request directly through the app.",
+          ""
+        ],
+        "images": [
+          "screens/absence.webp",
+          "screens/absence-1.webp",
+          "screens/absence-2.webp",
+          "screens/absence-3.webp",
+          "screens/absence-4.webp",
+          "screens/absence-5.webp"
+        ]
+      },
+      {
+        "title": "Other Screens",
+        "paragraphs": [
+          "Here are some screens of the project"
+        ],
+        "images": [
+          "screens/additional/1.webp",
+          "screens/additional/2.webp",
+          "screens/additional/4.webp",
+          "screens/additional/5.webp",
+          "screens/additional/6.webp",
+          "screens/additional/7.webp",
+          "screens/additional/9.webp",
+          "screens/additional/11.webp",
+          "screens/additional/13.webp",
+          "screens/additional/14.webp",
+          "screens/additional/15.webp",
+          "screens/additional/16.webp",
+          "screens/additional/18.webp",
+          "screens/additional/19.webp",
+          "screens/additional/22.webp",
+          "screens/additional/24.webp",
+          "screens/additional/25.webp",
+          "screens/additional/26.webp",
+          "screens/additional/27.webp",
+          "screens/additional/28.webp",
+          "screens/additional/29.webp",
+          "screens/additional/31.webp",
+          "screens/additional/32.webp",
+          "screens/additional/34.webp"
+        ]
+      }
+    ]
+  },
+  "assets": {
+    "wireframes/mockup-wireframe.webp": {
+      "width": 2560,
+      "height": 1576
+    },
+    "research/typo.webp": {
+      "width": 2560,
+      "height": 476
+    },
+    "flows/information-architecture.webp": {
+      "width": 2028,
+      "height": 1694
+    },
+    "flows/user-flow.webp": {
+      "width": 3280,
+      "height": 5732
+    },
+    "cms.png": {
+      "width": 1280,
+      "height": 788
+    },
+    "hero.png": {
+      "width": 1053,
+      "height": 760
+    },
+    "compass.png": {
+      "width": 64,
+      "height": 64
+    },
+    "search.png": {
+      "width": 64,
+      "height": 64
+    },
+    "lighting-bulb.png": {
+      "width": 64,
+      "height": 64
+    },
+    "palette.png": {
+      "width": 64,
+      "height": 64
+    },
+    "timeline.png": {
+      "width": 3204,
+      "height": 1132
+    },
+    "student.png": {
+      "width": 64,
+      "height": 64
+    },
+    "briefcase.png": {
+      "width": 64,
+      "height": 64
+    },
+    "monitor copy.png": {
+      "width": 64,
+      "height": 64
+    },
+    "error.png": {
+      "width": 64,
+      "height": 64
+    },
+    "puzzle.png": {
+      "width": 64,
+      "height": 64
+    },
+    "Chart/11.png": {
+      "width": 347,
+      "height": 347
+    },
+    "Chart/22.png": {
+      "width": 347,
+      "height": 347
+    },
+    "Chart/33.png": {
+      "width": 347,
+      "height": 347
+    },
+    "Chart/44.png": {
+      "width": 347,
+      "height": 347
+    },
+    "research/man-mama.webp": {
+      "width": 638,
+      "height": 638
+    },
+    "cms 1.png": {
+      "width": 2086,
+      "height": 1742
+    },
+    "cms 2.png": {
+      "width": 1455,
+      "height": 2866
+    },
+    "Icon/add-circle.png": {
+      "width": 76,
+      "height": 76
+    },
+    "Icon/add.png": {
+      "width": 76,
+      "height": 76
+    },
+    "Icon/arrow-left.png": {
+      "width": 76,
+      "height": 76
+    },
+    "Icon/arrow-right-1.png": {
+      "width": 76,
+      "height": 76
+    },
+    "Icon/arrow-right.png": {
+      "width": 76,
+      "height": 76
+    },
+    "Icon/book-1.png": {
+      "width": 76,
+      "height": 76
+    },
+    "Icon/book.png": {
+      "width": 76,
+      "height": 76
+    },
+    "Icon/brifecase-tick.png": {
+      "width": 76,
+      "height": 76
+    },
+    "Icon/calendar-edit.png": {
+      "width": 76,
+      "height": 76
+    },
+    "Icon/calendar-remove.png": {
+      "width": 76,
+      "height": 76
+    },
+    "Icon/calendar-tick.png": {
+      "width": 76,
+      "height": 76
+    },
+    "Icon/calendar.png": {
+      "width": 76,
+      "height": 76
+    },
+    "Icon/call-calling.png": {
+      "width": 76,
+      "height": 76
+    },
+    "Icon/call-help.png": {
+      "width": 76,
+      "height": 76
+    },
+    "Icon/call.png": {
+      "width": 76,
+      "height": 76
+    },
+    "Icon/category.png": {
+      "width": 76,
+      "height": 76
+    },
+    "Icon/chart.png": {
+      "width": 76,
+      "height": 76
+    },
+    "Icon/clock.png": {
+      "width": 76,
+      "height": 76
+    },
+    "Icon/close-circle.png": {
+      "width": 76,
+      "height": 76
+    },
+    "Icon/cup.png": {
+      "width": 76,
+      "height": 76
+    },
+    "Icon/danger.png": {
+      "width": 76,
+      "height": 76
+    },
+    "Icon/edit-2.png": {
+      "width": 76,
+      "height": 76
+    },
+    "Icon/eye-slash.png": {
+      "width": 76,
+      "height": 76
+    },
+    "Icon/eye.png": {
+      "width": 76,
+      "height": 76
+    },
+    "Icon/filter-search.png": {
+      "width": 76,
+      "height": 76
+    },
+    "Icon/gift.png": {
+      "width": 76,
+      "height": 76
+    },
+    "Icon/history.png": {
+      "width": 76,
+      "height": 76
+    },
+    "Icon/info-circle.png": {
+      "width": 76,
+      "height": 76
+    },
+    "Icon/like-dislike.png": {
+      "width": 76,
+      "height": 76
+    },
+    "Icon/lock.png": {
+      "width": 76,
+      "height": 76
+    },
+    "Icon/login.png": {
+      "width": 76,
+      "height": 76
+    },
+    "Icon/medal-star.png": {
+      "width": 76,
+      "height": 76
+    },
+    "Icon/menu.png": {
+      "width": 76,
+      "height": 76
+    },
+    "Icon/message-question.png": {
+      "width": 76,
+      "height": 76
+    },
+    "Icon/message-text.png": {
+      "width": 76,
+      "height": 76
+    },
+    "Icon/minus-cirlce.png": {
+      "width": 76,
+      "height": 76
+    },
+    "Icon/moon.png": {
+      "width": 76,
+      "height": 76
+    },
+    "Icon/notification.png": {
+      "width": 76,
+      "height": 76
+    },
+    "Icon/password-refresh.png": {
+      "width": 76,
+      "height": 76
+    },
+    "Icon/profile-2user.png": {
+      "width": 76,
+      "height": 76
+    },
+    "Icon/profile-add.png": {
+      "width": 76,
+      "height": 76
+    },
+    "Icon/profile.png": {
+      "width": 76,
+      "height": 76
+    },
+    "Icon/search-normal.png": {
+      "width": 76,
+      "height": 76
+    },
+    "Icon/star.png": {
+      "width": 76,
+      "height": 76
+    },
+    "Icon/sun.png": {
+      "width": 76,
+      "height": 76
+    },
+    "Icon/task-square.png": {
+      "width": 76,
+      "height": 76
+    },
+    "Icon/teacher.png": {
+      "width": 76,
+      "height": 76
+    },
+    "Icon/tick-circle.png": {
+      "width": 76,
+      "height": 76
+    },
+    "Component/1.png": {
+      "width": 798,
+      "height": 320
+    },
+    "Component/2.png": {
+      "width": 798,
+      "height": 272
+    },
+    "Component/3.png": {
+      "width": 798,
+      "height": 266
+    },
+    "Component/4.png": {
+      "width": 798,
+      "height": 266
+    },
+    "Component/00.png": {
+      "width": 1197,
+      "height": 312
+    },
+    "Component/000.png": {
+      "width": 1198,
+      "height": 312
+    },
+    "Component/0000.png": {
+      "width": 1184,
+      "height": 298
+    },
+    "Component/00000.png": {
+      "width": 1183,
+      "height": 298
+    },
+    "Component/primary.png": {
+      "width": 280,
+      "height": 88
+    },
+    "Component/disable.png": {
+      "width": 280,
+      "height": 88
+    },
+    "Component/secondary.png": {
+      "width": 280,
+      "height": 88
+    },
+    "Component/disable-1.png": {
+      "width": 280,
+      "height": 88
+    },
+    "Component/Enable.png": {
+      "width": 760,
+      "height": 152
+    },
+    "Component/Focused.png": {
+      "width": 760,
+      "height": 152
+    },
+    "Component/Text fileds.png": {
+      "width": 760,
+      "height": 152
+    },
+    "Component/Error.png": {
+      "width": 760,
+      "height": 152
+    },
+    "Component/card.png": {
+      "width": 2501,
+      "height": 1131
+    },
+    "Component/Dialogs.png": {
+      "width": 3612,
+      "height": 1646
+    },
+    "wireframe/Login.png": {
+      "width": 375,
+      "height": 812
+    },
+    "wireframe/OTP.png": {
+      "width": 375,
+      "height": 812
+    },
+    "wireframe/Schedule.png": {
+      "width": 375,
+      "height": 812
+    },
+    "wireframe/Course.png": {
+      "width": 375,
+      "height": 812
+    },
+    "wireframe/Result.png": {
+      "width": 375,
+      "height": 812
+    },
+    "wireframe/Profile 2.png": {
+      "width": 375,
+      "height": 812
+    },
+    "wireframe/Absence list units.png": {
+      "width": 375,
+      "height": 812
+    },
+    "wireframe/Absence.png": {
+      "width": 375,
+      "height": 812
+    },
+    "wireframe/Add schedule.png": {
+      "width": 375,
+      "height": 812
+    },
+    "wireframe/Change schedule 1.png": {
+      "width": 375,
+      "height": 812
+    },
+    "wireframe/Change schedule.png": {
+      "width": 375,
+      "height": 812
+    },
+    "wireframe/Course detail unconfirm.png": {
+      "width": 375,
+      "height": 812
+    },
+    "wireframe/Course detail-1.png": {
+      "width": 375,
+      "height": 812
+    },
+    "wireframe/Course detail.png": {
+      "width": 375,
+      "height": 812
+    },
+    "wireframe/History.png": {
+      "width": 375,
+      "height": 812
+    },
+    "wireframe/Kết quả học tập chi tiết ( trẻ em ).png": {
+      "width": 375,
+      "height": 812
+    },
+    "wireframe/Session details đã đánh giá.png": {
+      "width": 375,
+      "height": 812
+    },
+    "wireframe/Units detail.png": {
+      "width": 375,
+      "height": 812
+    },
+    "screens/splash-screen.webp": {
+      "width": 318,
+      "height": 646
+    },
+    "screens/login-1.webp": {
+      "width": 318,
+      "height": 646
+    },
+    "screens/login-2.webp": {
+      "width": 318,
+      "height": 646
+    },
+    "screens/iphone14-1.webp": {
+      "width": 318,
+      "height": 646
+    },
+    "screens/iphone14.webp": {
+      "width": 318,
+      "height": 646
+    },
+    "screens/reset-password-3.webp": {
+      "width": 318,
+      "height": 646
+    },
+    "screens/schedule-2.webp": {
+      "width": 318,
+      "height": 646
+    },
+    "screens/course-1.webp": {
+      "width": 318,
+      "height": 647
+    },
+    "screens/course-2.webp": {
+      "width": 318,
+      "height": 646
+    },
+    "screens/course-3.webp": {
+      "width": 318,
+      "height": 647
+    },
+    "screens/course-4.webp": {
+      "width": 318,
+      "height": 646
+    },
+    "screens/course-4-2.webp": {
+      "width": 318,
+      "height": 646
+    },
+    "screens/course-5.webp": {
+      "width": 318,
+      "height": 647
+    },
+    "screens/course-6.webp": {
+      "width": 319,
+      "height": 647
+    },
+    "screens/course-7.webp": {
+      "width": 318,
+      "height": 647
+    },
+    "screens/course-8.webp": {
+      "width": 318,
+      "height": 647
+    },
+    "screens/course-9.webp": {
+      "width": 318,
+      "height": 647
+    },
+    "screens/course-10.webp": {
+      "width": 318,
+      "height": 646
+    },
+    "screens/search-teachers.webp": {
+      "width": 318,
+      "height": 646
+    },
+    "screens/search-teachers-2.webp": {
+      "width": 318,
+      "height": 646
+    },
+    "screens/availability.webp": {
+      "width": 319,
+      "height": 646
+    },
+    "screens/teacher-information.webp": {
+      "width": 318,
+      "height": 646
+    },
+    "screens/select-a-time.webp": {
+      "width": 318,
+      "height": 646
+    },
+    "screens/modal.webp": {
+      "width": 318,
+      "height": 646
+    },
+    "screens/absence.webp": {
+      "width": 318,
+      "height": 646
+    },
+    "screens/absence-1.webp": {
+      "width": 318,
+      "height": 646
+    },
+    "screens/absence-2.webp": {
+      "width": 318,
+      "height": 646
+    },
+    "screens/absence-3.webp": {
+      "width": 318,
+      "height": 646
+    },
+    "screens/absence-4.webp": {
+      "width": 318,
+      "height": 646
+    },
+    "screens/absence-5.webp": {
+      "width": 318,
+      "height": 646
+    },
+    "screens/additional/1.webp": {
+      "width": 318,
+      "height": 646
+    },
+    "screens/additional/2.webp": {
+      "width": 318,
+      "height": 646
+    },
+    "Other_Screen/3.png": {
+      "width": 319,
+      "height": 646
+    },
+    "screens/additional/4.webp": {
+      "width": 318,
+      "height": 646
+    },
+    "screens/additional/5.webp": {
+      "width": 318,
+      "height": 646
+    },
+    "screens/additional/6.webp": {
+      "width": 318,
+      "height": 646
+    },
+    "screens/additional/7.webp": {
+      "width": 318,
+      "height": 646
+    },
+    "Other_Screen/8.png": {
+      "width": 318,
+      "height": 646
+    },
+    "screens/additional/9.webp": {
+      "width": 318,
+      "height": 646
+    },
+    "Other_Screen/10.png": {
+      "width": 318,
+      "height": 646
+    },
+    "screens/additional/11.webp": {
+      "width": 318,
+      "height": 646
+    },
+    "Other_Screen/12.png": {
+      "width": 318,
+      "height": 646
+    },
+    "screens/additional/13.webp": {
+      "width": 318,
+      "height": 646
+    },
+    "screens/additional/14.webp": {
+      "width": 318,
+      "height": 646
+    },
+    "screens/additional/15.webp": {
+      "width": 318,
+      "height": 646
+    },
+    "screens/additional/16.webp": {
+      "width": 318,
+      "height": 646
+    },
+    "Other_Screen/17.png": {
+      "width": 318,
+      "height": 646
+    },
+    "screens/additional/18.webp": {
+      "width": 318,
+      "height": 646
+    },
+    "screens/additional/19.webp": {
+      "width": 318,
+      "height": 646
+    },
+    "Other_Screen/20.png": {
+      "width": 318,
+      "height": 646
+    },
+    "Other_Screen/21.png": {
+      "width": 318,
+      "height": 647
+    },
+    "screens/additional/22.webp": {
+      "width": 318,
+      "height": 646
+    },
+    "Other_Screen/23.png": {
+      "width": 318,
+      "height": 646
+    },
+    "screens/additional/24.webp": {
+      "width": 318,
+      "height": 646
+    },
+    "screens/additional/25.webp": {
+      "width": 318,
+      "height": 646
+    },
+    "screens/additional/26.webp": {
+      "width": 318,
+      "height": 646
+    },
+    "screens/additional/27.webp": {
+      "width": 318,
+      "height": 646
+    },
+    "screens/additional/28.webp": {
+      "width": 318,
+      "height": 646
+    },
+    "screens/additional/29.webp": {
+      "width": 318,
+      "height": 646
+    },
+    "Other_Screen/30.png": {
+      "width": 318,
+      "height": 647
+    },
+    "screens/additional/31.webp": {
+      "width": 318,
+      "height": 646
+    },
+    "screens/additional/32.webp": {
+      "width": 318,
+      "height": 646
+    },
+    "Other_Screen/33.png": {
+      "width": 318,
+      "height": 646
+    },
+    "screens/additional/34.webp": {
+      "width": 318,
+      "height": 646
+    },
+    "Other_Screen/35.png": {
+      "width": 318,
+      "height": 647
+    },
+    "Other_Screen/36.png": {
+      "width": 318,
+      "height": 647
+    }
+  }
+}

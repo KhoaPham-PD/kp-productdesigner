@@ -1,0 +1,609 @@
+{
+  "date": "2026-11-11",
+  "browser": "Chrome 157 headless",
+  "mainBefore": {
+    "results": [
+      {
+        "width": 1440,
+        "scrollWidth": 1425,
+        "height": 7987,
+        "loader": "none",
+        "aboutColumns": "648.844px 648.844px",
+        "aboutParagraphs": 4,
+        "filter": "grayscale(1) brightness(0.88)",
+        "divider": "0.984375px",
+        "bg": "rgb(241, 235, 221)",
+        "fonts": [
+          "Switzer",
+          "Cabinet Grotesk"
+        ],
+        "heroCanvas": true,
+        "wave": true,
+        "chroma": true
+      },
+      {
+        "width": 834,
+        "scrollWidth": 819,
+        "height": 9330,
+        "loader": "none",
+        "aboutColumns": "362.078px 362.078px",
+        "aboutParagraphs": 4,
+        "filter": "grayscale(1) brightness(0.88)",
+        "divider": "0.96875px",
+        "bg": "rgb(241, 235, 221)",
+        "fonts": [
+          "Switzer",
+          "Cabinet Grotesk"
+        ],
+        "heroCanvas": true,
+        "wave": true,
+        "chroma": true
+      },
+      {
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 7865,
+        "loader": "none",
+        "aboutColumns": "358px",
+        "aboutParagraphs": 4,
+        "filter": "grayscale(1) brightness(0.88)",
+        "divider": "1px",
+        "bg": "rgb(241, 235, 221)",
+        "fonts": [
+          "Switzer",
+          "Cabinet Grotesk"
+        ],
+        "heroCanvas": true,
+        "wave": true,
+        "chroma": false
+      }
+    ],
+    "errors": [],
+    "failedRequests": []
+  },
+  "productionAfter": {
+    "results": [
+      {
+        "width": 1440,
+        "scrollWidth": 1425,
+        "height": 7987,
+        "loader": "none",
+        "aboutColumns": "648.844px 648.844px",
+        "aboutParagraphs": 4,
+        "filter": "grayscale(1) brightness(0.88)",
+        "divider": "0.984375px",
+        "bg": "rgb(241, 235, 221)",
+        "fonts": [
+          "Switzer",
+          "Cabinet Grotesk"
+        ],
+        "heroCanvas": true,
+        "wave": true,
+        "chroma": true
+      },
+      {
+        "width": 834,
+        "scrollWidth": 819,
+        "height": 9330,
+        "loader": "none",
+        "aboutColumns": "362.078px 362.078px",
+        "aboutParagraphs": 4,
+        "filter": "grayscale(1) brightness(0.88)",
+        "divider": "0.96875px",
+        "bg": "rgb(241, 235, 221)",
+        "fonts": [
+          "Switzer",
+          "Cabinet Grotesk"
+        ],
+        "heroCanvas": true,
+        "wave": true,
+        "chroma": true
+      },
+      {
+        "width": 390,
+        "scrollWidth": 390,
+        "height": 7865,
+        "loader": "none",
+        "aboutColumns": "358px",
+        "aboutParagraphs": 4,
+        "filter": "grayscale(1) brightness(0.88)",
+        "divider": "1px",
+        "bg": "rgb(241, 235, 221)",
+        "fonts": [
+          "Switzer",
+          "Cabinet Grotesk"
+        ],
+        "heroCanvas": true,
+        "wave": true,
+        "chroma": false
+      }
+    ],
+    "errors": [],
+    "failedRequests": []
+  },
+  "breakpointBefore": {
+    "results": [
+      {
+        "width": 375,
+        "scrollWidth": 375,
+        "height": 9700,
+        "loader": "none",
+        "aboutColumns": "344.25px",
+        "aboutParagraphs": 4,
+        "filter": "grayscale(1) brightness(0.88)",
+        "divider": "0.953125px",
+        "bg": "rgb(241, 235, 221)",
+        "fonts": [
+          "Switzer",
+          "Cabinet Grotesk"
+        ],
+        "heroCanvas": true,
+        "wave": true,
+        "chroma": false
+      },
+      {
+        "width": 479,
+        "scrollWidth": 479,
+        "height": 7964,
+        "loader": "none",
+        "aboutColumns": "439.719px",
+        "aboutParagraphs": 4,
+        "filter": "grayscale(1) brightness(0.88)",
+        "divider": "1.21875px",
+        "bg": "rgb(241, 235, 221)",
+        "fonts": [
+          "Switzer",
+          "Cabinet Grotesk"
+        ],
+        "heroCanvas": true,
+        "wave": true,
+        "chroma": false
+      },
+      {
+        "width": 480,
+        "scrollWidth": 480,
+        "height": 7767,
+        "loader": "none",
+        "aboutColumns": "452.094px",
+        "aboutParagraphs": 4,
+        "filter": "grayscale(1) brightness(0.88)",
+        "divider": "0.859375px",
+        "bg": "rgb(241, 235, 221)",
+        "fonts": [
+          "Switzer",
+          "Cabinet Grotesk"
+        ],
+        "heroCanvas": true,
+        "wave": true,
+        "chroma": false
+      },
+      {
+        "width": 767,
+        "scrollWidth": 767,
+        "height": 8078,
+        "loader": "none",
+        "aboutColumns": "722.375px",
+        "aboutParagraphs": 4,
+        "filter": "grayscale(1) brightness(0.88)",
+        "divider": "1.39062px",
+        "bg": "rgb(241, 235, 221)",
+        "fonts": [
+          "Switzer",
+          "Cabinet Grotesk"
+        ],
+        "heroCanvas": true,
+        "wave": true,
+        "chroma": false
+      },
+      {
+        "width": 768,
+        "scrollWidth": 753,
+        "height": 8654,
+        "loader": "none",
+        "aboutColumns": "331.047px 331.047px",
+        "aboutParagraphs": 4,
+        "filter": "grayscale(1) brightness(0.88)",
+        "divider": "0.90625px",
+        "bg": "rgb(241, 235, 221)",
+        "fonts": [
+          "Switzer",
+          "Cabinet Grotesk"
+        ],
+        "heroCanvas": true,
+        "wave": true,
+        "chroma": true
+      },
+      {
+        "width": 991,
+        "scrollWidth": 976,
+        "height": 9512,
+        "loader": "none",
+        "aboutColumns": "434.562px 434.562px",
+        "aboutParagraphs": 4,
+        "filter": "grayscale(1) brightness(0.88)",
+        "divider": "1.15625px",
+        "bg": "rgb(241, 235, 221)",
+        "fonts": [
+          "Switzer",
+          "Cabinet Grotesk"
+        ],
+        "heroCanvas": true,
+        "wave": true,
+        "chroma": true
+      },
+      {
+        "width": 992,
+        "scrollWidth": 977,
+        "height": 7454,
+        "loader": "none",
+        "aboutColumns": "428.062px 428.062px",
+        "aboutParagraphs": 4,
+        "filter": "grayscale(1) brightness(0.88)",
+        "divider": "0.875px",
+        "bg": "rgb(241, 235, 221)",
+        "fonts": [
+          "Switzer",
+          "Cabinet Grotesk"
+        ],
+        "heroCanvas": true,
+        "wave": true,
+        "chroma": true
+      },
+      {
+        "width": 1280,
+        "scrollWidth": 1265,
+        "height": 7721,
+        "loader": "none",
+        "aboutColumns": "572.062px 572.062px",
+        "aboutParagraphs": 4,
+        "filter": "grayscale(1) brightness(0.88)",
+        "divider": "0.875px",
+        "bg": "rgb(241, 235, 221)",
+        "fonts": [
+          "Switzer",
+          "Cabinet Grotesk"
+        ],
+        "heroCanvas": true,
+        "wave": true,
+        "chroma": true
+      },
+      {
+        "width": 1920,
+        "scrollWidth": 1905,
+        "height": 8845,
+        "loader": "none",
+        "aboutColumns": "878.172px 878.172px",
+        "aboutParagraphs": 4,
+        "filter": "grayscale(1) brightness(0.88)",
+        "divider": "1.3125px",
+        "bg": "rgb(241, 235, 221)",
+        "fonts": [
+          "Switzer",
+          "Cabinet Grotesk"
+        ],
+        "heroCanvas": true,
+        "wave": true,
+        "chroma": true
+      }
+    ],
+    "errors": [],
+    "failedRequests": []
+  },
+  "breakpointAfter": {
+    "results": [
+      {
+        "width": 375,
+        "scrollWidth": 375,
+        "height": 9700,
+        "loader": "none",
+        "aboutColumns": "344.25px",
+        "aboutParagraphs": 4,
+        "filter": "grayscale(1) brightness(0.88)",
+        "divider": "0.953125px",
+        "bg": "rgb(241, 235, 221)",
+        "fonts": [
+          "Switzer",
+          "Cabinet Grotesk"
+        ],
+        "heroCanvas": true,
+        "wave": true,
+        "chroma": false
+      },
+      {
+        "width": 479,
+        "scrollWidth": 479,
+        "height": 7964,
+        "loader": "none",
+        "aboutColumns": "439.719px",
+        "aboutParagraphs": 4,
+        "filter": "grayscale(1) brightness(0.88)",
+        "divider": "1.21875px",
+        "bg": "rgb(241, 235, 221)",
+        "fonts": [
+          "Switzer",
+          "Cabinet Grotesk"
+        ],
+        "heroCanvas": true,
+        "wave": true,
+        "chroma": false
+      },
+      {
+        "width": 480,
+        "scrollWidth": 480,
+        "height": 7767,
+        "loader": "none",
+        "aboutColumns": "452.094px",
+        "aboutParagraphs": 4,
+        "filter": "grayscale(1) brightness(0.88)",
+        "divider": "0.859375px",
+        "bg": "rgb(241, 235, 221)",
+        "fonts": [
+          "Switzer",
+          "Cabinet Grotesk"
+        ],
+        "heroCanvas": true,
+        "wave": true,
+        "chroma": false
+      },
+      {
+        "width": 767,
+        "scrollWidth": 767,
+        "height": 8078,
+        "loader": "none",
+        "aboutColumns": "722.375px",
+        "aboutParagraphs": 4,
+        "filter": "grayscale(1) brightness(0.88)",
+        "divider": "1.39062px",
+        "bg": "rgb(241, 235, 221)",
+        "fonts": [
+          "Switzer",
+          "Cabinet Grotesk"
+        ],
+        "heroCanvas": true,
+        "wave": true,
+        "chroma": false
+      },
+      {
+        "width": 768,
+        "scrollWidth": 753,
+        "height": 8654,
+        "loader": "none",
+        "aboutColumns": "331.047px 331.047px",
+        "aboutParagraphs": 4,
+        "filter": "grayscale(1) brightness(0.88)",
+        "divider": "0.90625px",
+        "bg": "rgb(241, 235, 221)",
+        "fonts": [
+          "Switzer",
+          "Cabinet Grotesk"
+        ],
+        "heroCanvas": true,
+        "wave": true,
+        "chroma": true
+      },
+      {
+        "width": 991,
+        "scrollWidth": 976,
+        "height": 9512,
+        "loader": "none",
+        "aboutColumns": "434.562px 434.562px",
+        "aboutParagraphs": 4,
+        "filter": "grayscale(1) brightness(0.88)",
+        "divider": "1.15625px",
+        "bg": "rgb(241, 235, 221)",
+        "fonts": [
+          "Switzer",
+          "Cabinet Grotesk"
+        ],
+        "heroCanvas": true,
+        "wave": true,
+        "chroma": true
+      },
+      {
+        "width": 992,
+        "scrollWidth": 977,
+        "height": 7454,
+        "loader": "none",
+        "aboutColumns": "428.062px 428.062px",
+        "aboutParagraphs": 4,
+        "filter": "grayscale(1) brightness(0.88)",
+        "divider": "0.875px",
+        "bg": "rgb(241, 235, 221)",
+        "fonts": [
+          "Switzer",
+          "Cabinet Grotesk"
+        ],
+        "heroCanvas": true,
+        "wave": true,
+        "chroma": true
+      },
+      {
+        "width": 1280,
+        "scrollWidth": 1265,
+        "height": 7721,
+        "loader": "none",
+        "aboutColumns": "572.062px 572.062px",
+        "aboutParagraphs": 4,
+        "filter": "grayscale(1) brightness(0.88)",
+        "divider": "0.875px",
+        "bg": "rgb(241, 235, 221)",
+        "fonts": [
+          "Switzer",
+          "Cabinet Grotesk"
+        ],
+        "heroCanvas": true,
+        "wave": true,
+        "chroma": true
+      },
+      {
+        "width": 1920,
+        "scrollWidth": 1905,
+        "height": 8845,
+        "loader": "none",
+        "aboutColumns": "878.172px 878.172px",
+        "aboutParagraphs": 4,
+        "filter": "grayscale(1) brightness(0.88)",
+        "divider": "1.3125px",
+        "bg": "rgb(241, 235, 221)",
+        "fonts": [
+          "Switzer",
+          "Cabinet Grotesk"
+        ],
+        "heroCanvas": true,
+        "wave": true,
+        "chroma": true
+      }
+    ],
+    "errors": [],
+    "failedRequests": []
+  },
+  "mainMetricsIdentical": true,
+  "breakpointMetricsIdentical": true,
+  "unchangedInlineAnimationScripts": 6,
+  "pixelComparison": [
+    {
+      "name": "1440-about.png",
+      "bounds": [
+        1440,
+        1000,
+        -1,
+        -1
+      ],
+      "changedPixels": 0,
+      "changedPercent": 0,
+      "meanChannelDifference": 0
+    },
+    {
+      "name": "1440-contour.png",
+      "bounds": [
+        704,
+        348,
+        1276,
+        786
+      ],
+      "changedPixels": 5798,
+      "changedPercent": 0.40264,
+      "meanChannelDifference": 0.02544
+    },
+    {
+      "name": "1440-career.png",
+      "bounds": [
+        1440,
+        1000,
+        -1,
+        -1
+      ],
+      "changedPixels": 0,
+      "changedPercent": 0,
+      "meanChannelDifference": 0
+    },
+    {
+      "name": "1440-hero.png",
+      "bounds": [
+        0,
+        0,
+        1424,
+        999
+      ],
+      "changedPixels": 1119868,
+      "changedPercent": 77.76861,
+      "meanChannelDifference": 1.99493
+    },
+    {
+      "name": "834-about.png",
+      "bounds": [
+        767,
+        905,
+        818,
+        1041
+      ],
+      "changedPixels": 6087,
+      "changedPercent": 0.65635,
+      "meanChannelDifference": 1.1142
+    },
+    {
+      "name": "834-contour.png",
+      "bounds": [
+        312,
+        383,
+        799,
+        851
+      ],
+      "changedPixels": 5892,
+      "changedPercent": 0.63532,
+      "meanChannelDifference": 0.02533
+    },
+    {
+      "name": "834-career.png",
+      "bounds": [
+        834,
+        1112,
+        -1,
+        -1
+      ],
+      "changedPixels": 0,
+      "changedPercent": 0,
+      "meanChannelDifference": 0
+    },
+    {
+      "name": "834-hero.png",
+      "bounds": [
+        0,
+        0,
+        818,
+        1111
+      ],
+      "changedPixels": 716064,
+      "changedPercent": 77.21132,
+      "meanChannelDifference": 1.50513
+    },
+    {
+      "name": "390-about.png",
+      "bounds": [
+        335,
+        639,
+        389,
+        763
+      ],
+      "changedPixels": 6875,
+      "changedPercent": 2.08865,
+      "meanChannelDifference": 3.92046
+    },
+    {
+      "name": "390-contour.png",
+      "bounds": [
+        320,
+        629,
+        389,
+        780
+      ],
+      "changedPixels": 1449,
+      "changedPercent": 0.44021,
+      "meanChannelDifference": 0.05409
+    },
+    {
+      "name": "390-career.png",
+      "bounds": [
+        390,
+        844,
+        -1,
+        -1
+      ],
+      "changedPixels": 0,
+      "changedPercent": 0,
+      "meanChannelDifference": 0
+    },
+    {
+      "name": "390-hero.png",
+      "bounds": [
+        0,
+        0,
+        389,
+        843
+      ],
+      "changedPixels": 171383,
+      "changedPercent": 52.06678,
+      "meanChannelDifference": 0.89463
+    }
+  ]
+}

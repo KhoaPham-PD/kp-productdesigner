@@ -1,5 +1,0 @@
-/* Layout and typography inherit the shared project and case-study styles. */
-
-[data-project="otp"] {
-    --case-study-gallery-columns: 4;
-}
