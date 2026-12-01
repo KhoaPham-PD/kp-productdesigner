@@ -1,0 +1,110 @@
+[data-shutter-scroll-panel] {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+[data-shutter-scroll-row] {
+  height: 3em;
+  width: 100%;
+  background-color: currentColor;
+  backface-visibility: hidden;
+  will-change: transform;
+}
+[data-shutter-scroll-transition][data-shutter-height="1.5em"] [data-shutter-scroll-row] {
+  height: 1.5em;
+}
+[data-shutter-direction="vertical"] [data-shutter-scroll-panel] {
+  flex-direction: row;
+  height: var(--shutter-panel-height);
+}
+[data-shutter-direction="vertical"] [data-shutter-scroll-row] {
+  flex: 1 1 0;
+  min-width: 0;
+  height: 100%;
+}
+[data-shutter-direction="pixel"] [data-shutter-scroll-panel] {
+  display: grid;
+  grid-template-columns: repeat(var(--pixel-columns), minmax(0, 1fr));
+}
+[data-shutter-direction="pixel"] [data-shutter-scroll-row] {
+  height: auto;
+  aspect-ratio: 1;
+}
+[data-shutter-direction="wave"] [data-shutter-scroll-panel] {
+  height: var(--shutter-panel-height);
+  background-color: currentColor;
+  will-change: clip-path;
+}
+
+::selection {
+  background-color: var(--lighter-black);
+  color: var(--light-bg);
+}
+/* Swap colours when in a dark section */
+.section-dark ::selection {
+  background-color: var(--light-bg);
+  color: var(--lighter-black);
+}
+
+[data-load-reset]{ opacity: 0; }
+
+[data-underline-link] {
+  text-decoration: none;
+  position: relative;
+}
+[data-underline-link]::before,
+[data-underline-link="alt"]::before,
+[data-underline-link="alt"]::after{
+  content: "";
+  position: absolute;
+  bottom: -0.0625em;
+  left: 0;
+  width: 100%;
+  height: 0.0625em;
+  background-color: currentColor;
+  transition: transform 0.735s cubic-bezier(0.625, 0.05, 0, 1);
+  transform-origin: right;
+  transform: scaleX(0) rotate(0.001deg);
+}
+[data-underline-link="alt"]::before {
+  transform-origin: left;
+  transform: scaleX(1) rotate(0.001deg);
+  transition-delay: 0.3s;
+}
+[data-underline-link="alt"]::after {
+  transform-origin: right;
+  transform: scaleX(0) rotate(0.001deg);
+  transition-delay: 0s;
+}
+@media (hover: hover) and (pointer: fine) {
+  [data-hover]:hover [data-underline-link]::before,
+  [data-underline-link]:hover::before {
+    transform-origin: left;
+    transform: scaleX(1) rotate(0.001deg);
+  }  
+  [data-hover]:hover [data-underline-link="alt"]::before,
+  [data-underline-link="alt"]:hover::before {
+    transform-origin: right;
+    transform: scaleX(0) rotate(0.001deg);
+    transition-delay: 0s;
+  }
+  [data-hover]:hover [data-underline-link="alt"]::after,
+  [data-underline-link="alt"]:hover::after {
+    transform-origin: left;
+    transform: scaleX(1) rotate(0.001deg);
+    transition-delay: 0.3s;
+  }
+}
+
+[data-modal-group-status] {
+  transition: all 0.2s linear;
+}
+[data-modal-group-status="active"] {
+  opacity: 1;
+  visibility: visible;
+}
+[data-modal-name][data-modal-status="active"] {
+  display: flex;
+}
+
+#root { display: contents; }

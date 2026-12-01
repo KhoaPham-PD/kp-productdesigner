@@ -1,0 +1,506 @@
+[
+  {
+    "path": "public/favicon.svg",
+    "bytes": 9522
+  },
+  {
+    "path": "public/fonts/CabinetGrotesk/Fonts/OTF/CabinetGrotesk-Black.otf",
+    "bytes": 37728
+  },
+  {
+    "path": "public/fonts/CabinetGrotesk/Fonts/OTF/CabinetGrotesk-Bold.otf",
+    "bytes": 38148
+  },
+  {
+    "path": "public/fonts/CabinetGrotesk/Fonts/OTF/CabinetGrotesk-Extrabold.otf",
+    "bytes": 38392
+  },
+  {
+    "path": "public/fonts/CabinetGrotesk/Fonts/OTF/CabinetGrotesk-Extralight.otf",
+    "bytes": 38004
+  },
+  {
+    "path": "public/fonts/CabinetGrotesk/Fonts/OTF/CabinetGrotesk-Light.otf",
+    "bytes": 37832
+  },
+  {
+    "path": "public/fonts/CabinetGrotesk/Fonts/OTF/CabinetGrotesk-Medium.otf",
+    "bytes": 37812
+  },
+  {
+    "path": "public/fonts/CabinetGrotesk/Fonts/OTF/CabinetGrotesk-Regular.otf",
+    "bytes": 37968
+  },
+  {
+    "path": "public/fonts/CabinetGrotesk/Fonts/OTF/CabinetGrotesk-Thin.otf",
+    "bytes": 37296
+  },
+  {
+    "path": "public/fonts/CabinetGrotesk/Fonts/TTF/CabinetGrotesk-Variable.ttf",
+    "bytes": 99484
+  },
+  {
+    "path": "public/fonts/CabinetGrotesk/Fonts/WEB/fonts/CabinetGrotesk-Black.eot",
+    "bytes": 37952
+  },
+  {
+    "path": "public/fonts/CabinetGrotesk/Fonts/WEB/fonts/CabinetGrotesk-Black.ttf",
+    "bytes": 61864
+  },
+  {
+    "path": "public/fonts/CabinetGrotesk/Fonts/WEB/fonts/CabinetGrotesk-Black.woff",
+    "bytes": 24840
+  },
+  {
+    "path": "public/fonts/CabinetGrotesk/Fonts/WEB/fonts/CabinetGrotesk-Black.woff2",
+    "bytes": 20304
+  },
+  {
+    "path": "public/fonts/CabinetGrotesk/Fonts/WEB/fonts/CabinetGrotesk-Bold.eot",
+    "bytes": 38352
+  },
+  {
+    "path": "public/fonts/CabinetGrotesk/Fonts/WEB/fonts/CabinetGrotesk-Bold.ttf",
+    "bytes": 62880
+  },
+  {
+    "path": "public/fonts/CabinetGrotesk/Fonts/WEB/fonts/CabinetGrotesk-Bold.woff",
+    "bytes": 25528
+  },
+  {
+    "path": "public/fonts/CabinetGrotesk/Fonts/WEB/fonts/CabinetGrotesk-Bold.woff2",
+    "bytes": 20896
+  },
+  {
+    "path": "public/fonts/CabinetGrotesk/Fonts/WEB/fonts/CabinetGrotesk-Extrabold.eot",
+    "bytes": 38632
+  },
+  {
+    "path": "public/fonts/CabinetGrotesk/Fonts/WEB/fonts/CabinetGrotesk-Extrabold.ttf",
+    "bytes": 62664
+  },
+  {
+    "path": "public/fonts/CabinetGrotesk/Fonts/WEB/fonts/CabinetGrotesk-Extrabold.woff",
+    "bytes": 25764
+  },
+  {
+    "path": "public/fonts/CabinetGrotesk/Fonts/WEB/fonts/CabinetGrotesk-Extrabold.woff2",
+    "bytes": 20960
+  },
+  {
+    "path": "public/fonts/CabinetGrotesk/Fonts/WEB/fonts/CabinetGrotesk-Extralight.eot",
+    "bytes": 38248
+  },
+  {
+    "path": "public/fonts/CabinetGrotesk/Fonts/WEB/fonts/CabinetGrotesk-Extralight.ttf",
+    "bytes": 64060
+  },
+  {
+    "path": "public/fonts/CabinetGrotesk/Fonts/WEB/fonts/CabinetGrotesk-Extralight.woff",
+    "bytes": 25508
+  },
+  {
+    "path": "public/fonts/CabinetGrotesk/Fonts/WEB/fonts/CabinetGrotesk-Extralight.woff2",
+    "bytes": 20844
+  },
+  {
+    "path": "public/fonts/CabinetGrotesk/Fonts/WEB/fonts/CabinetGrotesk-Light.eot",
+    "bytes": 38056
+  },
+  {
+    "path": "public/fonts/CabinetGrotesk/Fonts/WEB/fonts/CabinetGrotesk-Light.ttf",
+    "bytes": 63924
+  },
+  {
+    "path": "public/fonts/CabinetGrotesk/Fonts/WEB/fonts/CabinetGrotesk-Light.woff",
+    "bytes": 25416
+  },
+  {
+    "path": "public/fonts/CabinetGrotesk/Fonts/WEB/fonts/CabinetGrotesk-Light.woff2",
+    "bytes": 20812
+  },
+  {
+    "path": "public/fonts/CabinetGrotesk/Fonts/WEB/fonts/CabinetGrotesk-Medium.eot",
+    "bytes": 38040
+  },
+  {
+    "path": "public/fonts/CabinetGrotesk/Fonts/WEB/fonts/CabinetGrotesk-Medium.ttf",
+    "bytes": 63596
+  },
+  {
+    "path": "public/fonts/CabinetGrotesk/Fonts/WEB/fonts/CabinetGrotesk-Medium.woff",
+    "bytes": 25284
+  },
+  {
+    "path": "public/fonts/CabinetGrotesk/Fonts/WEB/fonts/CabinetGrotesk-Medium.woff2",
+    "bytes": 20480
+  },
+  {
+    "path": "public/fonts/CabinetGrotesk/Fonts/WEB/fonts/CabinetGrotesk-Regular.eot",
+    "bytes": 38184
+  },
+  {
+    "path": "public/fonts/CabinetGrotesk/Fonts/WEB/fonts/CabinetGrotesk-Regular.ttf",
+    "bytes": 63380
+  },
+  {
+    "path": "public/fonts/CabinetGrotesk/Fonts/WEB/fonts/CabinetGrotesk-Regular.woff",
+    "bytes": 25488
+  },
+  {
+    "path": "public/fonts/CabinetGrotesk/Fonts/WEB/fonts/CabinetGrotesk-Regular.woff2",
+    "bytes": 20816
+  },
+  {
+    "path": "public/fonts/CabinetGrotesk/Fonts/WEB/fonts/CabinetGrotesk-Thin.eot",
+    "bytes": 37516
+  },
+  {
+    "path": "public/fonts/CabinetGrotesk/Fonts/WEB/fonts/CabinetGrotesk-Thin.ttf",
+    "bytes": 63740
+  },
+  {
+    "path": "public/fonts/CabinetGrotesk/Fonts/WEB/fonts/CabinetGrotesk-Thin.woff",
+    "bytes": 24556
+  },
+  {
+    "path": "public/fonts/CabinetGrotesk/Fonts/WEB/fonts/CabinetGrotesk-Thin.woff2",
+    "bytes": 20068
+  },
+  {
+    "path": "public/fonts/CabinetGrotesk/Fonts/WEB/fonts/CabinetGrotesk-Variable.eot",
+    "bytes": 99724
+  },
+  {
+    "path": "public/fonts/CabinetGrotesk/Fonts/WEB/fonts/CabinetGrotesk-Variable.ttf",
+    "bytes": 99484
+  },
+  {
+    "path": "public/fonts/CabinetGrotesk/Fonts/WEB/fonts/CabinetGrotesk-Variable.woff",
+    "bytes": 35768
+  },
+  {
+    "path": "public/fonts/FunnelDisplay-VariableFont_wght.ttf",
+    "bytes": 52868
+  },
+  {
+    "path": "public/fonts/Geist-Bold.woff2",
+    "bytes": 46668
+  },
+  {
+    "path": "public/fonts/Geist-Medium.woff2",
+    "bytes": 46464
+  },
+  {
+    "path": "public/fonts/Geist-SemiBold.woff2",
+    "bytes": 46304
+  },
+  {
+    "path": "public/fonts/GeistMono-SemiBold.woff2",
+    "bytes": 51844
+  },
+  {
+    "path": "public/fonts/Switzer/Switzer-Black.woff2",
+    "bytes": 15088
+  },
+  {
+    "path": "public/fonts/Switzer/Switzer-BlackItalic.woff2",
+    "bytes": 16368
+  },
+  {
+    "path": "public/fonts/Switzer/Switzer-Bold.woff2",
+    "bytes": 20120
+  },
+  {
+    "path": "public/fonts/Switzer/Switzer-BoldItalic.woff2",
+    "bytes": 16972
+  },
+  {
+    "path": "public/fonts/Switzer/Switzer-Extrabold.woff2",
+    "bytes": 20152
+  },
+  {
+    "path": "public/fonts/Switzer/Switzer-ExtraboldItalic.woff2",
+    "bytes": 17052
+  },
+  {
+    "path": "public/fonts/Switzer/Switzer-Extralight.woff2",
+    "bytes": 18268
+  },
+  {
+    "path": "public/fonts/Switzer/Switzer-ExtralightItalic.woff2",
+    "bytes": 16892
+  },
+  {
+    "path": "public/fonts/Switzer/Switzer-Italic.woff2",
+    "bytes": 16392
+  },
+  {
+    "path": "public/fonts/Switzer/Switzer-Light.woff2",
+    "bytes": 18380
+  },
+  {
+    "path": "public/fonts/Switzer/Switzer-LightItalic.woff2",
+    "bytes": 16880
+  },
+  {
+    "path": "public/fonts/Switzer/Switzer-Medium.woff2",
+    "bytes": 20324
+  },
+  {
+    "path": "public/fonts/Switzer/Switzer-MediumItalic.woff2",
+    "bytes": 17144
+  },
+  {
+    "path": "public/fonts/Switzer/Switzer-Regular.woff2",
+    "bytes": 16704
+  },
+  {
+    "path": "public/fonts/Switzer/Switzer-Semibold.woff2",
+    "bytes": 20256
+  },
+  {
+    "path": "public/fonts/Switzer/Switzer-SemiboldItalic.woff2",
+    "bytes": 17048
+  },
+  {
+    "path": "public/fonts/Switzer/Switzer-Thin.woff2",
+    "bytes": 16464
+  },
+  {
+    "path": "public/fonts/Switzer/Switzer-ThinItalic.woff2",
+    "bytes": 16148
+  },
+  {
+    "path": "public/icons.svg",
+    "bytes": 5031
+  },
+  {
+    "path": "public/images/3d3f59f37055c5d4edcc649cd0990b30_iPhone-16-Pro-p-1080.webp",
+    "bytes": 41252
+  },
+  {
+    "path": "public/images/3d3f59f37055c5d4edcc649cd0990b30_iPhone-16-Pro-p-500.webp",
+    "bytes": 13706
+  },
+  {
+    "path": "public/images/3d3f59f37055c5d4edcc649cd0990b30_iPhone-16-Pro-p-800.webp",
+    "bytes": 27078
+  },
+  {
+    "path": "public/images/DSCF5224-p-1080.webp",
+    "bytes": 30400
+  },
+  {
+    "path": "public/images/DSCF5224-p-500.webp",
+    "bytes": 11058
+  },
+  {
+    "path": "public/images/DSCF5224-p-800.webp",
+    "bytes": 20600
+  },
+  {
+    "path": "public/images/DSCF5224.webp",
+    "bytes": 55652
+  },
+  {
+    "path": "public/images/HP-Design.jpg-p-1080.webp",
+    "bytes": 131384
+  },
+  {
+    "path": "public/images/HP-Design.jpg-p-500.webp",
+    "bytes": 47788
+  },
+  {
+    "path": "public/images/HP-Design.jpg-p-800.webp",
+    "bytes": 91806
+  },
+  {
+    "path": "public/images/HP-Design.jpg.webp",
+    "bytes": 160634
+  },
+  {
+    "path": "public/images/R-mockups-MacBook-Air-15-inch-small-p-500.webp",
+    "bytes": 16318
+  },
+  {
+    "path": "public/images/R-mockups-MacBook-Air-15-inch-small-p-800.webp",
+    "bytes": 33174
+  },
+  {
+    "path": "public/images/R-mockups-MacBook-Air-15-inch-small.webp",
+    "bytes": 37604
+  },
+  {
+    "path": "public/images/Screenshot-2026-07-15-144422-p-1080.webp",
+    "bytes": 54458
+  },
+  {
+    "path": "public/images/Screenshot-2026-07-15-144422-p-1600.webp",
+    "bytes": 85870
+  },
+  {
+    "path": "public/images/Screenshot-2026-07-15-144422-p-2000.webp",
+    "bytes": 109852
+  },
+  {
+    "path": "public/images/Screenshot-2026-07-15-144422-p-500.webp",
+    "bytes": 19572
+  },
+  {
+    "path": "public/images/Screenshot-2026-07-15-144422-p-800.webp",
+    "bytes": 37744
+  },
+  {
+    "path": "public/images/Screenshot-2026-07-15-144422.webp",
+    "bytes": 129424
+  },
+  {
+    "path": "public/images/Screenshot-2026-07-15-160500-p-1080.webp",
+    "bytes": 90042
+  },
+  {
+    "path": "public/images/Screenshot-2026-07-15-160500-p-1600.webp",
+    "bytes": 142110
+  },
+  {
+    "path": "public/images/Screenshot-2026-07-15-160500-p-2000.webp",
+    "bytes": 182134
+  },
+  {
+    "path": "public/images/Screenshot-2026-07-15-160500-p-500.webp",
+    "bytes": 27550
+  },
+  {
+    "path": "public/images/Screenshot-2026-07-15-160500-p-800.webp",
+    "bytes": 57746
+  },
+  {
+    "path": "public/images/Screenshot-2026-07-15-160500.webp",
+    "bytes": 223928
+  },
+  {
+    "path": "public/images/carusio-p-500.avif",
+    "bytes": 5536
+  },
+  {
+    "path": "public/images/carusio-p-800.avif",
+    "bytes": 8531
+  },
+  {
+    "path": "public/images/davide-p-500.avif",
+    "bytes": 6090
+  },
+  {
+    "path": "public/images/davide-p-800.avif",
+    "bytes": 9145
+  },
+  {
+    "path": "public/images/e5739d99d0e44d0c86fb8c6d981cbc4c_scene_2026-07-16-p-1080.webp",
+    "bytes": 21122
+  },
+  {
+    "path": "public/images/e5739d99d0e44d0c86fb8c6d981cbc4c_scene_2026-07-16-p-500.webp",
+    "bytes": 8110
+  },
+  {
+    "path": "public/images/e5739d99d0e44d0c86fb8c6d981cbc4c_scene_2026-07-16-p-800.webp",
+    "bytes": 14386
+  },
+  {
+    "path": "public/images/favicon-48.png",
+    "bytes": 1835
+  },
+  {
+    "path": "public/images/favicon-dark.png",
+    "bytes": 1082
+  },
+  {
+    "path": "public/images/favicon.png",
+    "bytes": 1095
+  },
+  {
+    "path": "public/images/grain.svg",
+    "bytes": 378
+  },
+  {
+    "path": "public/images/iPhone-16-Pro.webp",
+    "bytes": 45336
+  },
+  {
+    "path": "public/images/img20230227_17424584-p-1080.webp",
+    "bytes": 100402
+  },
+  {
+    "path": "public/images/img20230227_17424584-p-1600.webp",
+    "bytes": 217308
+  },
+  {
+    "path": "public/images/img20230227_17424584-p-2000.webp",
+    "bytes": 320556
+  },
+  {
+    "path": "public/images/img20230227_17424584-p-2600.webp",
+    "bytes": 489208
+  },
+  {
+    "path": "public/images/img20230227_17424584-p-500.webp",
+    "bytes": 20392
+  },
+  {
+    "path": "public/images/img20230227_17424584-p-800.webp",
+    "bytes": 50886
+  },
+  {
+    "path": "public/images/img20230227_17424584.webp",
+    "bytes": 503158
+  },
+  {
+    "path": "public/images/paper-fibers.svg",
+    "bytes": 657
+  },
+  {
+    "path": "public/images/scene_2026-07-16.webp",
+    "bytes": 22062
+  },
+  {
+    "path": "public/images/webclip-180.png",
+    "bytes": 7383
+  },
+  {
+    "path": "public/images/webclip-192.png",
+    "bytes": 7379
+  },
+  {
+    "path": "public/images/webclip.png",
+    "bytes": 15283
+  },
+  {
+    "path": "public/logo.png",
+    "bytes": 908137
+  },
+  {
+    "path": "public/videos/Jesuisvir-Showreel-1-1.mp4",
+    "bytes": 4002951
+  },
+  {
+    "path": "public/videos/Luca-Maglierie-Showreel-1-1.mp4",
+    "bytes": 1663740
+  },
+  {
+    "path": "public/videos/Omar-Essam-Showreel-1-1.mp4",
+    "bytes": 3485779
+  },
+  {
+    "path": "public/videos/Team-App-Showreel-1.mp4",
+    "bytes": 275015
+  },
+  {
+    "path": "public/videos/Vergnani-Clip-Casa-Compressed-1.mp4",
+    "bytes": 2176916
+  },
+  {
+    "path": "public/fonts/CabinetGrotesk/Fonts/WEB/css/cabinet-grotesk.css",
+    "bytes": 3506
+  }
+]

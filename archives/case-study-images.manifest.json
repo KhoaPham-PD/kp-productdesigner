@@ -1,0 +1,1472 @@
+[
+  {
+    "path": "public/images/3d3f59f37055c5d4edcc649cd0990b30_iPhone-16-Pro-p-1080.webp",
+    "bytes": 41252,
+    "sha256": "3cf36570af01ff135ff2ffb1c2af4a3fb76941acf4f81ff6493ce13a81f00988"
+  },
+  {
+    "path": "public/images/3d3f59f37055c5d4edcc649cd0990b30_iPhone-16-Pro-p-500.webp",
+    "bytes": 13706,
+    "sha256": "3baafcb123be74c03d46c1234dbdf84d2397fadbd38e57ef43e802a310bc1e1f"
+  },
+  {
+    "path": "public/images/3d3f59f37055c5d4edcc649cd0990b30_iPhone-16-Pro-p-800.webp",
+    "bytes": 27078,
+    "sha256": "371091d4b3500de736611eab120ca69564bcc1ff7674594899decada6b01bc74"
+  },
+  {
+    "path": "public/images/DSCF5224-p-1080.webp",
+    "bytes": 30400,
+    "sha256": "2fc7ff5a05a24bd095ec1217208d786101a7ffa54a62de60043cc18e495a0186"
+  },
+  {
+    "path": "public/images/DSCF5224-p-500.webp",
+    "bytes": 11058,
+    "sha256": "8a88a2f05b49b576a012d7261e446a66f9d1780f6bacd7f495c17f14b2308866"
+  },
+  {
+    "path": "public/images/DSCF5224-p-800.webp",
+    "bytes": 20600,
+    "sha256": "9a8b06635cf144106193fc0c45acec7bf2f34c367886418cc9ae35b23bfb21a6"
+  },
+  {
+    "path": "public/images/DSCF5224.webp",
+    "bytes": 55652,
+    "sha256": "65b76d156e9003c851e11a929af70442c8dc1a2224f531c401a3f9eee79746b5"
+  },
+  {
+    "path": "public/images/HP-Design.jpg-p-1080.webp",
+    "bytes": 131384,
+    "sha256": "38427767de698e1703170ad66c2d3fb5e18db631433d6a5f6e7d43f583345425"
+  },
+  {
+    "path": "public/images/HP-Design.jpg-p-500.webp",
+    "bytes": 47788,
+    "sha256": "131f829b64f1ae9e287af6e6393c407a65a2acec6826eaa17468e335fc7038fc"
+  },
+  {
+    "path": "public/images/HP-Design.jpg-p-800.webp",
+    "bytes": 91806,
+    "sha256": "968b3e7c3e1dad81fd63319daa9889e3633da6318208362bcae40d63fab6b334"
+  },
+  {
+    "path": "public/images/HP-Design.jpg.webp",
+    "bytes": 160634,
+    "sha256": "873906d64375dc85b230b4629088ac4fe945a855b2334adc6b7f45300a345a4b"
+  },
+  {
+    "path": "public/images/R-mockups-MacBook-Air-15-inch-small-p-500.webp",
+    "bytes": 16318,
+    "sha256": "0cbe5eb9b9b8844b92c7adff8beac3aea0d5f03a7c6fe3ff9ec3ab760bc26869"
+  },
+  {
+    "path": "public/images/R-mockups-MacBook-Air-15-inch-small-p-800.webp",
+    "bytes": 33174,
+    "sha256": "0857e24ef8bea386298b3a79a0da69031ed66c126c156489a7b1f1326aeaa002"
+  },
+  {
+    "path": "public/images/R-mockups-MacBook-Air-15-inch-small.webp",
+    "bytes": 37604,
+    "sha256": "1a2ca8342bb8c23f77143e6d5ddab632e25464e3e0589b0bbcb2553301609f02"
+  },
+  {
+    "path": "public/images/Screenshot-2026-07-15-144422-p-1080.webp",
+    "bytes": 54458,
+    "sha256": "4eb9feb91e8fb4aaec5f64e01e8432077c7a9a5fb5a93614deb2110316391fd5"
+  },
+  {
+    "path": "public/images/Screenshot-2026-07-15-144422-p-1600.webp",
+    "bytes": 85870,
+    "sha256": "4d5d8a1dec7573930f08b388ee220b309e3aa6b645fb06bdf3ced6f151fad15e"
+  },
+  {
+    "path": "public/images/Screenshot-2026-07-15-144422-p-2000.webp",
+    "bytes": 109852,
+    "sha256": "bb93f9326b88ee833f4df693feca3d8921fd3e1286624f9bfc511a2b0055d38c"
+  },
+  {
+    "path": "public/images/Screenshot-2026-07-15-144422-p-500.webp",
+    "bytes": 19572,
+    "sha256": "1f2c171d3e67b89fc20c3038a33ab8cbcb15c6c25daffd4295a12d3349d20dae"
+  },
+  {
+    "path": "public/images/Screenshot-2026-07-15-144422-p-800.webp",
+    "bytes": 37744,
+    "sha256": "2b711aac4d6d99deb6156f4b8daba30566ebd564a963fca8dd5491705ee6d42d"
+  },
+  {
+    "path": "public/images/Screenshot-2026-07-15-144422.webp",
+    "bytes": 129424,
+    "sha256": "cb40bf5606f84dbac4da7105f56ffcdf85d3da3ea069b0b616ca7956b750ec3c"
+  },
+  {
+    "path": "public/images/Screenshot-2026-07-15-160500-p-1080.webp",
+    "bytes": 90042,
+    "sha256": "a9d82d75a13a5dff7d8ff374f5407d03f5b51ee11c7cddf63c3451198947b444"
+  },
+  {
+    "path": "public/images/Screenshot-2026-07-15-160500-p-1600.webp",
+    "bytes": 142110,
+    "sha256": "32a5f26a349d571f46700f5cdf37e4de22d3788dbb2daca466e31dabd356e1d1"
+  },
+  {
+    "path": "public/images/Screenshot-2026-07-15-160500-p-2000.webp",
+    "bytes": 182134,
+    "sha256": "99efe7c94229c4e33d3638798653c831cfce282cbecd72d2adc8fea731dd0584"
+  },
+  {
+    "path": "public/images/Screenshot-2026-07-15-160500-p-500.webp",
+    "bytes": 27550,
+    "sha256": "6fbc95abe69b02540e719ead031ff74c9f33ed4d0fda1430b1b3a35c354a40cf"
+  },
+  {
+    "path": "public/images/Screenshot-2026-07-15-160500-p-800.webp",
+    "bytes": 57746,
+    "sha256": "afd10fba3d4a91be527547431334aafde86c3168716fafed5eee149de7a29aae"
+  },
+  {
+    "path": "public/images/Screenshot-2026-07-15-160500.webp",
+    "bytes": 223928,
+    "sha256": "fcbf126cbabaf0ec28d052e66c999e3d9d655275093d954e86a43691244c0643"
+  },
+  {
+    "path": "public/images/carusio-p-500.avif",
+    "bytes": 5536,
+    "sha256": "2bb9b8352e0a7447399e0b2543acc7a1b7bf3d125a807ad76df9138d7caa4682"
+  },
+  {
+    "path": "public/images/carusio-p-800.avif",
+    "bytes": 8531,
+    "sha256": "2d2edb3a8514dea6603b78ec14f4c426d4a5740108db6ef5f7f06ec6ff57382b"
+  },
+  {
+    "path": "public/images/davide-p-500.avif",
+    "bytes": 6090,
+    "sha256": "1916c35fa72d1f5b84cd151247325a2b8b9dee8cd586e847765837bf87caf4e5"
+  },
+  {
+    "path": "public/images/davide-p-800.avif",
+    "bytes": 9145,
+    "sha256": "1436d1673a030a998eb6ca3644d69410402884cbf5f5cdd872f6bff86b946660"
+  },
+  {
+    "path": "public/images/e5739d99d0e44d0c86fb8c6d981cbc4c_scene_2026-07-16-p-1080.webp",
+    "bytes": 21122,
+    "sha256": "ba5fff6b2b18bd6c8cfd6a25db5c42e3301f87d2cf04beba7630e8c728801c75"
+  },
+  {
+    "path": "public/images/e5739d99d0e44d0c86fb8c6d981cbc4c_scene_2026-07-16-p-500.webp",
+    "bytes": 8110,
+    "sha256": "8a3285c370c4620a5c14b3b75155aedb1a0380155fb313a560c1d59ba6143264"
+  },
+  {
+    "path": "public/images/e5739d99d0e44d0c86fb8c6d981cbc4c_scene_2026-07-16-p-800.webp",
+    "bytes": 14386,
+    "sha256": "9a2fa5e92ade248922311e4d1b060e976f5eef9e1677dbe2c8a33a32833188c6"
+  },
+  {
+    "path": "public/images/favicon-48.png",
+    "bytes": 1835,
+    "sha256": "71dd015bc201cd7662b87a9effec8627d3d80bd4e8041f7fb2597d306155c7fe"
+  },
+  {
+    "path": "public/images/favicon-dark.png",
+    "bytes": 1082,
+    "sha256": "00053a00631b26f81ecc96a43a9d09d2443dac0c7fa260e6b23134cf560c2711"
+  },
+  {
+    "path": "public/images/favicon.png",
+    "bytes": 1095,
+    "sha256": "cf4eaeee3909eb0488aeb3b0e8a7ebd77908d2f5f2101ee7dab3060334a68944"
+  },
+  {
+    "path": "public/images/grain.svg",
+    "bytes": 378,
+    "sha256": "3de9a876fb79a27c83c51a0bce972cc3da36266f77fd75f133fa8ff5152c0001"
+  },
+  {
+    "path": "public/images/iPhone-16-Pro.webp",
+    "bytes": 45336,
+    "sha256": "c565a9ca26ad383cfefe0a55ee77b29efb61c952412f5ece1621e1f13bc669ce"
+  },
+  {
+    "path": "public/images/img20230227_17424584-p-1080.webp",
+    "bytes": 100402,
+    "sha256": "9fc1cbe8131dffe6d499b1f8cd031d15745581964ac942160b11700b4857f353"
+  },
+  {
+    "path": "public/images/img20230227_17424584-p-1600.webp",
+    "bytes": 217308,
+    "sha256": "81399481394af848e7e794b1be5515beb8710d0b9ed98b747fbff2339ab7ed48"
+  },
+  {
+    "path": "public/images/img20230227_17424584-p-2000.webp",
+    "bytes": 320556,
+    "sha256": "193ac5df4af37f39d81b01ebda0ee4f872c3872db325ff41c2d4161101e0fefa"
+  },
+  {
+    "path": "public/images/img20230227_17424584-p-2600.webp",
+    "bytes": 489208,
+    "sha256": "0aa58dd0c86ade12ae7957a7fa29ebd9882e83b0912cbfcca09addcfe692e9ea"
+  },
+  {
+    "path": "public/images/img20230227_17424584-p-500.webp",
+    "bytes": 20392,
+    "sha256": "d748a64bf360f70085c21bf79f05d8d51aa5ef396bf80175d07b1bc25e713449"
+  },
+  {
+    "path": "public/images/img20230227_17424584-p-800.webp",
+    "bytes": 50886,
+    "sha256": "8dbf90baa5dba66906852bb5d0afdbcbb2829a77470c57e53557fff0439cb534"
+  },
+  {
+    "path": "public/images/img20230227_17424584.webp",
+    "bytes": 503158,
+    "sha256": "8bf5c0fb10071ab6b041931a962fab29462bfa2ee005e5cb05205f94e1def997"
+  },
+  {
+    "path": "public/images/paper-fibers.svg",
+    "bytes": 657,
+    "sha256": "250725215f47ced989c387b9140d95cf6a9f9bcb9f35463b0817c85c23bd6b75"
+  },
+  {
+    "path": "public/images/scene_2026-07-16.webp",
+    "bytes": 22062,
+    "sha256": "6755382f9196dd6aa946a54d29ea3531220ff17cf10c6e666ef5b021f4b4febe"
+  },
+  {
+    "path": "public/images/webclip-180.png",
+    "bytes": 7383,
+    "sha256": "0202737a708526a68f454fd1952161545e10f50f2e2a6b0be2f5d0349ebf670b"
+  },
+  {
+    "path": "public/images/webclip-192.png",
+    "bytes": 7379,
+    "sha256": "ab6af2e4c4a2af0e6051bd62a27994b03da9391bba632062b0af5f579041c2dd"
+  },
+  {
+    "path": "public/images/webclip.png",
+    "bytes": 15283,
+    "sha256": "5cef54bd865e662c516fdd6032d88d0148e13eb7ee2cf36cd77a9d6b84f10179"
+  },
+  {
+    "path": "src/assets/images/avt.webp",
+    "bytes": 4044122,
+    "sha256": "a79756ab88b2ef3f82a9e3e2be5fe6f0766ecb9d14b76c2d80faa59614060e7b"
+  },
+  {
+    "path": "src/assets/images/cms/mama/IA.webp",
+    "bytes": 52224,
+    "sha256": "4371c2ca4d83f0959378600f0cf37fa2de7ed29b01651c36c127c579e41dc42e"
+  },
+  {
+    "path": "src/assets/images/cms/mama/Other_Screen/1.webp",
+    "bytes": 30530,
+    "sha256": "0c0c778187aa94c54826ec69fc9624c24501068ffd5609790b95133d6550ba4f"
+  },
+  {
+    "path": "src/assets/images/cms/mama/Other_Screen/10.webp",
+    "bytes": 23826,
+    "sha256": "7bbe4c55c23860a56bacec54f12e18d24c4227e7c55b92976b414efa5948682f"
+  },
+  {
+    "path": "src/assets/images/cms/mama/Other_Screen/11.webp",
+    "bytes": 31956,
+    "sha256": "d2caf782667967f14b5126d90143b9a7d30c1f42ea3915b93c2529d3b3e5c6c1"
+  },
+  {
+    "path": "src/assets/images/cms/mama/Other_Screen/12.webp",
+    "bytes": 34840,
+    "sha256": "acbc2fe6c264bc3404280a4f0fc7cf13425adf6446ef517a975410d4023b0604"
+  },
+  {
+    "path": "src/assets/images/cms/mama/Other_Screen/13.webp",
+    "bytes": 44042,
+    "sha256": "5dd08faf0cb82df998f3c878fe660f5ee6f2a49905bd0000459813359209d9c4"
+  },
+  {
+    "path": "src/assets/images/cms/mama/Other_Screen/14.webp",
+    "bytes": 19640,
+    "sha256": "2325db6b95043e56b6e7ed7a27fa55ff061de12bcb9c445a89e68ea0ebf5ccb2"
+  },
+  {
+    "path": "src/assets/images/cms/mama/Other_Screen/15.webp",
+    "bytes": 19258,
+    "sha256": "28f96b6ca4853a1a39dc654b7862fdef8b88813cb80598d69a323c8c1706ec36"
+  },
+  {
+    "path": "src/assets/images/cms/mama/Other_Screen/16.webp",
+    "bytes": 32206,
+    "sha256": "3b660cb1a1d6cbf89b0ab40666d43679d8488ea59b34883c159f24aaefc4c1bb"
+  },
+  {
+    "path": "src/assets/images/cms/mama/Other_Screen/17.webp",
+    "bytes": 16102,
+    "sha256": "444a2fff2711fcd7d516edd3048bfb5132e7f1ca730ba6b8ccbd2a20564a3bdd"
+  },
+  {
+    "path": "src/assets/images/cms/mama/Other_Screen/18.webp",
+    "bytes": 25758,
+    "sha256": "293f6bd97977b4a778e9c6c3bc25b1db89c45792d3519aaa23e95e33f3ec84c6"
+  },
+  {
+    "path": "src/assets/images/cms/mama/Other_Screen/19.webp",
+    "bytes": 47080,
+    "sha256": "143e9a2ef3b338c49abde92ffe34588174d53a0146d0e2dc7b53dfecb174240a"
+  },
+  {
+    "path": "src/assets/images/cms/mama/Other_Screen/2.webp",
+    "bytes": 26654,
+    "sha256": "c7c4bfe85d6e75487f8ab0bdbdaee8cd3be528634c0cc7746d0f5eadd8f404c7"
+  },
+  {
+    "path": "src/assets/images/cms/mama/Other_Screen/20.webp",
+    "bytes": 32590,
+    "sha256": "f1b79b1ae671d9408fcde1c5c9c19a4198859118f7f5c5e70237008a65a4050c"
+  },
+  {
+    "path": "src/assets/images/cms/mama/Other_Screen/21.webp",
+    "bytes": 30440,
+    "sha256": "cc219ecf0634d5bb37a558cbab5d10020d7c82d08d991d89928f4f266fb06130"
+  },
+  {
+    "path": "src/assets/images/cms/mama/Other_Screen/22.webp",
+    "bytes": 26984,
+    "sha256": "35292c1b017487d66b7d67878bcc18fe4b05e1859e49c483a05db3d3a1cbe33d"
+  },
+  {
+    "path": "src/assets/images/cms/mama/Other_Screen/23.webp",
+    "bytes": 19920,
+    "sha256": "a5b386cb4fac4c2ae61494369dd93ccfc39839befbbbbc8c5fb79d1a7067341f"
+  },
+  {
+    "path": "src/assets/images/cms/mama/Other_Screen/24.webp",
+    "bytes": 41830,
+    "sha256": "1ae4695f503584cb603193f1780c00fa7b1a4b40a4bc6220c45e15df048f1186"
+  },
+  {
+    "path": "src/assets/images/cms/mama/Other_Screen/25.webp",
+    "bytes": 38738,
+    "sha256": "f3fb3a14dedb18fd1d9c8e520bc92f6804e677a40fbbbdfcc4bda1ccb67cdf22"
+  },
+  {
+    "path": "src/assets/images/cms/mama/Other_Screen/26.webp",
+    "bytes": 13622,
+    "sha256": "7f0b9addaa226d53523a81179d409269cd6b89e889c408662fd9ed57ae25289e"
+  },
+  {
+    "path": "src/assets/images/cms/mama/Other_Screen/27.webp",
+    "bytes": 22626,
+    "sha256": "b34672249a832f8af95f8eb736a093463f12a172708f011433b9eab1aaa13649"
+  },
+  {
+    "path": "src/assets/images/cms/mama/Other_Screen/28.webp",
+    "bytes": 36646,
+    "sha256": "a864b4d0935dc922c99677f5aac45f743c22b67dce1c771721d5f733ef0aacbe"
+  },
+  {
+    "path": "src/assets/images/cms/mama/Other_Screen/29.webp",
+    "bytes": 38170,
+    "sha256": "e60747b741abaf0444f50184b1dd96eb8da9c1b307b03e5b0b2d9f1dc916958d"
+  },
+  {
+    "path": "src/assets/images/cms/mama/Other_Screen/3.webp",
+    "bytes": 29810,
+    "sha256": "62161fc5ccb26f3e66b25e20e5d589e05e8a28d43ecad3af2828634a74e1f9bd"
+  },
+  {
+    "path": "src/assets/images/cms/mama/Other_Screen/30.webp",
+    "bytes": 19874,
+    "sha256": "ce782c09c09c3dc26987ee1701c54f927035ad819f1cd87556e3169ef8a21bb2"
+  },
+  {
+    "path": "src/assets/images/cms/mama/Other_Screen/31.webp",
+    "bytes": 28900,
+    "sha256": "37569944e1e657e8fa56350422419cfa6d3b79b7e0b9af4bd74f5fb39200282c"
+  },
+  {
+    "path": "src/assets/images/cms/mama/Other_Screen/32.webp",
+    "bytes": 15606,
+    "sha256": "f5ac9b8f9e91a340f714497846298a6ee808a7f17b298cd54ae609060122d90d"
+  },
+  {
+    "path": "src/assets/images/cms/mama/Other_Screen/33.webp",
+    "bytes": 15814,
+    "sha256": "fb1d7f9e9acf73f8075207a64005141fcd3f56ee501ec383e180560b2e768d07"
+  },
+  {
+    "path": "src/assets/images/cms/mama/Other_Screen/34.webp",
+    "bytes": 18240,
+    "sha256": "83b7299244c7c70e2e1e37dfc3b842773c6216fd55dc54978a7a31d536b35fab"
+  },
+  {
+    "path": "src/assets/images/cms/mama/Other_Screen/35.webp",
+    "bytes": 23836,
+    "sha256": "98b8ac1e4b2ec4697c54f3aa44b945e3a16f1efef84c6f68dfd23495346dcde4"
+  },
+  {
+    "path": "src/assets/images/cms/mama/Other_Screen/36.webp",
+    "bytes": 24814,
+    "sha256": "a8ff3f51442139af2fec03eabe26c2738e063f487095c24d7d689144e3fc8a7e"
+  },
+  {
+    "path": "src/assets/images/cms/mama/Other_Screen/4.webp",
+    "bytes": 33064,
+    "sha256": "519db566f366350e4b0e468639de819a96490cb28ec4180bda5ddddda9417da1"
+  },
+  {
+    "path": "src/assets/images/cms/mama/Other_Screen/5.webp",
+    "bytes": 31032,
+    "sha256": "b443db98f1c5ccdeed0155a38443dfdfe76de521af58672a9088606ecb102dce"
+  },
+  {
+    "path": "src/assets/images/cms/mama/Other_Screen/6.webp",
+    "bytes": 35302,
+    "sha256": "26ed6f2b18161e8bb1e250b9e0be87a0e17f67563cded3a818a1f0548836d489"
+  },
+  {
+    "path": "src/assets/images/cms/mama/Other_Screen/7.webp",
+    "bytes": 32510,
+    "sha256": "e575de8b10a78e0655c6236ed5696b002f3960a0798de3dbf9f5ae8696f71639"
+  },
+  {
+    "path": "src/assets/images/cms/mama/Other_Screen/8.webp",
+    "bytes": 32090,
+    "sha256": "0f601fac197666aef6c3e66ab1b01163f5e3d851bb8b89e97eda0ec0545d3724"
+  },
+  {
+    "path": "src/assets/images/cms/mama/Other_Screen/9.webp",
+    "bytes": 32714,
+    "sha256": "1ab92f23f5e13646094524aeb8f5a790cb8fcb2654d5c3ac596ad72f6b49cc1b"
+  },
+  {
+    "path": "src/assets/images/cms/mama/man-mama.webp",
+    "bytes": 72522,
+    "sha256": "189c5b9d1ef1b401b81e61118304e5af3b3ce9249058ca5f18134cf430a39d56"
+  },
+  {
+    "path": "src/assets/images/cms/mama/mockup-wireframe.webp",
+    "bytes": 855316,
+    "sha256": "f0217e92eb5b224ef9b988103843e9cfcc3965b35b5b774c4471b0260a6cb982"
+  },
+  {
+    "path": "src/assets/images/cms/mama/timeline.webp",
+    "bytes": 41588,
+    "sha256": "d589187370014c089269fcf94643e16ea9f74ab54a47d6118a4444d6ed9766af"
+  },
+  {
+    "path": "src/assets/images/cms/mama/typo.webp",
+    "bytes": 138008,
+    "sha256": "a3690ba7a8192f2f0f85b604a16f6e6a9a29772b462c07e696d8d191a29e916c"
+  },
+  {
+    "path": "src/assets/images/cms/mama/ui/Absence-1.webp",
+    "bytes": 30750,
+    "sha256": "d8141bc4250b975b1fe268d2bb780d6ae9a6da77accd3b15468de59d2234a792"
+  },
+  {
+    "path": "src/assets/images/cms/mama/ui/Absence-2.webp",
+    "bytes": 31330,
+    "sha256": "359dc7eb14a1c9f8d0652d74da38ee2cb74a4d4f229d935dbfdcf638fff58192"
+  },
+  {
+    "path": "src/assets/images/cms/mama/ui/Absence-3.webp",
+    "bytes": 39362,
+    "sha256": "802c23907a267f205651bfcf8630ea1db2bdaf2abbe99a31d7acf55ffeecb9ce"
+  },
+  {
+    "path": "src/assets/images/cms/mama/ui/Absence-4.webp",
+    "bytes": 40188,
+    "sha256": "4a07f0f4b2e4e1436500724eac02c25cb8d0aea449decccd34f341e2e0123422"
+  },
+  {
+    "path": "src/assets/images/cms/mama/ui/Absence-5.webp",
+    "bytes": 16232,
+    "sha256": "a82d44bb43716d1b7c619f7f45c92a577422373c0634548c72f00e9b20984ca6"
+  },
+  {
+    "path": "src/assets/images/cms/mama/ui/Absence.webp",
+    "bytes": 27292,
+    "sha256": "121943746cbc03dd18df623f9ca2586e881207394eaf1d98e60038248f307825"
+  },
+  {
+    "path": "src/assets/images/cms/mama/ui/Availability.webp",
+    "bytes": 20332,
+    "sha256": "1c82ca3e15cd8bf4a424b581de259e294f19ccef393d31d2dbe5be69aae69bce"
+  },
+  {
+    "path": "src/assets/images/cms/mama/ui/Course 1.webp",
+    "bytes": 36022,
+    "sha256": "07817dcbd52a08090a53df32f34feb3bb0fb3361cbcfcbafa28d9bf13da39159"
+  },
+  {
+    "path": "src/assets/images/cms/mama/ui/Course 10.webp",
+    "bytes": 29402,
+    "sha256": "a31fee52ebfa1c4946238fe94785d755538cbfdced9bec4b0f4b624e511332cf"
+  },
+  {
+    "path": "src/assets/images/cms/mama/ui/Course 2.webp",
+    "bytes": 32510,
+    "sha256": "e575de8b10a78e0655c6236ed5696b002f3960a0798de3dbf9f5ae8696f71639"
+  },
+  {
+    "path": "src/assets/images/cms/mama/ui/Course 3.webp",
+    "bytes": 32594,
+    "sha256": "d20a1ee6a84e33bafd1aea6fea331d30c5bcb42807ec8fecff2620acd8e11ec5"
+  },
+  {
+    "path": "src/assets/images/cms/mama/ui/Course 4.2.webp",
+    "bytes": 29560,
+    "sha256": "58c4512a22d62de3a20926c1aef5972d83f9592ee827bfbfc15c045886ecbb62"
+  },
+  {
+    "path": "src/assets/images/cms/mama/ui/Course 4.webp",
+    "bytes": 33888,
+    "sha256": "ca41b9f6ec8bdc517a11db04f30dd128af323a427650d9be7204de53b7890389"
+  },
+  {
+    "path": "src/assets/images/cms/mama/ui/Course 5.webp",
+    "bytes": 24622,
+    "sha256": "3a1ee711667dbc300f435f65017eb2e2c909637a13fa0de68c62637234709a01"
+  },
+  {
+    "path": "src/assets/images/cms/mama/ui/Course 6.webp",
+    "bytes": 23766,
+    "sha256": "61b590d0047439ebdc6dc40b8d2a146b75d79053dbf4c2f4deb99d4b8ea5e0d8"
+  },
+  {
+    "path": "src/assets/images/cms/mama/ui/Course 7.webp",
+    "bytes": 28650,
+    "sha256": "4e3e4a866b0571ffe3ddd2d16f8cf8964b1588d5609a2b30a1447baf8cb176e6"
+  },
+  {
+    "path": "src/assets/images/cms/mama/ui/Course 8.webp",
+    "bytes": 28568,
+    "sha256": "b797d20e291e1113a3fa1bd3de5bc9c215ebfc9477811042661d678ee783dcf3"
+  },
+  {
+    "path": "src/assets/images/cms/mama/ui/Course 9.webp",
+    "bytes": 48896,
+    "sha256": "7b21a76a264e2812ce7e105c3e8addd348e4f21e70067a6209fcf8c262a5c158"
+  },
+  {
+    "path": "src/assets/images/cms/mama/ui/Login 1.webp",
+    "bytes": 30632,
+    "sha256": "8cbd0604551503ad06af8a93447e2e1dd7112c0d8327578236a86809584a1c6f"
+  },
+  {
+    "path": "src/assets/images/cms/mama/ui/Login 2.webp",
+    "bytes": 29524,
+    "sha256": "9e50769077f608321a3293da87013529cd94cdc8a72d2910c28fdda0db126041"
+  },
+  {
+    "path": "src/assets/images/cms/mama/ui/Modal.webp",
+    "bytes": 20198,
+    "sha256": "85e03396a35fc3d59cf7649a9a89dc261bdf0b70577b7bbd99e6198bd03932f4"
+  },
+  {
+    "path": "src/assets/images/cms/mama/ui/Reset Password 3.webp",
+    "bytes": 31280,
+    "sha256": "8cd5b8987ac37ce6034388077b11e00d43b94eb3934315f0dc504472c330adba"
+  },
+  {
+    "path": "src/assets/images/cms/mama/ui/Schedule (2).webp",
+    "bytes": 32312,
+    "sha256": "4549d60ea8b5c676d2ba58ad70cbd3a71f3b509976bdc07c735bc75c27a21d1f"
+  },
+  {
+    "path": "src/assets/images/cms/mama/ui/Search teachers 2.webp",
+    "bytes": 34582,
+    "sha256": "6ffa1e8e343efe7ba746852bc430029a7af6e4e0858a658542655f56d57752ec"
+  },
+  {
+    "path": "src/assets/images/cms/mama/ui/Search teachers.webp",
+    "bytes": 32560,
+    "sha256": "d5d7e275c409ac03dc1c1a192eabcc502c8f23e9c37d628b639a2cd7eff0d5d4"
+  },
+  {
+    "path": "src/assets/images/cms/mama/ui/Select a time.webp",
+    "bytes": 34284,
+    "sha256": "285b1c3cbe2ac7c920921b326bcfc5a8458c8f7264382fdc8000e152b0b0eb89"
+  },
+  {
+    "path": "src/assets/images/cms/mama/ui/Splash screen.webp",
+    "bytes": 10854,
+    "sha256": "99f24bae49eb46c2f3370bc0e79d4106d1be855ce90dc6d2058d5267952e3d07"
+  },
+  {
+    "path": "src/assets/images/cms/mama/ui/Teacher Information.webp",
+    "bytes": 45954,
+    "sha256": "0ea6bbb7523413bbab5523ac280a2d9b9f5c2ad6b85f7c838ff2b5227a1f9f1f"
+  },
+  {
+    "path": "src/assets/images/cms/mama/ui/iphone14-1.webp",
+    "bytes": 29084,
+    "sha256": "e7b8e27e407bf7b1802a016f20b1ae1f25b28957d8e76698e67f1016a729ff17"
+  },
+  {
+    "path": "src/assets/images/cms/mama/ui/iphone14.webp",
+    "bytes": 26276,
+    "sha256": "668ecd4eab797e9e8341315d5b351770a714e4bc38ced6b724616140ea0eaa6a"
+  },
+  {
+    "path": "src/assets/images/cms/mama/user-flow.webp",
+    "bytes": 316950,
+    "sha256": "e58abda7ccb4fba314323be01631b08395c034d23442c769ef1f5eb1a437f919"
+  },
+  {
+    "path": "src/assets/images/cms/mama/wireframe/Absence list units.webp",
+    "bytes": 31548,
+    "sha256": "2de08a8f6d3583c42efa15577d971d39cc3b539a9f91e2508b8ad85e8c87cbf7"
+  },
+  {
+    "path": "src/assets/images/cms/mama/wireframe/Absence.webp",
+    "bytes": 28202,
+    "sha256": "a3336f7ed76a28d02fad4ab6ff4596f73774eef5b860b27cef5d74a7e0413660"
+  },
+  {
+    "path": "src/assets/images/cms/mama/wireframe/Add schedule.webp",
+    "bytes": 26300,
+    "sha256": "925f7714cfe14d1e1fd0267414d454122221e0511e11a7cb4d569cdcf24bc24d"
+  },
+  {
+    "path": "src/assets/images/cms/mama/wireframe/Change schedule 1.webp",
+    "bytes": 41798,
+    "sha256": "6d4c4bf6bdd9e0ebe3cd05327fc71d5712b8d0703aa62d5cd8c9388ebb3bba45"
+  },
+  {
+    "path": "src/assets/images/cms/mama/wireframe/Change schedule.webp",
+    "bytes": 21220,
+    "sha256": "aea47dfdd89f8f607b803c38d45d031d911310364b08d7b62c2d6d409f2d965a"
+  },
+  {
+    "path": "src/assets/images/cms/mama/wireframe/Course detail unconfirm.webp",
+    "bytes": 17042,
+    "sha256": "de8b9947713285a82673b8572fa978223b99554443c133c9dc71e4ffd4916b1a"
+  },
+  {
+    "path": "src/assets/images/cms/mama/wireframe/Course detail-1.webp",
+    "bytes": 36610,
+    "sha256": "11687689933ac563054b1260883c06917ff4d79fafaaabfe2e4b26dac75d36f7"
+  },
+  {
+    "path": "src/assets/images/cms/mama/wireframe/Course detail.webp",
+    "bytes": 33528,
+    "sha256": "c852674342ea15bc7ff92ad833a1361b704f596e2ac63af858ed6bda6f22b14e"
+  },
+  {
+    "path": "src/assets/images/cms/mama/wireframe/Course.webp",
+    "bytes": 35396,
+    "sha256": "413a72209355ff6ecac22d98c730e23367d2085066d7f299641c2050f51b8b2d"
+  },
+  {
+    "path": "src/assets/images/cms/mama/wireframe/History.webp",
+    "bytes": 44080,
+    "sha256": "676bddaeac076e0861a3b10474e1f7a48dc277859271a4d8defb606e0d59c30f"
+  },
+  {
+    "path": "src/assets/images/cms/mama/wireframe/K\u1ebft qu\u1ea3 h\u1ecdc t\u1eadp chi ti\u1ebft ( tr\u1ebb em ).webp",
+    "bytes": 40048,
+    "sha256": "437664e978d6c379d0d1371a89d4193b2705ff7a0e350f8723d341a4501d139e"
+  },
+  {
+    "path": "src/assets/images/cms/mama/wireframe/Login.webp",
+    "bytes": 13268,
+    "sha256": "2e06a82509c460ed73d038beca05231e4835437177f2f38743801e2b2abd1529"
+  },
+  {
+    "path": "src/assets/images/cms/mama/wireframe/OTP.webp",
+    "bytes": 10052,
+    "sha256": "d474fe7ee09325b2867f6545c41c2994ea98086e1a65150a135444172cee3089"
+  },
+  {
+    "path": "src/assets/images/cms/mama/wireframe/Profile 2.webp",
+    "bytes": 18052,
+    "sha256": "596a40861a60ec413726d08950c5bf05a6b4a2821a4b9f5a662feb8461448192"
+  },
+  {
+    "path": "src/assets/images/cms/mama/wireframe/Result.webp",
+    "bytes": 19216,
+    "sha256": "79642c27f00212cb6205d4c070b7422395a1bd567aa50f341c71d98309abc8ec"
+  },
+  {
+    "path": "src/assets/images/cms/mama/wireframe/Schedule.webp",
+    "bytes": 30584,
+    "sha256": "94de094499a2ffc70e01004df64c372166187bde8b2d0c5ba6af228e6fe52ff6"
+  },
+  {
+    "path": "src/assets/images/cms/mama/wireframe/Session details \u0111\u00e3 \u0111\u00e1nh gi\u00e1.webp",
+    "bytes": 35192,
+    "sha256": "6a65cab1f5e7003c72e03dde9d0c58ea15b67a85ace120f3c909ad4172cd39b0"
+  },
+  {
+    "path": "src/assets/images/cms/mama/wireframe/Units detail.webp",
+    "bytes": 28578,
+    "sha256": "e27fab85b10daeb11b3bddfc09ad4bb53e48886aee5b3ce6631d346ffd4b2f2a"
+  },
+  {
+    "path": "src/assets/images/echart/image-emr.png",
+    "bytes": 894912,
+    "sha256": "735d68e98256e395e920542016082898a2ecc1246de78ec35bc06be2efd5a94d"
+  },
+  {
+    "path": "src/assets/images/echart/image-kqxn.webp",
+    "bytes": 641928,
+    "sha256": "8fa81c27656d462f0b9b364db78c1c0efa67d38c7bdd229e346260609c500807"
+  },
+  {
+    "path": "src/assets/images/echart/image-qlbn.webp",
+    "bytes": 536364,
+    "sha256": "e83f89c344e3e589ad5a239094db913c58b1aa9586e512916601ce03ae9e713a"
+  },
+  {
+    "path": "src/assets/images/echart/image-qlkt.webp",
+    "bytes": 572424,
+    "sha256": "abc213ffd20534b69cf3428c4083fb58d4996959e6c4f68702780e5b8b2929b2"
+  },
+  {
+    "path": "src/assets/images/echart/image-qllh.webp",
+    "bytes": 528240,
+    "sha256": "e9bee61f5d5f1f43270263c90fd774f0385026cd5000ffb53f71af8955096b59"
+  },
+  {
+    "path": "src/assets/images/echart/image-qltc.webp",
+    "bytes": 593552,
+    "sha256": "d86c6f4bb886e6049795ceaccd0afd13c7c5e5882f1706bb6afaca1ffb2ccc87"
+  },
+  {
+    "path": "src/assets/images/echart/overview-echart.webp",
+    "bytes": 6194410,
+    "sha256": "2ac876c3d88217dcd33f6120f59af26184530c9ca89bac549b3c400a9210525b"
+  },
+  {
+    "path": "src/assets/images/home/banner-cms.webp",
+    "bytes": 3272032,
+    "sha256": "d1e28abb4cb48d05e660d2df96c45bb145985622a817d27d3c468fd5295a5749"
+  },
+  {
+    "path": "src/assets/images/home/banner-doctor.webp",
+    "bytes": 2627340,
+    "sha256": "90e5159c3a5f60cec33ee368465f4ec15b2a6e8feac42a44f2fa63a92e3236e8"
+  },
+  {
+    "path": "src/assets/images/home/banner-emr.webp",
+    "bytes": 924358,
+    "sha256": "6fe1caf01913c7c177242926228b9934e05a9e5e2fc8a32d70225ebc040572a9"
+  },
+  {
+    "path": "src/assets/images/home/banner-llv.webp",
+    "bytes": 2220598,
+    "sha256": "75718f794598b2beafd415f3b363bf4569089bf9858ff61de27773fee15195ee"
+  },
+  {
+    "path": "src/assets/images/home/banner-medigo.webp",
+    "bytes": 2959392,
+    "sha256": "21e06bee1e2dffc2a9991a5093340fa1e5727ec24e5a1c2f18d3c8a8204c5db0"
+  },
+  {
+    "path": "src/assets/images/home/banner-nuti.webp",
+    "bytes": 983376,
+    "sha256": "a0073278288b19b997b58d4de480df581766480c55aa3fbe885547d91caa2079"
+  },
+  {
+    "path": "src/assets/images/home/banner-pepsi.webp",
+    "bytes": 1331542,
+    "sha256": "aeda501aa87344d3e72c50bf0911c5e0185961c9b50a3c44d48a8337f4583758"
+  },
+  {
+    "path": "src/assets/images/home/banner-solidchart.webp",
+    "bytes": 2096010,
+    "sha256": "c021c2475fa3e065336b8250d9ad3c63a7666069db09b1f9d9211da4fa953b6a"
+  },
+  {
+    "path": "src/assets/images/home/banner-tips.webp",
+    "bytes": 1947538,
+    "sha256": "ac1634c9879527350105a0d2d81382b12aacecea5f14cb7d8303a103f21dacc3"
+  },
+  {
+    "path": "src/assets/images/home/optimized/avatar.webp",
+    "bytes": 225842,
+    "sha256": "dd297a65dd6213ddbd11f9238bd7aa13f1a2225cafbed3ae014d7094efbe42a1"
+  },
+  {
+    "path": "src/assets/images/home/optimized/banner-cms.webp",
+    "bytes": 47782,
+    "sha256": "45a240e7b2324a6a1bddc3b9234257415df260d09140cc59f7b73e5bad0474f0"
+  },
+  {
+    "path": "src/assets/images/home/optimized/banner-doctor.webp",
+    "bytes": 49736,
+    "sha256": "dd415c4c22c838761225852441d8f63c91fb0d7b6a44b40934a2e040498024b4"
+  },
+  {
+    "path": "src/assets/images/home/optimized/banner-emr.webp",
+    "bytes": 34042,
+    "sha256": "528ee7514d365bd2c0a3322892871188400133403f3f79ceee708dc24b03fd54"
+  },
+  {
+    "path": "src/assets/images/home/optimized/banner-llv.webp",
+    "bytes": 32418,
+    "sha256": "52ae6105c1cb591942095eda68019d524694cfa8d4ab5527b10681fd4e7bc549"
+  },
+  {
+    "path": "src/assets/images/home/optimized/banner-medigo.webp",
+    "bytes": 60494,
+    "sha256": "bf14b3ae91b370395335b038ff1d595f9d4903486fd55362caa4e00d8af89d43"
+  },
+  {
+    "path": "src/assets/images/home/optimized/banner-nuti.webp",
+    "bytes": 25040,
+    "sha256": "7c6ff02fca65ab871a5c51d6df080d7fea5cc583d6cbe3a7a2757a9d7c9e41bf"
+  },
+  {
+    "path": "src/assets/images/home/optimized/banner-pepsi.webp",
+    "bytes": 24142,
+    "sha256": "b6a83b8713c14fcb302c6a3b014f86d2a91c1fcc56e8eebbb9bd0df4876fef1f"
+  },
+  {
+    "path": "src/assets/images/home/optimized/banner-solidchart.webp",
+    "bytes": 37878,
+    "sha256": "a8af6ee79b97bab7d71020213f5c7c7ccdc5876f8fd1142437c4e0b9c0af321c"
+  },
+  {
+    "path": "src/assets/images/home/optimized/banner-tips.webp",
+    "bytes": 30906,
+    "sha256": "99fdd95a95416163417e38673c4a3f8c0dbc3818128bac64af93668696fbb83d"
+  },
+  {
+    "path": "src/assets/images/laclocvang/Visual-design/1.webp",
+    "bytes": 56272,
+    "sha256": "5e4990b7a5b9fffae1961256b45da003833e5b7ce490c84537896aa80d6ba99b"
+  },
+  {
+    "path": "src/assets/images/laclocvang/Visual-design/10.webp",
+    "bytes": 73112,
+    "sha256": "063f62fdf7810df978e59d166b69393de56acde3f7ff11c065947a3701a37301"
+  },
+  {
+    "path": "src/assets/images/laclocvang/Visual-design/11.webp",
+    "bytes": 56308,
+    "sha256": "3e5db413b176be8cea71faaebdab6175c57ccfc6de1aea8bcd917316c95a8f9a"
+  },
+  {
+    "path": "src/assets/images/laclocvang/Visual-design/12.webp",
+    "bytes": 46620,
+    "sha256": "df414f0bd9e44c11e8749f34ceaa4c6af5ca4612f4c2c6fb76c7947fe4758ce0"
+  },
+  {
+    "path": "src/assets/images/laclocvang/Visual-design/13.webp",
+    "bytes": 68490,
+    "sha256": "1bafb0da1ea36673b3cd982f426bfa7d45c4c88c6e9876bc6359f2f704521203"
+  },
+  {
+    "path": "src/assets/images/laclocvang/Visual-design/14.webp",
+    "bytes": 68336,
+    "sha256": "09cdb1a01c027f28f26b4ac86c29780c8f7c9d8a7940e7a448d79948a0810885"
+  },
+  {
+    "path": "src/assets/images/laclocvang/Visual-design/15.webp",
+    "bytes": 66622,
+    "sha256": "c517142dcafd1d764f8169b33920530b532b6e50ca9d75d3ae3c2bbc10caac5b"
+  },
+  {
+    "path": "src/assets/images/laclocvang/Visual-design/16.webp",
+    "bytes": 62236,
+    "sha256": "d4da63a1ac3b10f48ce23cc62dc9853e04389d2d6fb92998006dcec720929a61"
+  },
+  {
+    "path": "src/assets/images/laclocvang/Visual-design/17.webp",
+    "bytes": 68674,
+    "sha256": "f12754a0fa22d9878f172d5549cb7686ff0eab9c40a4cc9bed4ef168d7afa71a"
+  },
+  {
+    "path": "src/assets/images/laclocvang/Visual-design/18.webp",
+    "bytes": 68512,
+    "sha256": "c4d16cf97a24e991520f3de5084a4861e5d91115be72bdba5f97a488b115cec1"
+  },
+  {
+    "path": "src/assets/images/laclocvang/Visual-design/19.webp",
+    "bytes": 66570,
+    "sha256": "5a523fb77901cee788b3b2670c378bba7e943e8112ec5f7551d80c6e0a2fb4a3"
+  },
+  {
+    "path": "src/assets/images/laclocvang/Visual-design/2.webp",
+    "bytes": 54514,
+    "sha256": "dde57ab8bac91cf171b86db06f29cbc21a8b9dc991c8d1c894756f6fc260d8ed"
+  },
+  {
+    "path": "src/assets/images/laclocvang/Visual-design/20.webp",
+    "bytes": 62478,
+    "sha256": "83a06e80e0c72f8f509382b9aefcb34ce8b375e58d1b2ea5cde6fdfa3aa939ea"
+  },
+  {
+    "path": "src/assets/images/laclocvang/Visual-design/3.webp",
+    "bytes": 57544,
+    "sha256": "6d9163d1c683a8bc05dc416af8df5676ee0cb39955ff8780acb43a0bf40b0946"
+  },
+  {
+    "path": "src/assets/images/laclocvang/Visual-design/4.webp",
+    "bytes": 73276,
+    "sha256": "67ed32c1a4b4f55952c4931606b03e3270c2df80883e3d117838b1b6e121e922"
+  },
+  {
+    "path": "src/assets/images/laclocvang/Visual-design/5.webp",
+    "bytes": 78738,
+    "sha256": "3c774f30159a37de5b2112b604bba0c9f23893d47086e572b5bfdb95d55b7383"
+  },
+  {
+    "path": "src/assets/images/laclocvang/Visual-design/6.webp",
+    "bytes": 87196,
+    "sha256": "df126803c75c53042994318eb9fb779600ce4f8e0ae0bcca8288cebcc654feb6"
+  },
+  {
+    "path": "src/assets/images/laclocvang/Visual-design/7.webp",
+    "bytes": 82524,
+    "sha256": "ad562150bbb53d461b07bcc9e04d7ff23276af2755f1c6790c0decb2bdde7197"
+  },
+  {
+    "path": "src/assets/images/laclocvang/Visual-design/8.webp",
+    "bytes": 61688,
+    "sha256": "aca2e9a72e2e7678023fd2931c11f85090dcd786e39ee0e1130dbd7c9e1273c4"
+  },
+  {
+    "path": "src/assets/images/laclocvang/Visual-design/9.webp",
+    "bytes": 53410,
+    "sha256": "93daad09d73f0725e694693caa3086bfa9f2e08b279314c879d72d24c7f6caf0"
+  },
+  {
+    "path": "src/assets/images/laclocvang/characters/1.webp",
+    "bytes": 262392,
+    "sha256": "1d20a030fca97521bf121cf4c1c9fa2f9c23096bee8a2b5788429b47a0f54be5"
+  },
+  {
+    "path": "src/assets/images/laclocvang/characters/2.webp",
+    "bytes": 325904,
+    "sha256": "c0965cc54c38f71bf78e5b640f4760081d17b13ddc17c05a33cf61d2c59a9bd7"
+  },
+  {
+    "path": "src/assets/images/laclocvang/characters/3.webp",
+    "bytes": 468766,
+    "sha256": "792bdebabd2f38b44941e62cd8acd8e5f24c860360a5321838aecf1b633b0946"
+  },
+  {
+    "path": "src/assets/images/laclocvang/characters/4.webp",
+    "bytes": 304550,
+    "sha256": "d6eb52f4998d50f999fbb45a8051096b6244b27881e69c59b0fe7815203ac5f6"
+  },
+  {
+    "path": "src/assets/images/laclocvang/characters/5.webp",
+    "bytes": 346696,
+    "sha256": "06e7e5d8551c3507f87b2db1451194b56333332d5b7d7044f6012b70c7891637"
+  },
+  {
+    "path": "src/assets/images/laclocvang/characters/6.webp",
+    "bytes": 396184,
+    "sha256": "1add689b1f8f66e239b5b59e3f35a11b5cc141465a990aa6567f469dc63bdbe5"
+  },
+  {
+    "path": "src/assets/images/laclocvang/timeline.webp",
+    "bytes": 47112,
+    "sha256": "2d9569a0b05a4640345b21d3c2a4f54cc453e26000d33ff88dcda6bd437095c1"
+  },
+  {
+    "path": "src/assets/images/laclocvang/typo.webp",
+    "bytes": 148572,
+    "sha256": "abb1a4269ddd126c57458eb6006f38ab6281c675fff78b25d4d1295f9a7e35dd"
+  },
+  {
+    "path": "src/assets/images/laclocvang/user-flow.webp",
+    "bytes": 312116,
+    "sha256": "3c80165ba0b109d2f18fb3ae427667e04782b1bfcb82697c919c4cc63289564a"
+  },
+  {
+    "path": "src/assets/images/medigo/doctor/Cons-doctor.png",
+    "bytes": 367343,
+    "sha256": "85b89c5620df2abb921e81478f75ade38e68b932e77b2435f9b5a572ec67d7a2"
+  },
+  {
+    "path": "src/assets/images/medigo/doctor/chart-cons.png",
+    "bytes": 29284,
+    "sha256": "8ae90623724c5ac22e775ddce6a0360e5252ee1a4b5749215f65fa2938cadd2d"
+  },
+  {
+    "path": "src/assets/images/medigo/doctor/chart-q3.png",
+    "bytes": 33273,
+    "sha256": "d494f0b46594b43daaeda083ddf1b6014e827e7d8bc4b7a570030e6ca666dd6a"
+  },
+  {
+    "path": "src/assets/images/medigo/doctor/screen-2.png",
+    "bytes": 89682,
+    "sha256": "1440df15ac0fc101c42480b598e082f300235ce7dee6de11a1845e12a93b1c02"
+  },
+  {
+    "path": "src/assets/images/medigo/doctor/screen-3.png",
+    "bytes": 83957,
+    "sha256": "f7808ae81423b68bac4db8a50243a5027aa403e9840d08413b45214c58bf5c0b"
+  },
+  {
+    "path": "src/assets/images/medigo/doctor/screen-4.png",
+    "bytes": 76011,
+    "sha256": "ce963e298e70f97e3fb7114d9d3d705d4a27ed71e8759a2589bc71c47e5554ea"
+  },
+  {
+    "path": "src/assets/images/medigo/doctor/screen-6.png",
+    "bytes": 159701,
+    "sha256": "0ad77902a721d0a04be8f234a92e2fdbb3c2a8c79166aa7c2ca79b3460afa471"
+  },
+  {
+    "path": "src/assets/images/medigo/doctor/screen-7.png",
+    "bytes": 118448,
+    "sha256": "fa38ab8122049b67f4b119301c123bb1be54f0c7aaf59e33df7649f3c7003770"
+  },
+  {
+    "path": "src/assets/images/medigo/doctor/screen-8.png",
+    "bytes": 60180,
+    "sha256": "090dd90224df2645279dc6a455bf318f0451346e019cb81ffd88746bf9cae440"
+  },
+  {
+    "path": "src/assets/images/medigo/doctor/user-flow-cons.png",
+    "bytes": 49685,
+    "sha256": "78b990c1891f022743e65f08544d20605454e258ad6b22a5aee915899b87a648"
+  },
+  {
+    "path": "src/assets/images/medigo/otp/671cff616dc441bf17c0b5cf_12086-p-1600.png",
+    "bytes": 436162,
+    "sha256": "4886ca8ecb31657ab29163150ed879a103a31577e0873eff12ae19189e75cae5"
+  },
+  {
+    "path": "src/assets/images/medigo/otp/data.avif",
+    "bytes": 12584,
+    "sha256": "beb900b3529bad809055905000735a34d77c139c2b24b7870cbbcc350bd7a7c2"
+  },
+  {
+    "path": "src/assets/images/medigo/otp/questions.avif",
+    "bytes": 92889,
+    "sha256": "0b43635f8c9a293709b5c111ed412a4e6cd6e118013d0c7917ba84f338d057c1"
+  },
+  {
+    "path": "src/assets/images/medigo/otp/user_flow.avif",
+    "bytes": 98140,
+    "sha256": "f17adc6b0425a87e257b9e981bda0ab354c09ff3d3b3f0ca38c57bbbc82bbe3c"
+  },
+  {
+    "path": "src/assets/images/medigo/tipping/673c2a580385cf811794e688_9843-p-1600.png",
+    "bytes": 346437,
+    "sha256": "d6ac39a08cbaebeeb92c8f538816cc61a561dac15e3ad4ef02e8d51e2620c1ab"
+  },
+  {
+    "path": "src/assets/images/medigo/tipping/Chart2.png",
+    "bytes": 40302,
+    "sha256": "78f749a927c37e9e879351036d291f3bd867d69ba43bbebdfaab2edec2d8c3e2"
+  },
+  {
+    "path": "src/assets/images/medigo/tipping/User-Flow.png",
+    "bytes": 85678,
+    "sha256": "05ef16e860ecd764d5bb8ed7bb4de72018c0337f12f5d9709ada04941073b959"
+  },
+  {
+    "path": "src/assets/images/medigo/tipping/chart.png",
+    "bytes": 66417,
+    "sha256": "281ae8c76baa94031ddb3d93c7f646a05cb4ae04059bcd6f1be8ffc6ef113b91"
+  },
+  {
+    "path": "src/assets/images/medigo/tipping/screen-10.png",
+    "bytes": 97309,
+    "sha256": "cd6c9e346467fc2e7095fefca2c941c86f794a332fba15a98490d2dbd5605524"
+  },
+  {
+    "path": "src/assets/images/medigo/tipping/screen-2.png",
+    "bytes": 89682,
+    "sha256": "1440df15ac0fc101c42480b598e082f300235ce7dee6de11a1845e12a93b1c02"
+  },
+  {
+    "path": "src/assets/images/medigo/tipping/screen-3.png",
+    "bytes": 83957,
+    "sha256": "f7808ae81423b68bac4db8a50243a5027aa403e9840d08413b45214c58bf5c0b"
+  },
+  {
+    "path": "src/assets/images/medigo/tipping/screen-4.png",
+    "bytes": 76011,
+    "sha256": "ce963e298e70f97e3fb7114d9d3d705d4a27ed71e8759a2589bc71c47e5554ea"
+  },
+  {
+    "path": "src/assets/images/medigo/tipping/screen-6.png",
+    "bytes": 86278,
+    "sha256": "eabe05f0ae020b041994e2332d0b8cdb751ba54103fcca5bd6ee9b5db4fabfa2"
+  },
+  {
+    "path": "src/assets/images/medigo/tipping/screen-7.png",
+    "bytes": 80055,
+    "sha256": "519b2280ea05c1c3db0089474eee0cefcb4cd18337482c3e2f73e8613cdf1e2a"
+  },
+  {
+    "path": "src/assets/images/medigo/tipping/screen-8.png",
+    "bytes": 122680,
+    "sha256": "06c3c1ae92677c6a889bb080af9e45c8452a1d32984a3cfd58bafd0deecb4cd0"
+  },
+  {
+    "path": "src/assets/images/medigo/tipping/screen-9.png",
+    "bytes": 85436,
+    "sha256": "2949c30f8a8d86cc8e8c5032420ba44d800e4582ee8eabc0d0e29ea6d175d482"
+  },
+  {
+    "path": "src/assets/images/nutifood/bmi.png",
+    "bytes": 2571140,
+    "sha256": "54bab9cf08bf6d9b40a9ff82fe935a71930a9fad6814d0099d6693fda0982277"
+  },
+  {
+    "path": "src/assets/images/nutifood/explore-store.png",
+    "bytes": 3013984,
+    "sha256": "bda444afa6dec4864db634f28608b92cc0b85a1be616f5218cca31ab52d29032"
+  },
+  {
+    "path": "src/assets/images/nutifood/mockup-hand-holding.png",
+    "bytes": 1554437,
+    "sha256": "635bbd82150576456d649dec647469da15a69b5d40f0fb6416e05f13e233a74e"
+  },
+  {
+    "path": "src/assets/images/nutifood/products-detail.png",
+    "bytes": 2605404,
+    "sha256": "fef13a3fe1b39057b05a9b618544c009699a158a467ebf747fd388b38fbf77a0"
+  },
+  {
+    "path": "src/assets/images/nutifood/typo.png",
+    "bytes": 80685,
+    "sha256": "f48973c12c865aa60884687b12ec04d2cbe8feea01ec6a5288fa3b535c6b32dc"
+  },
+  {
+    "path": "src/assets/images/nutifood/user-flow.png",
+    "bytes": 445864,
+    "sha256": "583a24e231a99975772f662b125ea7b7e951aec12fd82517d2ace71a9c57daeb"
+  },
+  {
+    "path": "src/assets/images/nutifood/visual-design.png",
+    "bytes": 1048999,
+    "sha256": "bbc23c149185fe168d46bb30a443e4721e92e459e584194000c15978d89f23f0"
+  },
+  {
+    "path": "src/assets/images/pepsi/Visual-design/1.webp",
+    "bytes": 35198,
+    "sha256": "db9837f8b9efbc638e41e596e02e7d16e4d92660a32dbfa0e7b539ba78b0ebde"
+  },
+  {
+    "path": "src/assets/images/pepsi/Visual-design/10.webp",
+    "bytes": 30598,
+    "sha256": "95eca650084fc6e17765e2c7675abb9291e6e38817742f12de2ee517540654b0"
+  },
+  {
+    "path": "src/assets/images/pepsi/Visual-design/11.webp",
+    "bytes": 34924,
+    "sha256": "3abe744a04ba1f4d54fa1d299299e123f728a58e2baedad3abd707e1d8288335"
+  },
+  {
+    "path": "src/assets/images/pepsi/Visual-design/12.webp",
+    "bytes": 33578,
+    "sha256": "d371cb6abc913f1105bc5acad24e3d2d944693f2ee155478f09a1deff19f31c4"
+  },
+  {
+    "path": "src/assets/images/pepsi/Visual-design/13.webp",
+    "bytes": 27142,
+    "sha256": "916a2990ac104779efac3d36c6fc031230c58db15452757b94550c32e135bbed"
+  },
+  {
+    "path": "src/assets/images/pepsi/Visual-design/14.webp",
+    "bytes": 24640,
+    "sha256": "9dba70263c62b9f272624565a63125a55e1398abe3958a2bf50edd855b6bef77"
+  },
+  {
+    "path": "src/assets/images/pepsi/Visual-design/15.webp",
+    "bytes": 35786,
+    "sha256": "276d5a9cbe36487bad483bac62b242ac769f7ff98ef81753e28f08ec1ed87a9b"
+  },
+  {
+    "path": "src/assets/images/pepsi/Visual-design/16.webp",
+    "bytes": 24262,
+    "sha256": "68c3a841c08de8068f7a771314fadc6c2d5ad80f9e2aa79f1f455adff210636c"
+  },
+  {
+    "path": "src/assets/images/pepsi/Visual-design/17.webp",
+    "bytes": 28778,
+    "sha256": "633434638616c7314756ac2d7e48e86d49924914d7b6aa4dd8ae84423bf11fb3"
+  },
+  {
+    "path": "src/assets/images/pepsi/Visual-design/18.webp",
+    "bytes": 34936,
+    "sha256": "2a655f5bccc849d810425c88febcd0dc71018d541b52554c94bc6225016845df"
+  },
+  {
+    "path": "src/assets/images/pepsi/Visual-design/19.webp",
+    "bytes": 26702,
+    "sha256": "fa0fd2b507c687e6b03db166c179f195b96508978025941a08e70c4355447eab"
+  },
+  {
+    "path": "src/assets/images/pepsi/Visual-design/2.webp",
+    "bytes": 26522,
+    "sha256": "37854ae47260432fbd629e8eeadfad274c68d52e4b4358a3009c13ba0f7dd1fc"
+  },
+  {
+    "path": "src/assets/images/pepsi/Visual-design/20.webp",
+    "bytes": 32940,
+    "sha256": "fe2f592ec61b71b0cc2a907ec9fdcb0c9bb63b9013a56a6f5708f669abf17608"
+  },
+  {
+    "path": "src/assets/images/pepsi/Visual-design/3.webp",
+    "bytes": 27756,
+    "sha256": "893ce1834026a47f2050c565074aee586b74e6ac57bf89ab32e33d047ec95f6f"
+  },
+  {
+    "path": "src/assets/images/pepsi/Visual-design/4.webp",
+    "bytes": 28226,
+    "sha256": "7e1c1bc1ddb5463620c602714f776639046598b3950d116d53734f357625976e"
+  },
+  {
+    "path": "src/assets/images/pepsi/Visual-design/5.webp",
+    "bytes": 32736,
+    "sha256": "0abcd1ef3ba9b648d645205c6785004ae2adf168bdac4ccc4ed3905e90640d16"
+  },
+  {
+    "path": "src/assets/images/pepsi/Visual-design/6.webp",
+    "bytes": 24780,
+    "sha256": "c2af68e512c48497606bd7c402ba56bbcd8d7df9e758de6269cda566b38018e3"
+  },
+  {
+    "path": "src/assets/images/pepsi/Visual-design/7.webp",
+    "bytes": 33272,
+    "sha256": "c4caca60c1e191bb25ecd165e6227181154f14a4796f34565269d065004cc841"
+  },
+  {
+    "path": "src/assets/images/pepsi/Visual-design/8.webp",
+    "bytes": 30664,
+    "sha256": "54002a59f088c49388b225bf12ac402c22a4f3822c31edb836226f7bb0dc9a2d"
+  },
+  {
+    "path": "src/assets/images/pepsi/Visual-design/9.webp",
+    "bytes": 26476,
+    "sha256": "63ab265ee307c2c9ff1b64c8911fb193c46b9ac98c200e7747fecfaad96778fe"
+  },
+  {
+    "path": "src/assets/images/pepsi/bottom-nav-bar/b1.webp",
+    "bytes": 30170,
+    "sha256": "627f411acf9b0d01bb5e8e107bd4a47f6ec059287fac6cd0d72b5777f3e4c41b"
+  },
+  {
+    "path": "src/assets/images/pepsi/bottom-nav-bar/b2.webp",
+    "bytes": 26508,
+    "sha256": "a329a22103e87d524d33e13bea00e4f05348132cd669148809dc4c2c05d661c1"
+  },
+  {
+    "path": "src/assets/images/pepsi/bottom-nav-bar/b3.webp",
+    "bytes": 26896,
+    "sha256": "6fb05ac10f87b57bc05abc5c97c0f8c501803954247176e1b9ad85fc041d1d6e"
+  },
+  {
+    "path": "src/assets/images/pepsi/bottom-nav-bar/b4.webp",
+    "bytes": 26740,
+    "sha256": "fc0cd4883feeaf13ffc96c1b82e59781e949fad862950823446851c31c06d3f0"
+  },
+  {
+    "path": "src/assets/images/pepsi/bottom-nav-bar/b5.webp",
+    "bytes": 26802,
+    "sha256": "7789a76f0377609b5577211aea59dbdcfc427c36e1e304c2512c971b0a862ea7"
+  },
+  {
+    "path": "src/assets/images/pepsi/bottom-nav-bar/b6.webp",
+    "bytes": 26760,
+    "sha256": "26babcd69f02137c6616cb51a78aecbe181f0e20829aaffb46b7c544e10e6a80"
+  },
+  {
+    "path": "src/assets/images/pepsi/timeline.webp",
+    "bytes": 111512,
+    "sha256": "6841f6e235f3d1f6c34a5c726d9e7448efce59a1647bc3d28a13c55c71755a43"
+  },
+  {
+    "path": "src/assets/images/pepsi/top-nav-bar/1.webp",
+    "bytes": 12630,
+    "sha256": "e5e2ddc46ada334353b53d597a7ea908cd90d4f141a28793f0c2b86e60bbc57f"
+  },
+  {
+    "path": "src/assets/images/pepsi/top-nav-bar/2.webp",
+    "bytes": 13754,
+    "sha256": "0d37571637ac74233283952da9c162ffe069d3741067f289fadcb97766b7c19e"
+  },
+  {
+    "path": "src/assets/images/pepsi/top-nav-bar/3.webp",
+    "bytes": 14776,
+    "sha256": "a64fb23a70f4cd18193d0c307634b21f0a43211dcf63bfcaf3afd43b7c449bf7"
+  },
+  {
+    "path": "src/assets/images/pepsi/top-nav-bar/4.webp",
+    "bytes": 13514,
+    "sha256": "31df7ebe9e118217c4984658382c91a66f71019199cd38acd81e91def9e3e780"
+  },
+  {
+    "path": "src/assets/images/pepsi/top-nav-bar/5.webp",
+    "bytes": 12686,
+    "sha256": "42d5e4c853cc5e06d6f5c6a15a120fd8034f0af4280b46925675c463d4e1d3c6"
+  },
+  {
+    "path": "src/assets/images/pepsi/top-nav-bar/6.webp",
+    "bytes": 14440,
+    "sha256": "384ec910680ee7de14084e49e15578ff7830d9d8b39e10a38bbe5cce73d04954"
+  },
+  {
+    "path": "src/assets/images/pepsi/typo.webp",
+    "bytes": 138008,
+    "sha256": "a3690ba7a8192f2f0f85b604a16f6e6a9a29772b462c07e696d8d191a29e916c"
+  },
+  {
+    "path": "src/assets/images/pepsi/user-flow.webp",
+    "bytes": 164986,
+    "sha256": "6f9e722e004fc3453eb580927e277992aab1e731d20b3ae0ef7578323b240f2a"
+  },
+  {
+    "path": "src/assets/images/pepsi/wireframe/lea1.webp",
+    "bytes": 26750,
+    "sha256": "cc334be358b2236f124cd6c029ad0b8e34e8245fee51bdfbeb3981031e28780d"
+  },
+  {
+    "path": "src/assets/images/pepsi/wireframe/lea2.webp",
+    "bytes": 26672,
+    "sha256": "415c63972f6f2e02b0aa733f2958217fff3655c37732352bb887cd60b70c5353"
+  },
+  {
+    "path": "src/assets/images/pepsi/wireframe/lea3.webp",
+    "bytes": 38906,
+    "sha256": "d99df814bcd64cc4c01a4451e363ff1a83775ffdf34b5efbb60c7860be0cfa92"
+  },
+  {
+    "path": "src/assets/images/pepsi/wireframe/lea4.webp",
+    "bytes": 38956,
+    "sha256": "3002a7b8540a353522cb124d5bbfb0e7c8d74bdf4ca8a534445785dab19e5e39"
+  },
+  {
+    "path": "src/assets/images/pepsi/wireframe/lea5.webp",
+    "bytes": 54850,
+    "sha256": "d2722bb568ec061cd7fef2b978cfda4c646eb531407b1fbfe74e138924f74679"
+  },
+  {
+    "path": "src/assets/images/pepsi/wireframe/list1.webp",
+    "bytes": 70500,
+    "sha256": "6a23571e1fa64078c5613cd809df90946d0695000e6469c65e154dbcf030744d"
+  },
+  {
+    "path": "src/assets/images/pepsi/wireframe/list2.webp",
+    "bytes": 83856,
+    "sha256": "edb380650939ba648144350e9f60448f534e88f2b5ce22550de9619acdae8986"
+  },
+  {
+    "path": "src/assets/images/pepsi/wireframe/list3.webp",
+    "bytes": 84372,
+    "sha256": "3c10e5c2f6cd6776b386e71581651b263893d235b2ac987ad95e688ff0f8a25c"
+  },
+  {
+    "path": "src/assets/images/pepsi/wireframe/list4.webp",
+    "bytes": 83918,
+    "sha256": "25e1075ef7c02ffde0251fdafbc5931e7a5e8628949950921f19c43ada413d17"
+  },
+  {
+    "path": "src/assets/images/pepsi/wireframe/list5.webp",
+    "bytes": 84332,
+    "sha256": "bdc997d8a624c9bf5e7903368163f54d448d5fa77475d20673065fef77da1ce1"
+  },
+  {
+    "path": "src/assets/images/pepsi/wireframe/on1.webp",
+    "bytes": 34698,
+    "sha256": "ec2b642d0cbf6bfa7baf66dd805837c7e334ddd177cab494543807155dec9989"
+  },
+  {
+    "path": "src/assets/images/pepsi/wireframe/on2.webp",
+    "bytes": 29026,
+    "sha256": "7a4992f1fc4dbe9b2ab215a09584cd70198ec1e85b4fa72e8bb52183ffd1006e"
+  },
+  {
+    "path": "src/assets/images/pepsi/wireframe/on3.webp",
+    "bytes": 32964,
+    "sha256": "780a183c6aa9ccd444db151bd19cde909f69e785562d4e5aa16caac6b9b1181e"
+  },
+  {
+    "path": "src/assets/images/pepsi/wireframe/on4.webp",
+    "bytes": 29196,
+    "sha256": "9e0c28da9ce5a071665d076e6eadb914a0558e48b37ddfd2418c7049f3756281"
+  },
+  {
+    "path": "src/assets/images/pepsi/wireframe/on5.webp",
+    "bytes": 32972,
+    "sha256": "c25646bb454dcf93e879e81d1cdd76e7f36e1b66d17cf9bfef1e94bf815857cc"
+  },
+  {
+    "path": "src/assets/images/pepsi/wireframe/pro1.webp",
+    "bytes": 40426,
+    "sha256": "691d53296f587d2e730afdcde3002d96cf1b9239c3fc80e86a36be3af7ee1acb"
+  },
+  {
+    "path": "src/assets/images/pepsi/wireframe/pro2.webp",
+    "bytes": 43998,
+    "sha256": "f68ed7412d55ea59f5b205973bacfabdc63c937d58f01d47f9123ce9183d01a2"
+  },
+  {
+    "path": "src/assets/images/pepsi/wireframe/pro3.webp",
+    "bytes": 70276,
+    "sha256": "df37e7ec4506b3df5711a8a922c3ea866ab6734fb16da40c2fbc0e69cfbe3ef6"
+  },
+  {
+    "path": "src/assets/images/pepsi/wireframe/pro4.webp",
+    "bytes": 25152,
+    "sha256": "60ae0e4b8110e4b69d17050cf27ba2b441028bd9b1215e367c20ade90bcc81f7"
+  },
+  {
+    "path": "src/assets/images/pepsi/wireframe/pro5.webp",
+    "bytes": 93472,
+    "sha256": "f231e5becfb06f212a17d69a8b279703641fb899c30bae82dda3be907b0e2938"
+  },
+  {
+    "path": "src/assets/images/pepsi/wireframe/remix1.webp",
+    "bytes": 57834,
+    "sha256": "e0e54818c51a4e4a7d892f3f031986a824dc8d71e5f8cf49c9bc74c26a028dc6"
+  },
+  {
+    "path": "src/assets/images/pepsi/wireframe/remix2.webp",
+    "bytes": 28038,
+    "sha256": "c4e1dd7c32a32913428d16cd9bebb56b9e85a384f92b2f7e09f494cfa39cc6b7"
+  },
+  {
+    "path": "src/assets/images/pepsi/wireframe/remix3.webp",
+    "bytes": 28380,
+    "sha256": "3e478b7246794c4b34f91cc1bb8c7cc64402dedd59edf106d81d0ae77803bd1d"
+  },
+  {
+    "path": "src/assets/images/pepsi/wireframe/remix4.webp",
+    "bytes": 25804,
+    "sha256": "710a9d68a314df6e645e582752233e6ad0ed8c00b5a9476e9f8b590ddbca3fec"
+  },
+  {
+    "path": "src/assets/images/pepsi/wireframe/remix5.webp",
+    "bytes": 26234,
+    "sha256": "ae1f2ea38583f9f2f65aea699f303b54bc3ada46ec17cb092262c55a2b8adf19"
+  },
+  {
+    "path": "src/assets/images/pepsi/wireframe/signin1.webp",
+    "bytes": 29626,
+    "sha256": "745db18839dffbfb2fe3ff6cd4e8667e172ccb8cec0ac70e329ba6f61c2c12bf"
+  },
+  {
+    "path": "src/assets/images/pepsi/wireframe/signin2.webp",
+    "bytes": 29898,
+    "sha256": "a6f9a29112bdeda2dd27473b93b2c6d899f4aaa4cf8030841fc4a32f51b6c99b"
+  },
+  {
+    "path": "src/assets/images/pepsi/wireframe/signin3.webp",
+    "bytes": 15166,
+    "sha256": "a7b54408eca4c16a605b52a0a350f9e07ea975f0f4cb664dc247d3ed2c5a0bd6"
+  },
+  {
+    "path": "src/assets/images/pepsi/wireframe/signin4.webp",
+    "bytes": 35068,
+    "sha256": "ea1143927e4d1b819820e55895ed5b8e03efd9332c354b43bd13c522c40dc036"
+  },
+  {
+    "path": "src/assets/images/pepsi/wireframe/signin5.webp",
+    "bytes": 30132,
+    "sha256": "2ab4ac450dab728e3235603fe03e23366b26ce501e1e08bbf4a5ddd712c36507"
+  }
+]

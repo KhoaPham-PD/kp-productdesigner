@@ -1,0 +1,79 @@
+/* Case-study text only. Preserve layout, spacing, animation and font specimens. */
+@media (max-width: 1024px) {
+  .cms-detail {
+    --case-hero-size: clamp(2.75rem, calc(.5rem + 4.6875vw), 3.5rem);
+    --case-section-size: 2rem;
+    --case-card-size: 1.25rem;
+    --case-description-size: clamp(1.0625rem, calc(.875rem + .390625vw), 1.125rem);
+    --case-label-size: .875rem;
+    --case-next-size: 1.25rem;
+  }
+
+  .cms-detail main .cms-hero h1 { font-size: var(--case-hero-size); font-weight: 600; }
+  .cms-detail main .cms-original-section .section-title-wrapper h2.label {
+    font-size: var(--case-section-size);
+    font-weight: 600;
+  }
+  .cms-detail main .cms-section-body > h2,
+  .cms-detail main .cms-original-section h3:not(:where(.cms-style-columns *)),
+  .cms-detail main .project-data-chart figcaption {
+    font-size: var(--case-card-size);
+    font-weight: 500;
+  }
+  .cms-detail main .cms-original-body :is(p, li, dt, dd):not(:where(.cms-style-columns *)) {
+    font-size: 1rem;
+  }
+  .cms-detail main .cms-original-body :is(p, li):not(:where(.cms-style-columns *)) {
+    font-weight: 400;
+  }
+  .cms-detail main .cms-section-description p,
+  .cms-detail main .cms-hero-bottom > p {
+    font-size: var(--case-description-size);
+    font-weight: 400;
+  }
+  .cms-detail main .cms-original-section :is(p, li) strong:not(:where(.cms-style-columns *)) { font-weight: 600; }
+  .cms-detail main .cms-hero-bottom :is(dt, dd),
+  .cms-detail main .cms-back { font-size: .875rem; }
+  .cms-detail main .cms-hero-bottom dt { font-weight: 500; }
+  .cms-detail main .cms-hero-bottom dd { font-weight: 400; }
+
+  .cms-detail main .project-chart-legend,
+  .cms-detail main .project-chart-row > strong,
+  .cms-detail main .project-chart-value,
+  .cms-detail main .project-timeline-header > div,
+  .cms-detail main .project-timeline-track > span,
+  .cms-detail main .project-phase-timeline :is(th, .project-phase-duration),
+  .cms-detail main .cms-business-table th,
+  .cms-detail main .cms-architecture-node,
+  .cms-detail main .cms-original-survey > div,
+  .cms-detail main .cms-survey-row { font-size: var(--case-label-size); }
+
+  .cms-detail main .cms-original-body .cms-caption,
+  .cms-detail main .project-timeline-release,
+  .cms-detail main .project-phase-timeline tfoot td,
+  .cms-detail main .project-related-link > .project-hover-suffix { font-size: .8125rem; }
+  .cms-detail main .cms-project-end .project-hover-text,
+  .cms-detail main .project-related-link > .project-hover-text {
+    font-size: var(--case-next-size);
+    font-weight: 500;
+  }
+}
+
+@media (max-width: 768px) {
+  .cms-detail {
+    --case-hero-size: clamp(2.125rem, calc(1.329882rem + 2.95858vw), 2.75rem);
+    --case-section-size: 1.5rem;
+    --case-card-size: 1.125rem;
+    --case-description-size: clamp(1rem, calc(.840976rem + .591716vw), 1.0625rem);
+    --case-next-size: 1.125rem;
+  }
+}
+
+@media (max-width: 430px) {
+  .cms-detail {
+    --case-hero-size: clamp(1.875rem, calc(.170455rem + 7.272727vw), 2.125rem);
+    --case-description-size: 1rem;
+    --case-label-size: .8125rem;
+    --case-next-size: clamp(1rem, calc(.147727rem + 3.636364vw), 1.125rem);
+  }
+}
