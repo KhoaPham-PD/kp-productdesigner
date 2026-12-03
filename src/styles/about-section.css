@@ -1,0 +1,150 @@
+.about-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: 4rem;
+  margin-top: 3rem;
+  color: #060510;
+}
+/* Overlap the next dark section to avoid a subpixel seam during smooth scroll. */
+#about > [data-shutter-direction="wave"] {
+  bottom: -2px;
+}
+#about > [data-shutter-direction="wave"] [data-shutter-scroll-panel] {
+  height: calc(var(--shutter-panel-height) + 2px);
+}
+.about-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  filter: grayscale(1) brightness(.88);
+}
+.about-info {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.about-info h2,
+.career-journey h2 {
+  margin: 0;
+  font: 500 22px/1.2 Switzer, Arial, sans-serif;
+}
+.about-info > p,
+.career-item p {
+  color: var(--body-text-color);
+  margin: 0;
+  font: 400 1rem/1.6 Switzer, Arial, sans-serif;
+}
+.career-journey {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  margin-top: 5rem;
+  color: #060510;
+}
+.career-journey-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 2rem;
+}
+.career-item {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.career-item-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+}
+.career-logo {
+  display: block;
+  width: 3.5rem;
+  height: 3.5rem;
+  flex-shrink: 0;
+  object-fit: contain;
+}
+.career-period {
+  color: var(--body-text-color);
+  width: 100%;
+  flex-shrink: 0;
+  font: 400 .875rem/1.5 Switzer, Arial, sans-serif;
+}
+.career-company h3 {
+  margin: 0 0 .25rem;
+  font: 500 1.25rem/1.3 Switzer, Arial, sans-serif;
+}
+.career-company span {
+  color: var(--body-text-color);
+  font: 400 1rem/1.5 Switzer, Arial, sans-serif;
+}
+.capability-section {
+  margin-top: 5rem;
+  scroll-margin-top: 80px;
+  color: #060510;
+}
+.capability-section h2 {
+  margin: 0;
+  font: 500 22px/1.2 Switzer, Arial, sans-serif;
+}
+.capability-intro {
+  color: var(--body-text-color);
+  max-width: 48rem;
+  margin: 2rem 0 0;
+  font: 400 1.25rem/1.6 Switzer, Arial, sans-serif;
+}
+.capability-grid {
+  margin-top: 3rem;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0;
+}
+.capability-card {
+  padding: 1.75rem;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+.capability-card + .capability-card { border-left: 1px solid var(--divider); }
+.capability-icon {
+  display: grid;
+  place-items: center;
+  width: 6.25rem;
+  height: 6.25rem;
+  margin-bottom: 2rem;
+}
+.capability-icon svg { width: 1.5rem; height: 1.5rem; }
+.capability-card h3 {
+  margin: 0 0 .5rem;
+  font: 500 1.25rem/1.3 Switzer, Arial, sans-serif;
+}
+.capability-subtitle {
+  margin: 0 0 1rem;
+  color: var(--body-text-color);
+  font: 400 .875rem/1.5 Switzer, Arial, sans-serif;
+}
+.capability-content {
+  color: var(--body-text-color);
+  margin: 0;
+  font: 400 1rem/1.6 Switzer, Arial, sans-serif;
+}
+@media screen and (max-width: 991px) {
+  .career-journey-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .capability-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .capability-card:nth-child(odd) { border-left: 0; }
+  .capability-card:nth-child(n + 3) { border-top: 1px solid var(--divider); }
+  .about-grid { gap: 2rem; }
+}
+@media screen and (max-width: 767px) {
+  .capability-section, .career-journey { margin-top: 3rem; }
+  .capability-grid { margin-top: 2rem; }
+  .about-grid { grid-template-columns: 1fr; margin-top: 2rem; }
+  .career-item-header { flex-wrap: wrap; }
+}
+@media screen and (max-width: 479px) {
+  .career-journey-grid { grid-template-columns: 1fr; }
+  .capability-grid { grid-template-columns: 1fr; }
+  .capability-card + .capability-card { border-left: 0; border-top: 1px solid var(--divider); }
+}
+

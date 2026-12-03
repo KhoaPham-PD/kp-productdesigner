@@ -1,0 +1,1032 @@
+[
+  {
+    "old": "/images/logo-nobiware.png",
+    "new": "/images/logos/nobiware.png",
+    "sha256": "08de3972ec6e8805fdb75044eb1ff534f1d5af9fa6be1d52d31ba64d3d75f6a4"
+  },
+  {
+    "old": "/images/about-avatar.webp",
+    "new": "/images/about/avatar.webp",
+    "sha256": "a79756ab88b2ef3f82a9e3e2be5fe6f0766ecb9d14b76c2d80faa59614060e7b"
+  },
+  {
+    "old": "/images/noise_1noise.avif",
+    "new": "/images/shared/noise.avif",
+    "sha256": "1403b6faefdcaf63323616fc292df9c8fea0e7aa0f54687c744620d6efa02918"
+  },
+  {
+    "old": "/images/logo-alta.png",
+    "new": "/images/logos/alta.png",
+    "sha256": "139595c965c9486b7bcb08dda3722076d55f7bf82526b56cd0b3ae2cfca7eeee"
+  },
+  {
+    "old": "/images/logo-antoree.png",
+    "new": "/images/logos/antoree.png",
+    "sha256": "deb99cc26f7c0aa05c80e190e25882e312cfff7a7631745ab5644b40c1c02ed1"
+  },
+  {
+    "old": "/images/logo-medigo.png",
+    "new": "/images/logos/medigo.png",
+    "sha256": "0e3725ec802a5de73f8ebffc07723c995b16cbf3fe75758c083cceb30ef3c3f9"
+  },
+  {
+    "old": "/images/career/banner-solidchart.webp",
+    "new": "/images/projects/solidchart/cover.webp",
+    "sha256": "a8af6ee79b97bab7d71020213f5c7c7ccdc5876f8fd1142437c4e0b9c0af321c"
+  },
+  {
+    "old": "/images/career/banner-doctor.webp",
+    "new": "/images/projects/doctor/cover.webp",
+    "sha256": "dd415c4c22c838761225852441d8f63c91fb0d7b6a44b40934a2e040498024b4"
+  },
+  {
+    "old": "/images/career/banner-tips.webp",
+    "new": "/images/projects/tipping/cover.webp",
+    "sha256": "99fdd95a95416163417e38673c4a3f8c0dbc3818128bac64af93668696fbb83d"
+  },
+  {
+    "old": "/images/career/banner-nuti.webp",
+    "new": "/images/projects/nuti/cover.webp",
+    "sha256": "7c6ff02fca65ab871a5c51d6df080d7fea5cc583d6cbe3a7a2757a9d7c9e41bf"
+  },
+  {
+    "old": "/images/career/banner-llv.webp",
+    "new": "/images/projects/laclocvang/cover.webp",
+    "sha256": "52ae6105c1cb591942095eda68019d524694cfa8d4ab5527b10681fd4e7bc549"
+  },
+  {
+    "old": "/images/career/banner-medigo.webp",
+    "new": "/images/projects/otp/cover.webp",
+    "sha256": "bf14b3ae91b370395335b038ff1d595f9d4903486fd55362caa4e00d8af89d43"
+  },
+  {
+    "old": "/images/career/banner-emr.webp",
+    "new": "/images/projects/nobiware/cover.webp",
+    "sha256": "528ee7514d365bd2c0a3322892871188400133403f3f79ceee708dc24b03fd54"
+  },
+  {
+    "old": "/images/career/banner-pepsi.webp",
+    "new": "/images/projects/pepsi/cover.webp",
+    "sha256": "b6a83b8713c14fcb302c6a3b014f86d2a91c1fcc56e8eebbb9bd0df4876fef1f"
+  },
+  {
+    "old": "/images/career/banner-cms.webp",
+    "new": "/images/projects/cms/cover.webp",
+    "sha256": "45a240e7b2324a6a1bddc3b9234257415df260d09140cc59f7b73e5bad0474f0"
+  },
+  {
+    "old": "/images/projects/solidchart.png",
+    "new": "/images/projects/solidchart/patient-journey.png",
+    "sha256": "1a5c3d8185e7cef92cbcc6566e4ce188f00ea94bd4ac8d9c2b7c7a097270f105"
+  },
+  {
+    "old": "/images/projects/cms/absence.webp",
+    "new": "archives/project-images/unreferenced/cms/absence.webp",
+    "sha256": "121943746cbc03dd18df623f9ca2586e881207394eaf1d98e60038248f307825"
+  },
+  {
+    "old": "/images/projects/cms/course-detail.webp",
+    "new": "archives/project-images/unreferenced/cms/course-detail.webp",
+    "sha256": "e575de8b10a78e0655c6236ed5696b002f3960a0798de3dbf9f5ae8696f71639"
+  },
+  {
+    "old": "/images/projects/cms/booking.webp",
+    "new": "archives/project-images/unreferenced/cms/booking.webp",
+    "sha256": "285b1c3cbe2ac7c920921b326bcfc5a8458c8f7264382fdc8000e152b0b0eb89"
+  },
+  {
+    "old": "/images/projects/cms/schedule.webp",
+    "new": "archives/project-images/unreferenced/cms/schedule.webp",
+    "sha256": "4549d60ea8b5c676d2ba58ad70cbd3a71f3b509976bdc07c735bc75c27a21d1f"
+  },
+  {
+    "old": "/images/projects/cms/availability.webp",
+    "new": "archives/project-images/unreferenced/cms/availability.webp",
+    "sha256": "1c82ca3e15cd8bf4a424b581de259e294f19ccef393d31d2dbe5be69aae69bce"
+  },
+  {
+    "old": "/images/projects/cms/architecture.webp",
+    "new": "archives/project-images/unreferenced/cms/architecture.webp",
+    "sha256": "4371c2ca4d83f0959378600f0cf37fa2de7ed29b01651c36c127c579e41dc42e"
+  },
+  {
+    "old": "/images/projects/cms/course.webp",
+    "new": "archives/project-images/unreferenced/cms/course.webp",
+    "sha256": "07817dcbd52a08090a53df32f34feb3bb0fb3361cbcfcbafa28d9bf13da39159"
+  },
+  {
+    "old": "/images/projects/cms/absence-confirmation.webp",
+    "new": "archives/project-images/unreferenced/cms/absence-confirmation.webp",
+    "sha256": "a82d44bb43716d1b7c619f7f45c92a577422373c0634548c72f00e9b20984ca6"
+  },
+  {
+    "old": "/images/projects/cms/absence-reason.webp",
+    "new": "archives/project-images/unreferenced/cms/absence-reason.webp",
+    "sha256": "d8141bc4250b975b1fe268d2bb780d6ae9a6da77accd3b15468de59d2234a792"
+  },
+  {
+    "old": "/images/projects/cms/wireframes.webp",
+    "new": "archives/project-images/unreferenced/cms/wireframes.webp",
+    "sha256": "f0217e92eb5b224ef9b988103843e9cfcc3965b35b5b774c4471b0260a6cb982"
+  },
+  {
+    "old": "/images/projects/cms/user-flow.webp",
+    "new": "archives/project-images/unreferenced/cms/user-flow.webp",
+    "sha256": "e58abda7ccb4fba314323be01631b08395c034d23442c769ef1f5eb1a437f919"
+  },
+  {
+    "old": "/images/projects/cms/teacher.webp",
+    "new": "archives/project-images/unreferenced/cms/teacher.webp",
+    "sha256": "0ea6bbb7523413bbab5523ac280a2d9b9f5c2ad6b85f7c838ff2b5227a1f9f1f"
+  },
+  {
+    "old": "/images/projects/cms/original/mockup-wireframe.webp",
+    "new": "/images/projects/cms/wireframes/mockup-wireframe.webp",
+    "sha256": "f0217e92eb5b224ef9b988103843e9cfcc3965b35b5b774c4471b0260a6cb982"
+  },
+  {
+    "old": "/images/projects/cms/original/typo.webp",
+    "new": "/images/projects/cms/research/typo.webp",
+    "sha256": "a3690ba7a8192f2f0f85b604a16f6e6a9a29772b462c07e696d8d191a29e916c"
+  },
+  {
+    "old": "/images/projects/cms/original/IA.webp",
+    "new": "/images/projects/cms/flows/information-architecture.webp",
+    "sha256": "4371c2ca4d83f0959378600f0cf37fa2de7ed29b01651c36c127c579e41dc42e"
+  },
+  {
+    "old": "/images/projects/cms/original/man-mama.webp",
+    "new": "/images/projects/cms/research/man-mama.webp",
+    "sha256": "189c5b9d1ef1b401b81e61118304e5af3b3ce9249058ca5f18134cf430a39d56"
+  },
+  {
+    "old": "/images/projects/cms/original/user-flow.webp",
+    "new": "/images/projects/cms/flows/user-flow.webp",
+    "sha256": "e58abda7ccb4fba314323be01631b08395c034d23442c769ef1f5eb1a437f919"
+  },
+  {
+    "old": "/images/projects/cms/original/Other_Screen/15.webp",
+    "new": "/images/projects/cms/screens/additional/15.webp",
+    "sha256": "28f96b6ca4853a1a39dc654b7862fdef8b88813cb80598d69a323c8c1706ec36"
+  },
+  {
+    "old": "/images/projects/cms/original/Other_Screen/5.webp",
+    "new": "/images/projects/cms/screens/additional/5.webp",
+    "sha256": "b443db98f1c5ccdeed0155a38443dfdfe76de521af58672a9088606ecb102dce"
+  },
+  {
+    "old": "/images/projects/cms/original/Other_Screen/19.webp",
+    "new": "/images/projects/cms/screens/additional/19.webp",
+    "sha256": "143e9a2ef3b338c49abde92ffe34588174d53a0146d0e2dc7b53dfecb174240a"
+  },
+  {
+    "old": "/images/projects/cms/original/Other_Screen/9.webp",
+    "new": "/images/projects/cms/screens/additional/9.webp",
+    "sha256": "1ab92f23f5e13646094524aeb8f5a790cb8fcb2654d5c3ac596ad72f6b49cc1b"
+  },
+  {
+    "old": "/images/projects/cms/original/Other_Screen/22.webp",
+    "new": "/images/projects/cms/screens/additional/22.webp",
+    "sha256": "35292c1b017487d66b7d67878bcc18fe4b05e1859e49c483a05db3d3a1cbe33d"
+  },
+  {
+    "old": "/images/projects/cms/original/Other_Screen/34.webp",
+    "new": "/images/projects/cms/screens/additional/34.webp",
+    "sha256": "83b7299244c7c70e2e1e37dfc3b842773c6216fd55dc54978a7a31d536b35fab"
+  },
+  {
+    "old": "/images/projects/cms/original/Other_Screen/18.webp",
+    "new": "/images/projects/cms/screens/additional/18.webp",
+    "sha256": "293f6bd97977b4a778e9c6c3bc25b1db89c45792d3519aaa23e95e33f3ec84c6"
+  },
+  {
+    "old": "/images/projects/cms/original/Other_Screen/4.webp",
+    "new": "/images/projects/cms/screens/additional/4.webp",
+    "sha256": "519db566f366350e4b0e468639de819a96490cb28ec4180bda5ddddda9417da1"
+  },
+  {
+    "old": "/images/projects/cms/original/Other_Screen/14.webp",
+    "new": "/images/projects/cms/screens/additional/14.webp",
+    "sha256": "2325db6b95043e56b6e7ed7a27fa55ff061de12bcb9c445a89e68ea0ebf5ccb2"
+  },
+  {
+    "old": "/images/projects/cms/original/Other_Screen/25.webp",
+    "new": "/images/projects/cms/screens/additional/25.webp",
+    "sha256": "f3fb3a14dedb18fd1d9c8e520bc92f6804e677a40fbbbdfcc4bda1ccb67cdf22"
+  },
+  {
+    "old": "/images/projects/cms/original/Other_Screen/13.webp",
+    "new": "/images/projects/cms/screens/additional/13.webp",
+    "sha256": "5dd08faf0cb82df998f3c878fe660f5ee6f2a49905bd0000459813359209d9c4"
+  },
+  {
+    "old": "/images/projects/cms/original/Other_Screen/29.webp",
+    "new": "/images/projects/cms/screens/additional/29.webp",
+    "sha256": "e60747b741abaf0444f50184b1dd96eb8da9c1b307b03e5b0b2d9f1dc916958d"
+  },
+  {
+    "old": "/images/projects/cms/original/Other_Screen/28.webp",
+    "new": "/images/projects/cms/screens/additional/28.webp",
+    "sha256": "a864b4d0935dc922c99677f5aac45f743c22b67dce1c771721d5f733ef0aacbe"
+  },
+  {
+    "old": "/images/projects/cms/original/Other_Screen/2.webp",
+    "new": "/images/projects/cms/screens/additional/2.webp",
+    "sha256": "c7c4bfe85d6e75487f8ab0bdbdaee8cd3be528634c0cc7746d0f5eadd8f404c7"
+  },
+  {
+    "old": "/images/projects/cms/original/Other_Screen/24.webp",
+    "new": "/images/projects/cms/screens/additional/24.webp",
+    "sha256": "1ae4695f503584cb603193f1780c00fa7b1a4b40a4bc6220c45e15df048f1186"
+  },
+  {
+    "old": "/images/projects/cms/original/Other_Screen/32.webp",
+    "new": "/images/projects/cms/screens/additional/32.webp",
+    "sha256": "f5ac9b8f9e91a340f714497846298a6ee808a7f17b298cd54ae609060122d90d"
+  },
+  {
+    "old": "/images/projects/cms/original/Other_Screen/27.webp",
+    "new": "/images/projects/cms/screens/additional/27.webp",
+    "sha256": "b34672249a832f8af95f8eb736a093463f12a172708f011433b9eab1aaa13649"
+  },
+  {
+    "old": "/images/projects/cms/original/Other_Screen/31.webp",
+    "new": "/images/projects/cms/screens/additional/31.webp",
+    "sha256": "37569944e1e657e8fa56350422419cfa6d3b79b7e0b9af4bd74f5fb39200282c"
+  },
+  {
+    "old": "/images/projects/cms/original/Other_Screen/1.webp",
+    "new": "/images/projects/cms/screens/additional/1.webp",
+    "sha256": "0c0c778187aa94c54826ec69fc9624c24501068ffd5609790b95133d6550ba4f"
+  },
+  {
+    "old": "/images/projects/cms/original/Other_Screen/11.webp",
+    "new": "/images/projects/cms/screens/additional/11.webp",
+    "sha256": "d2caf782667967f14b5126d90143b9a7d30c1f42ea3915b93c2529d3b3e5c6c1"
+  },
+  {
+    "old": "/images/projects/cms/original/Other_Screen/26.webp",
+    "new": "/images/projects/cms/screens/additional/26.webp",
+    "sha256": "7f0b9addaa226d53523a81179d409269cd6b89e889c408662fd9ed57ae25289e"
+  },
+  {
+    "old": "/images/projects/cms/original/Other_Screen/7.webp",
+    "new": "/images/projects/cms/screens/additional/7.webp",
+    "sha256": "e575de8b10a78e0655c6236ed5696b002f3960a0798de3dbf9f5ae8696f71639"
+  },
+  {
+    "old": "/images/projects/cms/original/Other_Screen/16.webp",
+    "new": "/images/projects/cms/screens/additional/16.webp",
+    "sha256": "3b660cb1a1d6cbf89b0ab40666d43679d8488ea59b34883c159f24aaefc4c1bb"
+  },
+  {
+    "old": "/images/projects/cms/original/Other_Screen/6.webp",
+    "new": "/images/projects/cms/screens/additional/6.webp",
+    "sha256": "26ed6f2b18161e8bb1e250b9e0be87a0e17f67563cded3a818a1f0548836d489"
+  },
+  {
+    "old": "/images/projects/cms/original/ui/Absence-3.webp",
+    "new": "/images/projects/cms/screens/absence-3.webp",
+    "sha256": "802c23907a267f205651bfcf8630ea1db2bdaf2abbe99a31d7acf55ffeecb9ce"
+  },
+  {
+    "old": "/images/projects/cms/original/ui/Absence.webp",
+    "new": "/images/projects/cms/screens/absence.webp",
+    "sha256": "121943746cbc03dd18df623f9ca2586e881207394eaf1d98e60038248f307825"
+  },
+  {
+    "old": "/images/projects/cms/original/ui/Search teachers 2.webp",
+    "new": "/images/projects/cms/screens/search-teachers-2.webp",
+    "sha256": "6ffa1e8e343efe7ba746852bc430029a7af6e4e0858a658542655f56d57752ec"
+  },
+  {
+    "old": "/images/projects/cms/original/ui/Course 2.webp",
+    "new": "/images/projects/cms/screens/course-2.webp",
+    "sha256": "e575de8b10a78e0655c6236ed5696b002f3960a0798de3dbf9f5ae8696f71639"
+  },
+  {
+    "old": "/images/projects/cms/original/ui/iphone14.webp",
+    "new": "/images/projects/cms/screens/iphone14.webp",
+    "sha256": "668ecd4eab797e9e8341315d5b351770a714e4bc38ced6b724616140ea0eaa6a"
+  },
+  {
+    "old": "/images/projects/cms/original/ui/Select a time.webp",
+    "new": "/images/projects/cms/screens/select-a-time.webp",
+    "sha256": "285b1c3cbe2ac7c920921b326bcfc5a8458c8f7264382fdc8000e152b0b0eb89"
+  },
+  {
+    "old": "/images/projects/cms/original/ui/Course 3.webp",
+    "new": "/images/projects/cms/screens/course-3.webp",
+    "sha256": "d20a1ee6a84e33bafd1aea6fea331d30c5bcb42807ec8fecff2620acd8e11ec5"
+  },
+  {
+    "old": "/images/projects/cms/original/ui/Splash screen.webp",
+    "new": "/images/projects/cms/screens/splash-screen.webp",
+    "sha256": "99f24bae49eb46c2f3370bc0e79d4106d1be855ce90dc6d2058d5267952e3d07"
+  },
+  {
+    "old": "/images/projects/cms/original/ui/Course 10.webp",
+    "new": "/images/projects/cms/screens/course-10.webp",
+    "sha256": "a31fee52ebfa1c4946238fe94785d755538cbfdced9bec4b0f4b624e511332cf"
+  },
+  {
+    "old": "/images/projects/cms/original/ui/Absence-2.webp",
+    "new": "/images/projects/cms/screens/absence-2.webp",
+    "sha256": "359dc7eb14a1c9f8d0652d74da38ee2cb74a4d4f229d935dbfdcf638fff58192"
+  },
+  {
+    "old": "/images/projects/cms/original/ui/Course 8.webp",
+    "new": "/images/projects/cms/screens/course-8.webp",
+    "sha256": "b797d20e291e1113a3fa1bd3de5bc9c215ebfc9477811042661d678ee783dcf3"
+  },
+  {
+    "old": "/images/projects/cms/original/ui/Absence-5.webp",
+    "new": "/images/projects/cms/screens/absence-5.webp",
+    "sha256": "a82d44bb43716d1b7c619f7f45c92a577422373c0634548c72f00e9b20984ca6"
+  },
+  {
+    "old": "/images/projects/cms/original/ui/Login 1.webp",
+    "new": "/images/projects/cms/screens/login-1.webp",
+    "sha256": "8cbd0604551503ad06af8a93447e2e1dd7112c0d8327578236a86809584a1c6f"
+  },
+  {
+    "old": "/images/projects/cms/original/ui/Schedule (2).webp",
+    "new": "/images/projects/cms/screens/schedule-2.webp",
+    "sha256": "4549d60ea8b5c676d2ba58ad70cbd3a71f3b509976bdc07c735bc75c27a21d1f"
+  },
+  {
+    "old": "/images/projects/cms/original/ui/Course 4.webp",
+    "new": "/images/projects/cms/screens/course-4.webp",
+    "sha256": "ca41b9f6ec8bdc517a11db04f30dd128af323a427650d9be7204de53b7890389"
+  },
+  {
+    "old": "/images/projects/cms/original/ui/Course 5.webp",
+    "new": "/images/projects/cms/screens/course-5.webp",
+    "sha256": "3a1ee711667dbc300f435f65017eb2e2c909637a13fa0de68c62637234709a01"
+  },
+  {
+    "old": "/images/projects/cms/original/ui/Absence-4.webp",
+    "new": "/images/projects/cms/screens/absence-4.webp",
+    "sha256": "4a07f0f4b2e4e1436500724eac02c25cb8d0aea449decccd34f341e2e0123422"
+  },
+  {
+    "old": "/images/projects/cms/original/ui/Course 9.webp",
+    "new": "/images/projects/cms/screens/course-9.webp",
+    "sha256": "7b21a76a264e2812ce7e105c3e8addd348e4f21e70067a6209fcf8c262a5c158"
+  },
+  {
+    "old": "/images/projects/cms/original/ui/iphone14-1.webp",
+    "new": "/images/projects/cms/screens/iphone14-1.webp",
+    "sha256": "e7b8e27e407bf7b1802a016f20b1ae1f25b28957d8e76698e67f1016a729ff17"
+  },
+  {
+    "old": "/images/projects/cms/original/ui/Availability.webp",
+    "new": "/images/projects/cms/screens/availability.webp",
+    "sha256": "1c82ca3e15cd8bf4a424b581de259e294f19ccef393d31d2dbe5be69aae69bce"
+  },
+  {
+    "old": "/images/projects/cms/original/ui/Course 6.webp",
+    "new": "/images/projects/cms/screens/course-6.webp",
+    "sha256": "61b590d0047439ebdc6dc40b8d2a146b75d79053dbf4c2f4deb99d4b8ea5e0d8"
+  },
+  {
+    "old": "/images/projects/cms/original/ui/Login 2.webp",
+    "new": "/images/projects/cms/screens/login-2.webp",
+    "sha256": "9e50769077f608321a3293da87013529cd94cdc8a72d2910c28fdda0db126041"
+  },
+  {
+    "old": "/images/projects/cms/original/ui/Search teachers.webp",
+    "new": "/images/projects/cms/screens/search-teachers.webp",
+    "sha256": "d5d7e275c409ac03dc1c1a192eabcc502c8f23e9c37d628b639a2cd7eff0d5d4"
+  },
+  {
+    "old": "/images/projects/cms/original/ui/Course 7.webp",
+    "new": "/images/projects/cms/screens/course-7.webp",
+    "sha256": "4e3e4a866b0571ffe3ddd2d16f8cf8964b1588d5609a2b30a1447baf8cb176e6"
+  },
+  {
+    "old": "/images/projects/cms/original/ui/Course 4.2.webp",
+    "new": "/images/projects/cms/screens/course-4-2.webp",
+    "sha256": "58c4512a22d62de3a20926c1aef5972d83f9592ee827bfbfc15c045886ecbb62"
+  },
+  {
+    "old": "/images/projects/cms/original/ui/Absence-1.webp",
+    "new": "/images/projects/cms/screens/absence-1.webp",
+    "sha256": "d8141bc4250b975b1fe268d2bb780d6ae9a6da77accd3b15468de59d2234a792"
+  },
+  {
+    "old": "/images/projects/cms/original/ui/Modal.webp",
+    "new": "/images/projects/cms/screens/modal.webp",
+    "sha256": "85e03396a35fc3d59cf7649a9a89dc261bdf0b70577b7bbd99e6198bd03932f4"
+  },
+  {
+    "old": "/images/projects/cms/original/ui/Reset Password 3.webp",
+    "new": "/images/projects/cms/screens/reset-password-3.webp",
+    "sha256": "8cd5b8987ac37ce6034388077b11e00d43b94eb3934315f0dc504472c330adba"
+  },
+  {
+    "old": "/images/projects/cms/original/ui/Teacher Information.webp",
+    "new": "/images/projects/cms/screens/teacher-information.webp",
+    "sha256": "0ea6bbb7523413bbab5523ac280a2d9b9f5c2ad6b85f7c838ff2b5227a1f9f1f"
+  },
+  {
+    "old": "/images/projects/cms/original/ui/Course 1.webp",
+    "new": "/images/projects/cms/screens/course-1.webp",
+    "sha256": "07817dcbd52a08090a53df32f34feb3bb0fb3361cbcfcbafa28d9bf13da39159"
+  },
+  {
+    "old": "/images/projects/imported/user-flow-cons-CfT-l2E7.png",
+    "new": "/images/projects/doctor/flows/user-flow.png",
+    "sha256": "78b990c1891f022743e65f08544d20605454e258ad6b22a5aee915899b87a648"
+  },
+  {
+    "old": "/images/projects/imported/1-DYVX7Td-.webp",
+    "new": "/images/projects/laclocvang/mascot/pose-1.webp",
+    "sha256": "1d20a030fca97521bf121cf4c1c9fa2f9c23096bee8a2b5788429b47a0f54be5"
+  },
+  {
+    "old": "/images/projects/imported/list1-BG8BKUwf.webp",
+    "new": "archives/project-images/unreferenced/imported/list1-BG8BKUwf.webp",
+    "sha256": "6a23571e1fa64078c5613cd809df90946d0695000e6469c65e154dbcf030744d"
+  },
+  {
+    "old": "/images/projects/imported/products-detail-ZBwW5xWP.png",
+    "new": "/images/projects/nuti/screens/products-detail.png",
+    "sha256": "fef13a3fe1b39057b05a9b618544c009699a158a467ebf747fd388b38fbf77a0"
+  },
+  {
+    "old": "/images/projects/imported/b6-DhsmBrx_.webp",
+    "new": "archives/project-images/unreferenced/imported/b6-DhsmBrx_.webp",
+    "sha256": "26babcd69f02137c6616cb51a78aecbe181f0e20829aaffb46b7c544e10e6a80"
+  },
+  {
+    "old": "/images/projects/imported/18-Du78PWHx.webp",
+    "new": "archives/project-images/unreferenced/imported/18-Du78PWHx.webp",
+    "sha256": "c4d16cf97a24e991520f3de5084a4861e5d91115be72bdba5f97a488b115cec1"
+  },
+  {
+    "old": "/images/projects/imported/signin2-DJl59ZN8.webp",
+    "new": "archives/project-images/unreferenced/imported/signin2-DJl59ZN8.webp",
+    "sha256": "a6f9a29112bdeda2dd27473b93b2c6d899f4aaa4cf8030841fc4a32f51b6c99b"
+  },
+  {
+    "old": "/images/projects/imported/8-_QKB5QL-.webp",
+    "new": "/images/projects/laclocvang/screens/screen-8.webp",
+    "sha256": "aca2e9a72e2e7678023fd2931c11f85090dcd786e39ee0e1130dbd7c9e1273c4"
+  },
+  {
+    "old": "/images/projects/imported/9-DQgD_ZI-.webp",
+    "new": "/images/projects/laclocvang/screens/screen-9.webp",
+    "sha256": "93daad09d73f0725e694693caa3086bfa9f2e08b279314c879d72d24c7f6caf0"
+  },
+  {
+    "old": "/images/projects/imported/5-Mydd5aTr.webp",
+    "new": "archives/project-images/unreferenced/imported/5-Mydd5aTr.webp",
+    "sha256": "3c774f30159a37de5b2112b604bba0c9f23893d47086e572b5bfdb95d55b7383"
+  },
+  {
+    "old": "/images/projects/imported/screen-3-DifMmbWR.png",
+    "new": "/images/shared/medical/screens/screen-3.png",
+    "sha256": "f7808ae81423b68bac4db8a50243a5027aa403e9840d08413b45214c58bf5c0b"
+  },
+  {
+    "old": "/images/projects/imported/signin4-3EsvJC2S.webp",
+    "new": "archives/project-images/unreferenced/imported/signin4-3EsvJC2S.webp",
+    "sha256": "ea1143927e4d1b819820e55895ed5b8e03efd9332c354b43bd13c522c40dc036"
+  },
+  {
+    "old": "/images/projects/imported/lea3-CMZcuY-F.webp",
+    "new": "archives/project-images/unreferenced/imported/lea3-CMZcuY-F.webp",
+    "sha256": "d99df814bcd64cc4c01a4451e363ff1a83775ffdf34b5efbb60c7860be0cfa92"
+  },
+  {
+    "old": "/images/projects/imported/lea1-B2V4mfvF.webp",
+    "new": "archives/project-images/unreferenced/imported/lea1-B2V4mfvF.webp",
+    "sha256": "cc334be358b2236f124cd6c029ad0b8e34e8245fee51bdfbeb3981031e28780d"
+  },
+  {
+    "old": "/images/projects/imported/list5-B8WdCQ22.webp",
+    "new": "archives/project-images/unreferenced/imported/list5-B8WdCQ22.webp",
+    "sha256": "bdc997d8a624c9bf5e7903368163f54d448d5fa77475d20673065fef77da1ce1"
+  },
+  {
+    "old": "/images/projects/imported/19-BnRgUzQD.webp",
+    "new": "archives/project-images/unreferenced/imported/19-BnRgUzQD.webp",
+    "sha256": "5a523fb77901cee788b3b2670c378bba7e943e8112ec5f7551d80c6e0a2fb4a3"
+  },
+  {
+    "old": "/images/projects/imported/4-Ca203nND.webp",
+    "new": "/images/projects/pepsi/screens/screen-4.webp",
+    "sha256": "7e1c1bc1ddb5463620c602714f776639046598b3950d116d53734f357625976e"
+  },
+  {
+    "old": "/images/projects/imported/on4-CEdzkKBF.webp",
+    "new": "archives/project-images/unreferenced/imported/on4-CEdzkKBF.webp",
+    "sha256": "9e0c28da9ce5a071665d076e6eadb914a0558e48b37ddfd2418c7049f3756281"
+  },
+  {
+    "old": "/images/projects/imported/18-Dc0xipcb.webp",
+    "new": "/images/projects/pepsi/screens/screen-18.webp",
+    "sha256": "2a655f5bccc849d810425c88febcd0dc71018d541b52554c94bc6225016845df"
+  },
+  {
+    "old": "/images/projects/imported/6-rOVUOdM0.webp",
+    "new": "/images/projects/laclocvang/mascot/pose-6.webp",
+    "sha256": "1add689b1f8f66e239b5b59e3f35a11b5cc141465a990aa6567f469dc63bdbe5"
+  },
+  {
+    "old": "/images/projects/imported/11-DwoHAFGc.webp",
+    "new": "/images/projects/laclocvang/screens/screen-11.webp",
+    "sha256": "3e5db413b176be8cea71faaebdab6175c57ccfc6de1aea8bcd917316c95a8f9a"
+  },
+  {
+    "old": "/images/projects/imported/2-ICviQGUf.webp",
+    "new": "/images/projects/pepsi/screens/screen-2.webp",
+    "sha256": "37854ae47260432fbd629e8eeadfad274c68d52e4b4358a3009c13ba0f7dd1fc"
+  },
+  {
+    "old": "/images/projects/imported/b3-Br_rUb4w.webp",
+    "new": "archives/project-images/unreferenced/imported/b3-Br_rUb4w.webp",
+    "sha256": "6fb05ac10f87b57bc05abc5c97c0f8c501803954247176e1b9ad85fc041d1d6e"
+  },
+  {
+    "old": "/images/projects/imported/timeline-DRnd2UfI.webp",
+    "new": "archives/project-images/unreferenced/imported/timeline-DRnd2UfI.webp",
+    "sha256": "6841f6e235f3d1f6c34a5c726d9e7448efce59a1647bc3d28a13c55c71755a43"
+  },
+  {
+    "old": "/images/projects/imported/signin5-QhvpHctJ.webp",
+    "new": "archives/project-images/unreferenced/imported/signin5-QhvpHctJ.webp",
+    "sha256": "2ab4ac450dab728e3235603fe03e23366b26ce501e1e08bbf4a5ddd712c36507"
+  },
+  {
+    "old": "/images/projects/imported/b1-CTS4MPPX.webp",
+    "new": "archives/project-images/unreferenced/imported/b1-CTS4MPPX.webp",
+    "sha256": "627f411acf9b0d01bb5e8e107bd4a47f6ec059287fac6cd0d72b5777f3e4c41b"
+  },
+  {
+    "old": "/images/projects/imported/16-C9wYS1Vd.webp",
+    "new": "/images/projects/pepsi/screens/screen-16.webp",
+    "sha256": "68c3a841c08de8068f7a771314fadc6c2d5ad80f9e2aa79f1f455adff210636c"
+  },
+  {
+    "old": "/images/projects/imported/b5-DXoWxpEE.webp",
+    "new": "archives/project-images/unreferenced/imported/b5-DXoWxpEE.webp",
+    "sha256": "7789a76f0377609b5577211aea59dbdcfc427c36e1e304c2512c971b0a862ea7"
+  },
+  {
+    "old": "/images/projects/imported/signin1-CJQta1AB.webp",
+    "new": "archives/project-images/unreferenced/imported/signin1-CJQta1AB.webp",
+    "sha256": "745db18839dffbfb2fe3ff6cd4e8667e172ccb8cec0ac70e329ba6f61c2c12bf"
+  },
+  {
+    "old": "/images/projects/imported/b2-BgbhuK81.webp",
+    "new": "archives/project-images/unreferenced/imported/b2-BgbhuK81.webp",
+    "sha256": "a329a22103e87d524d33e13bea00e4f05348132cd669148809dc4c2c05d661c1"
+  },
+  {
+    "old": "/images/projects/imported/screen-10-lInT3b8C.png",
+    "new": "/images/projects/tipping/screens/screen-10.png",
+    "sha256": "cd6c9e346467fc2e7095fefca2c941c86f794a332fba15a98490d2dbd5605524"
+  },
+  {
+    "old": "/images/projects/imported/12-CdtW3JL1.webp",
+    "new": "/images/projects/laclocvang/screens/screen-12.webp",
+    "sha256": "df414f0bd9e44c11e8749f34ceaa4c6af5ca4612f4c2c6fb76c7947fe4758ce0"
+  },
+  {
+    "old": "/images/projects/imported/20-CL_oCCsq.webp",
+    "new": "archives/project-images/unreferenced/imported/20-CL_oCCsq.webp",
+    "sha256": "83a06e80e0c72f8f509382b9aefcb34ce8b375e58d1b2ea5cde6fdfa3aa939ea"
+  },
+  {
+    "old": "/images/projects/imported/typo-hDO6q1fT.png",
+    "new": "archives/project-images/unreferenced/imported/typo-hDO6q1fT.png",
+    "sha256": "f48973c12c865aa60884687b12ec04d2cbe8feea01ec6a5288fa3b535c6b32dc"
+  },
+  {
+    "old": "/images/projects/imported/screen-7-CDAHGVk5.png",
+    "new": "/images/projects/tipping/screens/screen-7.png",
+    "sha256": "519b2280ea05c1c3db0089474eee0cefcb4cd18337482c3e2f73e8613cdf1e2a"
+  },
+  {
+    "old": "/images/projects/imported/list2-rm6wUsqv.webp",
+    "new": "archives/project-images/unreferenced/imported/list2-rm6wUsqv.webp",
+    "sha256": "edb380650939ba648144350e9f60448f534e88f2b5ce22550de9619acdae8986"
+  },
+  {
+    "old": "/images/projects/imported/5-DfPppNgq.webp",
+    "new": "/images/projects/pepsi/screens/screen-5.webp",
+    "sha256": "0abcd1ef3ba9b648d645205c6785004ae2adf168bdac4ccc4ed3905e90640d16"
+  },
+  {
+    "old": "/images/projects/imported/typo-Dg_HnKUA.webp",
+    "new": "archives/project-images/unreferenced/imported/typo-Dg_HnKUA.webp",
+    "sha256": "abb1a4269ddd126c57458eb6006f38ab6281c675fff78b25d4d1295f9a7e35dd"
+  },
+  {
+    "old": "/images/projects/imported/6-wGQGiS3F.webp",
+    "new": "/images/projects/pepsi/screens/screen-6.webp",
+    "sha256": "c2af68e512c48497606bd7c402ba56bbcd8d7df9e758de6269cda566b38018e3"
+  },
+  {
+    "old": "/images/projects/imported/pro2-BHX3pneq.webp",
+    "new": "archives/project-images/unreferenced/imported/pro2-BHX3pneq.webp",
+    "sha256": "f68ed7412d55ea59f5b205973bacfabdc63c937d58f01d47f9123ce9183d01a2"
+  },
+  {
+    "old": "/images/projects/imported/pro3-TMHHOfRe.webp",
+    "new": "archives/project-images/unreferenced/imported/pro3-TMHHOfRe.webp",
+    "sha256": "df37e7ec4506b3df5711a8a922c3ea866ab6734fb16da40c2fbc0e69cfbe3ef6"
+  },
+  {
+    "old": "/images/projects/imported/screen-2-BEBAYcKE.png",
+    "new": "/images/shared/medical/screens/screen-2.png",
+    "sha256": "1440df15ac0fc101c42480b598e082f300235ce7dee6de11a1845e12a93b1c02"
+  },
+  {
+    "old": "/images/projects/imported/5-Cww4ppg9.webp",
+    "new": "archives/project-images/unreferenced/imported/5-Cww4ppg9.webp",
+    "sha256": "42d5e4c853cc5e06d6f5c6a15a120fd8034f0af4280b46925675c463d4e1d3c6"
+  },
+  {
+    "old": "/images/projects/imported/lea4-B3nAIHo3.webp",
+    "new": "archives/project-images/unreferenced/imported/lea4-B3nAIHo3.webp",
+    "sha256": "3002a7b8540a353522cb124d5bbfb0e7c8d74bdf4ca8a534445785dab19e5e39"
+  },
+  {
+    "old": "/images/projects/imported/6-BlowgcaR.webp",
+    "new": "archives/project-images/unreferenced/imported/6-BlowgcaR.webp",
+    "sha256": "384ec910680ee7de14084e49e15578ff7830d9d8b39e10a38bbe5cce73d04954"
+  },
+  {
+    "old": "/images/projects/imported/3-ui_2rA9Q.webp",
+    "new": "/images/projects/laclocvang/mascot/pose-3.webp",
+    "sha256": "792bdebabd2f38b44941e62cd8acd8e5f24c860360a5321838aecf1b633b0946"
+  },
+  {
+    "old": "/images/projects/imported/8-BqdVHg73.webp",
+    "new": "/images/projects/pepsi/screens/screen-8.webp",
+    "sha256": "54002a59f088c49388b225bf12ac402c22a4f3822c31edb836226f7bb0dc9a2d"
+  },
+  {
+    "old": "/images/projects/imported/4-l2o6PAAX.webp",
+    "new": "/images/projects/laclocvang/screens/screen-4.webp",
+    "sha256": "67ed32c1a4b4f55952c4931606b03e3270c2df80883e3d117838b1b6e121e922"
+  },
+  {
+    "old": "/images/projects/imported/10-DMsFu_0I.webp",
+    "new": "/images/projects/laclocvang/screens/screen-10.webp",
+    "sha256": "063f62fdf7810df978e59d166b69393de56acde3f7ff11c065947a3701a37301"
+  },
+  {
+    "old": "/images/projects/imported/5-Bb3ikWoq.webp",
+    "new": "/images/projects/laclocvang/mascot/pose-5.webp",
+    "sha256": "06e7e5d8551c3507f87b2db1451194b56333332d5b7d7044f6012b70c7891637"
+  },
+  {
+    "old": "/images/projects/imported/11-CrkVYSaq.webp",
+    "new": "/images/projects/pepsi/screens/screen-11.webp",
+    "sha256": "3abe744a04ba1f4d54fa1d299299e123f728a58e2baedad3abd707e1d8288335"
+  },
+  {
+    "old": "/images/projects/imported/user-flow-D-Lssaww.webp",
+    "new": "/images/projects/laclocvang/flows/user-flow.webp",
+    "sha256": "3c80165ba0b109d2f18fb3ae427667e04782b1bfcb82697c919c4cc63289564a"
+  },
+  {
+    "old": "/images/projects/imported/2-Dl50t2Da.webp",
+    "new": "archives/project-images/unreferenced/imported/2-Dl50t2Da.webp",
+    "sha256": "0d37571637ac74233283952da9c162ffe069d3741067f289fadcb97766b7c19e"
+  },
+  {
+    "old": "/images/projects/imported/3-B159hXQB.webp",
+    "new": "archives/project-images/unreferenced/imported/3-B159hXQB.webp",
+    "sha256": "6d9163d1c683a8bc05dc416af8df5676ee0cb39955ff8780acb43a0bf40b0946"
+  },
+  {
+    "old": "/images/projects/imported/4-Dkqi3xue.webp",
+    "new": "/images/projects/laclocvang/mascot/pose-4.webp",
+    "sha256": "d6eb52f4998d50f999fbb45a8051096b6244b27881e69c59b0fe7815203ac5f6"
+  },
+  {
+    "old": "/images/projects/imported/remix4-jYksvEda.webp",
+    "new": "archives/project-images/unreferenced/imported/remix4-jYksvEda.webp",
+    "sha256": "710a9d68a314df6e645e582752233e6ad0ed8c00b5a9476e9f8b590ddbca3fec"
+  },
+  {
+    "old": "/images/projects/imported/screen-7-Coj5QtsE.png",
+    "new": "/images/projects/doctor/screens/screen-7.png",
+    "sha256": "fa38ab8122049b67f4b119301c123bb1be54f0c7aaf59e33df7649f3c7003770"
+  },
+  {
+    "old": "/images/projects/imported/screen-8-Db1ES7tg.png",
+    "new": "/images/projects/doctor/screens/screen-8.png",
+    "sha256": "090dd90224df2645279dc6a455bf318f0451346e019cb81ffd88746bf9cae440"
+  },
+  {
+    "old": "/images/projects/imported/User-Flow-DySVpW1D.png",
+    "new": "/images/projects/tipping/flows/user-flow.png",
+    "sha256": "05ef16e860ecd764d5bb8ed7bb4de72018c0337f12f5d9709ada04941073b959"
+  },
+  {
+    "old": "/images/projects/imported/2-B7dVvqLP.webp",
+    "new": "/images/projects/laclocvang/screens/screen-2.webp",
+    "sha256": "dde57ab8bac91cf171b86db06f29cbc21a8b9dc991c8d1c894756f6fc260d8ed"
+  },
+  {
+    "old": "/images/projects/imported/15-CNXomQiq.webp",
+    "new": "/images/projects/pepsi/screens/screen-15.webp",
+    "sha256": "276d5a9cbe36487bad483bac62b242ac769f7ff98ef81753e28f08ec1ed87a9b"
+  },
+  {
+    "old": "/images/projects/imported/b4-Brhi7cVw.webp",
+    "new": "archives/project-images/unreferenced/imported/b4-Brhi7cVw.webp",
+    "sha256": "fc0cd4883feeaf13ffc96c1b82e59781e949fad862950823446851c31c06d3f0"
+  },
+  {
+    "old": "/images/projects/imported/13-ISUJEcqT.webp",
+    "new": "/images/projects/laclocvang/screens/screen-13.webp",
+    "sha256": "1bafb0da1ea36673b3cd982f426bfa7d45c4c88c6e9876bc6359f2f704521203"
+  },
+  {
+    "old": "/images/projects/imported/on5-CR2d05PA.webp",
+    "new": "archives/project-images/unreferenced/imported/on5-CR2d05PA.webp",
+    "sha256": "c25646bb454dcf93e879e81d1cdd76e7f36e1b66d17cf9bfef1e94bf815857cc"
+  },
+  {
+    "old": "/images/projects/imported/1-BXuR2Xyh.webp",
+    "new": "archives/project-images/unreferenced/imported/1-BXuR2Xyh.webp",
+    "sha256": "e5e2ddc46ada334353b53d597a7ea908cd90d4f141a28793f0c2b86e60bbc57f"
+  },
+  {
+    "old": "/images/projects/imported/on2-1DNNtE5Y.webp",
+    "new": "archives/project-images/unreferenced/imported/on2-1DNNtE5Y.webp",
+    "sha256": "7a4992f1fc4dbe9b2ab215a09584cd70198ec1e85b4fa72e8bb52183ffd1006e"
+  },
+  {
+    "old": "/images/projects/imported/6-CQeu1CnT.webp",
+    "new": "/images/projects/laclocvang/screens/screen-6.webp",
+    "sha256": "df126803c75c53042994318eb9fb779600ce4f8e0ae0bcca8288cebcc654feb6"
+  },
+  {
+    "old": "/images/projects/imported/explore-store-Ct0UqobC.png",
+    "new": "/images/projects/nuti/screens/explore-store.png",
+    "sha256": "bda444afa6dec4864db634f28608b92cc0b85a1be616f5218cca31ab52d29032"
+  },
+  {
+    "old": "/images/projects/imported/user-flow-Buj3UJju.png",
+    "new": "/images/projects/nuti/flows/user-flow.png",
+    "sha256": "583a24e231a99975772f662b125ea7b7e951aec12fd82517d2ace71a9c57daeb"
+  },
+  {
+    "old": "/images/projects/imported/4-DrvlLQe3.webp",
+    "new": "archives/project-images/unreferenced/imported/4-DrvlLQe3.webp",
+    "sha256": "31df7ebe9e118217c4984658382c91a66f71019199cd38acd81e91def9e3e780"
+  },
+  {
+    "old": "/images/projects/imported/screen-6-BD4L7WJy.png",
+    "new": "/images/projects/tipping/screens/screen-6.png",
+    "sha256": "eabe05f0ae020b041994e2332d0b8cdb751ba54103fcca5bd6ee9b5db4fabfa2"
+  },
+  {
+    "old": "/images/projects/imported/10-vR5KHvYi.webp",
+    "new": "/images/projects/pepsi/screens/screen-10.webp",
+    "sha256": "95eca650084fc6e17765e2c7675abb9291e6e38817742f12de2ee517540654b0"
+  },
+  {
+    "old": "/images/projects/imported/screen-4-hxvHABgd.png",
+    "new": "/images/shared/medical/screens/screen-4.png",
+    "sha256": "ce963e298e70f97e3fb7114d9d3d705d4a27ed71e8759a2589bc71c47e5554ea"
+  },
+  {
+    "old": "/images/projects/imported/12-Dr0ByRQN.webp",
+    "new": "/images/projects/pepsi/screens/screen-12.webp",
+    "sha256": "d371cb6abc913f1105bc5acad24e3d2d944693f2ee155478f09a1deff19f31c4"
+  },
+  {
+    "old": "/images/projects/imported/673c2a580385cf811794e688_9843-p-1600-BmUuRXxF.png",
+    "new": "/images/projects/tipping/research/tipping-analysis.png",
+    "sha256": "d6ac39a08cbaebeeb92c8f538816cc61a561dac15e3ad4ef02e8d51e2620c1ab"
+  },
+  {
+    "old": "/images/projects/imported/17-Rp2MwVUO.webp",
+    "new": "/images/projects/pepsi/screens/screen-17.webp",
+    "sha256": "633434638616c7314756ac2d7e48e86d49924914d7b6aa4dd8ae84423bf11fb3"
+  },
+  {
+    "old": "/images/projects/imported/15-Br4y-tTu.webp",
+    "new": "/images/projects/laclocvang/screens/screen-15.webp",
+    "sha256": "c517142dcafd1d764f8169b33920530b532b6e50ca9d75d3ae3c2bbc10caac5b"
+  },
+  {
+    "old": "/images/projects/imported/7-Cn1vCMev.webp",
+    "new": "archives/project-images/unreferenced/imported/7-Cn1vCMev.webp",
+    "sha256": "ad562150bbb53d461b07bcc9e04d7ff23276af2755f1c6790c0decb2bdde7197"
+  },
+  {
+    "old": "/images/projects/imported/remix5-N7qz0DeA.webp",
+    "new": "archives/project-images/unreferenced/imported/remix5-N7qz0DeA.webp",
+    "sha256": "ae1f2ea38583f9f2f65aea699f303b54bc3ada46ec17cb092262c55a2b8adf19"
+  },
+  {
+    "old": "/images/projects/imported/16-D_x8vrMW.webp",
+    "new": "/images/projects/laclocvang/screens/screen-16.webp",
+    "sha256": "d4da63a1ac3b10f48ce23cc62dc9853e04389d2d6fb92998006dcec720929a61"
+  },
+  {
+    "old": "/images/projects/imported/lea2-TUTYu5C9.webp",
+    "new": "archives/project-images/unreferenced/imported/lea2-TUTYu5C9.webp",
+    "sha256": "415c63972f6f2e02b0aa733f2958217fff3655c37732352bb887cd60b70c5353"
+  },
+  {
+    "old": "/images/projects/imported/remix1-CIpp-bFW.webp",
+    "new": "archives/project-images/unreferenced/imported/remix1-CIpp-bFW.webp",
+    "sha256": "e0e54818c51a4e4a7d892f3f031986a824dc8d71e5f8cf49c9bc74c26a028dc6"
+  },
+  {
+    "old": "/images/projects/imported/pro5-5A4VO5El.webp",
+    "new": "archives/project-images/unreferenced/imported/pro5-5A4VO5El.webp",
+    "sha256": "f231e5becfb06f212a17d69a8b279703641fb899c30bae82dda3be907b0e2938"
+  },
+  {
+    "old": "/images/projects/imported/pro1-OpvsDjQm.webp",
+    "new": "archives/project-images/unreferenced/imported/pro1-OpvsDjQm.webp",
+    "sha256": "691d53296f587d2e730afdcde3002d96cf1b9239c3fc80e86a36be3af7ee1acb"
+  },
+  {
+    "old": "/images/projects/imported/13-ChZe2Wv4.webp",
+    "new": "/images/projects/pepsi/screens/screen-13.webp",
+    "sha256": "916a2990ac104779efac3d36c6fc031230c58db15452757b94550c32e135bbed"
+  },
+  {
+    "old": "/images/projects/imported/screen-6-BHhQ-yDF.png",
+    "new": "/images/projects/doctor/screens/screen-6.png",
+    "sha256": "0ad77902a721d0a04be8f234a92e2fdbb3c2a8c79166aa7c2ca79b3460afa471"
+  },
+  {
+    "old": "/images/projects/imported/14-C0kXBZrC.webp",
+    "new": "/images/projects/pepsi/screens/screen-14.webp",
+    "sha256": "9dba70263c62b9f272624565a63125a55e1398abe3958a2bf50edd855b6bef77"
+  },
+  {
+    "old": "/images/projects/imported/Cons-doctor-BuIAWhO3.png",
+    "new": "/images/projects/doctor/research/consultation-metrics.png",
+    "sha256": "85b89c5620df2abb921e81478f75ade38e68b932e77b2435f9b5a572ec67d7a2"
+  },
+  {
+    "old": "/images/projects/imported/timeline-CtBY_l8I.webp",
+    "new": "archives/project-images/unreferenced/imported/timeline-CtBY_l8I.webp",
+    "sha256": "2d9569a0b05a4640345b21d3c2a4f54cc453e26000d33ff88dcda6bd437095c1"
+  },
+  {
+    "old": "/images/projects/imported/on1-BLWFPRKj.webp",
+    "new": "archives/project-images/unreferenced/imported/on1-BLWFPRKj.webp",
+    "sha256": "ec2b642d0cbf6bfa7baf66dd805837c7e334ddd177cab494543807155dec9989"
+  },
+  {
+    "old": "/images/projects/imported/1-8SRMK6wu.webp",
+    "new": "/images/projects/laclocvang/screens/screen-1.webp",
+    "sha256": "5e4990b7a5b9fffae1961256b45da003833e5b7ce490c84537896aa80d6ba99b"
+  },
+  {
+    "old": "/images/projects/imported/3-DgbK9_99.webp",
+    "new": "archives/project-images/unreferenced/imported/3-DgbK9_99.webp",
+    "sha256": "a64fb23a70f4cd18193d0c307634b21f0a43211dcf63bfcaf3afd43b7c449bf7"
+  },
+  {
+    "old": "/images/projects/imported/19-Cx-U6Sqy.webp",
+    "new": "/images/projects/pepsi/screens/screen-19.webp",
+    "sha256": "fa0fd2b507c687e6b03db166c179f195b96508978025941a08e70c4355447eab"
+  },
+  {
+    "old": "/images/projects/imported/signin3-DM4-_Zyl.webp",
+    "new": "archives/project-images/unreferenced/imported/signin3-DM4-_Zyl.webp",
+    "sha256": "a7b54408eca4c16a605b52a0a350f9e07ea975f0f4cb664dc247d3ed2c5a0bd6"
+  },
+  {
+    "old": "/images/projects/imported/on3-C85_2tQ4.webp",
+    "new": "archives/project-images/unreferenced/imported/on3-C85_2tQ4.webp",
+    "sha256": "780a183c6aa9ccd444db151bd19cde909f69e785562d4e5aa16caac6b9b1181e"
+  },
+  {
+    "old": "/images/projects/imported/17-D3PBJhPq.webp",
+    "new": "archives/project-images/unreferenced/imported/17-D3PBJhPq.webp",
+    "sha256": "f12754a0fa22d9878f172d5549cb7686ff0eab9c40a4cc9bed4ef168d7afa71a"
+  },
+  {
+    "old": "/images/projects/imported/list3-C9uBCMLR.webp",
+    "new": "archives/project-images/unreferenced/imported/list3-C9uBCMLR.webp",
+    "sha256": "3c10e5c2f6cd6776b386e71581651b263893d235b2ac987ad95e688ff0f8a25c"
+  },
+  {
+    "old": "/images/projects/imported/screen-8-B819BvcS.png",
+    "new": "/images/projects/tipping/screens/screen-8.png",
+    "sha256": "06c3c1ae92677c6a889bb080af9e45c8452a1d32984a3cfd58bafd0deecb4cd0"
+  },
+  {
+    "old": "/images/projects/imported/user_flow-CT_xV0i_.avif",
+    "new": "/images/projects/otp/flows/user-flow.avif",
+    "sha256": "f17adc6b0425a87e257b9e981bda0ab354c09ff3d3b3f0ca38c57bbbc82bbe3c"
+  },
+  {
+    "old": "/images/projects/imported/2-vFRgqENc.webp",
+    "new": "/images/projects/laclocvang/mascot/pose-2.webp",
+    "sha256": "c0965cc54c38f71bf78e5b640f4760081d17b13ddc17c05a33cf61d2c59a9bd7"
+  },
+  {
+    "old": "/images/projects/imported/mockup-hand-holding-CRLkZlUE.png",
+    "new": "/images/projects/nuti/screens/mockup-hand-holding.png",
+    "sha256": "635bbd82150576456d649dec647469da15a69b5d40f0fb6416e05f13e233a74e"
+  },
+  {
+    "old": "/images/projects/imported/20--TRlOLoP.webp",
+    "new": "/images/projects/pepsi/screens/screen-20.webp",
+    "sha256": "fe2f592ec61b71b0cc2a907ec9fdcb0c9bb63b9013a56a6f5708f669abf17608"
+  },
+  {
+    "old": "/images/projects/imported/list4-BI9jEp1x.webp",
+    "new": "archives/project-images/unreferenced/imported/list4-BI9jEp1x.webp",
+    "sha256": "25e1075ef7c02ffde0251fdafbc5931e7a5e8628949950921f19c43ada413d17"
+  },
+  {
+    "old": "/images/projects/imported/user-flow-VBKcfttn.webp",
+    "new": "/images/projects/pepsi/flows/user-flow.webp",
+    "sha256": "6f9e722e004fc3453eb580927e277992aab1e731d20b3ae0ef7578323b240f2a"
+  },
+  {
+    "old": "/images/projects/imported/pro4-VM806uSK.webp",
+    "new": "archives/project-images/unreferenced/imported/pro4-VM806uSK.webp",
+    "sha256": "60ae0e4b8110e4b69d17050cf27ba2b441028bd9b1215e367c20ade90bcc81f7"
+  },
+  {
+    "old": "/images/projects/imported/9-CoZzZKJH.webp",
+    "new": "/images/projects/pepsi/screens/screen-9.webp",
+    "sha256": "63ab265ee307c2c9ff1b64c8911fb193c46b9ac98c200e7747fecfaad96778fe"
+  },
+  {
+    "old": "/images/projects/imported/remix3-ZlWg44mN.webp",
+    "new": "archives/project-images/unreferenced/imported/remix3-ZlWg44mN.webp",
+    "sha256": "3e478b7246794c4b34f91cc1bb8c7cc64402dedd59edf106d81d0ae77803bd1d"
+  },
+  {
+    "old": "/images/projects/imported/screen-9-CXvimPcy.png",
+    "new": "/images/projects/tipping/screens/screen-9.png",
+    "sha256": "2949c30f8a8d86cc8e8c5032420ba44d800e4582ee8eabc0d0e29ea6d175d482"
+  },
+  {
+    "old": "/images/projects/imported/questions-tRFSyugl.avif",
+    "new": "/images/projects/otp/research/interview-questions.avif",
+    "sha256": "0b43635f8c9a293709b5c111ed412a4e6cd6e118013d0c7917ba84f338d057c1"
+  },
+  {
+    "old": "/images/projects/imported/7-BH7w6gDu.webp",
+    "new": "/images/projects/pepsi/screens/screen-7.webp",
+    "sha256": "c4caca60c1e191bb25ecd165e6227181154f14a4796f34565269d065004cc841"
+  },
+  {
+    "old": "/images/projects/imported/3-DjPzPvCk.webp",
+    "new": "/images/projects/pepsi/screens/screen-3.webp",
+    "sha256": "893ce1834026a47f2050c565074aee586b74e6ac57bf89ab32e33d047ec95f6f"
+  },
+  {
+    "old": "/images/projects/imported/bmi-Cq4Pfc5C.png",
+    "new": "/images/projects/nuti/screens/bmi.png",
+    "sha256": "54bab9cf08bf6d9b40a9ff82fe935a71930a9fad6814d0099d6693fda0982277"
+  },
+  {
+    "old": "/images/projects/imported/14-DKEu8enF.webp",
+    "new": "archives/project-images/unreferenced/imported/14-DKEu8enF.webp",
+    "sha256": "09cdb1a01c027f28f26b4ac86c29780c8f7c9d8a7940e7a448d79948a0810885"
+  },
+  {
+    "old": "/images/projects/imported/remix2-CiQkcPGR.webp",
+    "new": "archives/project-images/unreferenced/imported/remix2-CiQkcPGR.webp",
+    "sha256": "c4e1dd7c32a32913428d16cd9bebb56b9e85a384f92b2f7e09f494cfa39cc6b7"
+  },
+  {
+    "old": "/images/projects/imported/lea5-guVVLWaS.webp",
+    "new": "archives/project-images/unreferenced/imported/lea5-guVVLWaS.webp",
+    "sha256": "d2722bb568ec061cd7fef2b978cfda4c646eb531407b1fbfe74e138924f74679"
+  },
+  {
+    "old": "/images/projects/imported/typo-Yyr58UnB.webp",
+    "new": "archives/project-images/unreferenced/imported/typo-Yyr58UnB.webp",
+    "sha256": "a3690ba7a8192f2f0f85b604a16f6e6a9a29772b462c07e696d8d191a29e916c"
+  },
+  {
+    "old": "/images/projects/imported/1-CPh8OfWN.webp",
+    "new": "/images/projects/pepsi/screens/screen-1.webp",
+    "sha256": "db9837f8b9efbc638e41e596e02e7d16e4d92660a32dbfa0e7b539ba78b0ebde"
+  },
+  {
+    "old": "/images/projects/imported/671cff616dc441bf17c0b5cf_12086-p-1600-Dw1GWnzY.png",
+    "new": "/images/projects/otp/research/login-cost-analysis.png",
+    "sha256": "4886ca8ecb31657ab29163150ed879a103a31577e0873eff12ae19189e75cae5"
+  },
+  {
+    "old": "/images/projects/imported/data-CsqZLVBx.avif",
+    "new": "/images/projects/otp/research/otp-usage-data.avif",
+    "sha256": "beb900b3529bad809055905000735a34d77c139c2b24b7870cbbcc350bd7a7c2"
+  }
+]

@@ -1,0 +1,3637 @@
+{
+  "echart": {
+    "slug": "echart",
+    "title": "eChart - Electronic Medical Records (EMR) Management System",
+    "role": "Product Designer",
+    "platform": "Web app",
+    "year": "2025–Present",
+    "banner": "/images/projects/nobiware/cover.webp",
+    "source": "https://kp-porfolio-two.vercel.app/nobiware",
+    "sections": [
+      {
+        "id": "nobiware-section-1",
+        "title": "Overview",
+        "description": [
+          "eChart is an electronic medical record system that connects patient information, appointments, medical care, and invoices on one platform.",
+          "The product serves small to medium-sized specialty and general clinics."
+        ],
+        "blocks": []
+      },
+      {
+        "id": "nobiware-section-2",
+        "title": "Research: understanding how a clinic operates",
+        "description": "The research began with discussions with clinic doctors and owners to understand their workflows and the challenges they face during patient visits.",
+        "blocks": [
+          {
+            "type": "cards",
+            "children": [
+              {
+                "type": "card",
+                "title": "For clinics",
+                "paragraphs": [],
+                "items": [
+                  "Patient information, appointments, and payments are managed separately using paper records and Excel.",
+                  "Staff have to re-enter and cross-check information across multiple sources.",
+                  "Paper records are difficult to store, search, and track over time."
+                ]
+              },
+              {
+                "type": "card",
+                "title": "For doctors",
+                "paragraphs": [],
+                "items": [
+                  "Finding medical histories, prescriptions, and previous examination results takes time.",
+                  "Tracking treatment progress is difficult when information is spread across separate visits.",
+                  "Taking notes and completing paperwork take up time during consultations."
+                ]
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              "These issues led to the question: ",
+              {
+                "type": "strong",
+                "children": "How can we connect clinic operations around a unified patient record?"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "nobiware-section-3",
+        "title": "Defining the core functional areas for the MVP",
+        "description": null,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "children": [
+              "The MVP prioritized ",
+              {
+                "type": "strong",
+                "children": "4 core functional areas"
+              },
+              " to support the clinic’s main operational workflow:"
+            ]
+          },
+          {
+            "type": "cards",
+            "children": [
+              {
+                "type": "card",
+                "title": "Patient management",
+                "paragraphs": [
+                  "Centralize patient information and make it easy to look up."
+                ],
+                "items": []
+              },
+              {
+                "type": "card",
+                "title": "Appointments",
+                "paragraphs": [
+                  "Manage advance bookings and follow-up appointments."
+                ],
+                "items": []
+              },
+              {
+                "type": "card",
+                "title": "Medical records",
+                "paragraphs": [
+                  "Record examination and treatment details and build up patient data across visits."
+                ],
+                "items": []
+              },
+              {
+                "type": "card",
+                "title": "Finance and invoicing",
+                "paragraphs": [
+                  "Manage fee collection and invoices."
+                ],
+                "items": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "nobiware-section-4",
+        "title": "Timeline",
+        "description": null,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "children": [
+              "The project was planned to reach its first deployment in ",
+              {
+                "type": "strong",
+                "children": "4 months"
+              },
+              ":"
+            ]
+          },
+          {
+            "type": "timeline",
+            "periods": [
+              "Month 1",
+              "Month 2",
+              "Month 3",
+              "Month 4"
+            ],
+            "phases": [
+              {
+                "label": "Research & design",
+                "start": 0,
+                "width": 25,
+                "durationLabel": "1 month"
+              },
+              {
+                "label": "Development",
+                "start": 25,
+                "width": 50,
+                "durationLabel": "2 months"
+              },
+              {
+                "label": "Testing & launch",
+                "start": 75,
+                "width": 25,
+                "durationLabel": "1 month"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "nobiware-section-5",
+        "title": "Designing around real workflows",
+        "description": null,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "children": [
+              "The workflow of ",
+              {
+                "type": "strong",
+                "children": "patient check-in → consultation → diagnosis and treatment → payment and follow-up scheduling"
+              },
+              " guided the development of user flows, wireframes, and UI."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": "The patient record connects these steps: information from each visit is stored together so doctors can review it when continuing treatment."
+          },
+          {
+            "type": "paragraph",
+            "children": "The designs were discussed with the development team, tested in the staging environment, and refined before release."
+          }
+        ]
+      },
+      {
+        "id": "nobiware-section-6",
+        "title": "Deploying eChart at clinics",
+        "description": null,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "children": [
+              "After ",
+              {
+                "type": "strong",
+                "children": "4 months of development"
+              },
+              ", eChart was deployed at ",
+              {
+                "type": "strong",
+                "children": "2 small to medium-sized specialty clinics"
+              },
+              ": a pediatric clinic and a cardiology and hypertension clinic."
+            ]
+          },
+          {
+            "type": "heading",
+            "children": "Figures after 3 months of operation"
+          },
+          {
+            "type": "cards",
+            "children": [
+              {
+                "type": "cardGroup",
+                "children": [
+                  {
+                    "type": "group",
+                    "children": {
+                      "type": "heading",
+                      "children": "Pediatric clinic"
+                    }
+                  },
+                  {
+                    "type": "list",
+                    "children": [
+                      {
+                        "type": "listItem",
+                        "children": {
+                          "type": "fragment",
+                          "children": [
+                            {
+                              "type": "strong",
+                              "children": [
+                                260,
+                                " appointments:"
+                              ]
+                            },
+                            " ",
+                            "180 advance bookings and 80 follow-up appointments."
+                          ]
+                        }
+                      },
+                      {
+                        "type": "listItem",
+                        "children": {
+                          "type": "fragment",
+                          "children": [
+                            {
+                              "type": "strong",
+                              "children": [
+                                370,
+                                " electronic medical records"
+                              ]
+                            },
+                            " created and managed."
+                          ]
+                        }
+                      },
+                      {
+                        "type": "listItem",
+                        "children": {
+                          "type": "fragment",
+                          "children": [
+                            {
+                              "type": "strong",
+                              "children": [
+                                490,
+                                " visits:"
+                              ]
+                            },
+                            " ",
+                            "465 completed and 25 canceled."
+                          ]
+                        }
+                      },
+                      {
+                        "type": "listItem",
+                        "children": {
+                          "type": "fragment",
+                          "children": [
+                            {
+                              "type": "strong",
+                              "children": [
+                                "Prescriptions were saved successfully in ",
+                                "98%",
+                                " of visit records where prescribing was performed"
+                              ]
+                            },
+                            ", equivalent to ",
+                            "441/450",
+                            " records."
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "cardGroup",
+                "children": [
+                  {
+                    "type": "group",
+                    "children": {
+                      "type": "heading",
+                      "children": "Cardiology and hypertension clinic"
+                    }
+                  },
+                  {
+                    "type": "list",
+                    "children": [
+                      {
+                        "type": "listItem",
+                        "children": {
+                          "type": "fragment",
+                          "children": [
+                            {
+                              "type": "strong",
+                              "children": [
+                                650,
+                                " appointments:"
+                              ]
+                            },
+                            " ",
+                            "350 advance bookings and 300 follow-up appointments."
+                          ]
+                        }
+                      },
+                      {
+                        "type": "listItem",
+                        "children": {
+                          "type": "fragment",
+                          "children": [
+                            {
+                              "type": "strong",
+                              "children": [
+                                500,
+                                " electronic medical records"
+                              ]
+                            },
+                            " created and managed."
+                          ]
+                        }
+                      },
+                      {
+                        "type": "listItem",
+                        "children": {
+                          "type": "fragment",
+                          "children": [
+                            {
+                              "type": "strong",
+                              "children": [
+                                860,
+                                " visits:"
+                              ]
+                            },
+                            " ",
+                            "825 completed and 35 canceled."
+                          ]
+                        }
+                      },
+                      {
+                        "type": "listItem",
+                        "children": {
+                          "type": "fragment",
+                          "children": [
+                            {
+                              "type": "strong",
+                              "children": [
+                                "Prescriptions were saved successfully in ",
+                                "99%",
+                                " of visit records where prescribing was performed"
+                              ]
+                            },
+                            ", equivalent to ",
+                            "792/800",
+                            " records."
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "next": {
+      "slug": "solidchart",
+      "title": "SolidChart - Patient Medical Records Management App"
+    }
+  },
+  "solidchart": {
+    "slug": "solidchart",
+    "title": "SolidChart - Connecting Patients with Their Healthcare Information",
+    "role": "Product Designer",
+    "platform": "Mobile app",
+    "year": "2025–Present",
+    "banner": "/images/projects/solidchart/cover.webp",
+    "source": "https://kp-porfolio-two.vercel.app/solidchart",
+    "sections": [
+      {
+        "id": "solidchart-overview",
+        "title": "Project Overview",
+        "description": null,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "children": "SolidChart is a patient-facing mobile application that connects with a clinic's Electronic Medical Record (EMR) system, giving patients direct access to their appointments and health information."
+          },
+          {
+            "type": "paragraph",
+            "children": "Developed for a clinic network in New York City with more than 20 locations and over 50,000 patient visits annually, SolidChart helps patients manage appointments, access medical records, review visit summaries, and keep track of prescriptions from their mobile devices."
+          },
+          {
+            "type": "paragraph",
+            "children": "The product aims to make healthcare information more accessible and support a more continuous connection between patients and their healthcare providers."
+          }
+        ]
+      },
+      {
+        "id": "solidchart-challenge",
+        "title": "The Challenge",
+        "description": null,
+        "blocks": [
+          {
+            "type": "subsection",
+            "children": [
+              {
+                "type": "heading",
+                "children": "Healthcare information was difficult to manage beyond the clinic."
+              },
+              {
+                "type": "paragraph",
+                "children": "Before SolidChart, nearly 50% of appointments were canceled or resulted in no-shows. Some patients forgot their appointments, while others did not attend without notifying the clinic."
+              },
+              {
+                "type": "paragraph",
+                "children": "Managing health information after a visit also presented several challenges:"
+              },
+              {
+                "type": "list",
+                "children": [
+                  {
+                    "type": "listItem",
+                    "children": [
+                      {
+                        "type": "strong",
+                        "children": "Missed appointments:"
+                      },
+                      " Patients sometimes forgot scheduled visits or failed to notify the clinic when they could not attend."
+                    ]
+                  },
+                  {
+                    "type": "listItem",
+                    "children": [
+                      {
+                        "type": "strong",
+                        "children": "Fragmented medical information:"
+                      },
+                      " Paper prescriptions and visit summaries were easy to lose."
+                    ]
+                  },
+                  {
+                    "type": "listItem",
+                    "children": [
+                      {
+                        "type": "strong",
+                        "children": "Limited access to medical history:"
+                      },
+                      " Patients found it difficult to keep and review information from previous visits."
+                    ]
+                  },
+                  {
+                    "type": "listItem",
+                    "children": [
+                      {
+                        "type": "strong",
+                        "children": "Inconsistent health tracking:"
+                      },
+                      " Health measurements were not consistently recorded over time."
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "children": "The challenge was to help patients take a more active role in managing their appointments and health information while strengthening the connection between clinics and patients."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "solidchart-role",
+        "title": "My Role & Approach",
+        "description": null,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "children": "The product direction was established by the CEO. My responsibility was to analyze product requirements, understand the underlying problems, and propose UX/UI solutions that supported the product goals."
+          },
+          {
+            "type": "paragraph",
+            "children": "I contributed throughout the product development lifecycle, from discovery and design to implementation and post-launch improvements."
+          },
+          {
+            "type": "subsection",
+            "children": [
+              {
+                "type": "heading",
+                "children": "My responsibilities"
+              },
+              {
+                "type": "list",
+                "children": [
+                  {
+                    "type": "listItem",
+                    "children": "Product discovery and requirement analysis"
+                  },
+                  {
+                    "type": "listItem",
+                    "children": "Workflow analysis and user flow design"
+                  },
+                  {
+                    "type": "listItem",
+                    "children": "UX/UI design and interactive prototyping"
+                  },
+                  {
+                    "type": "listItem",
+                    "children": "Design System development from scratch"
+                  },
+                  {
+                    "type": "listItem",
+                    "children": "Design documentation and developer handoff"
+                  },
+                  {
+                    "type": "listItem",
+                    "children": "Design review and implementation collaboration"
+                  },
+                  {
+                    "type": "listItem",
+                    "children": "Post-launch monitoring and UX/UI improvements"
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "children": "My approach combined requirement analysis, workflow investigation, competitive product references, edge-case analysis, and solution exploration to translate product needs into practical user experiences."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "solidchart-patient-journey",
+        "title": "Designing Around the Patient Journey",
+        "description": null,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "children": "Rather than treating each feature as an isolated function, the product experience was organized around three key moments in a patient's healthcare journey."
+          },
+          {
+            "type": "image",
+            "src": "/images/projects/solidchart/patient-journey.png",
+            "alt": "SolidChart patient app interface across the healthcare journey",
+            "width": 4500,
+            "height": 3000
+          },
+          {
+            "type": "subsection",
+            "children": [
+              {
+                "type": "heading",
+                "children": "Before the visit - Appointment Management"
+              },
+              {
+                "type": "paragraph",
+                "children": "Patients need a convenient way to schedule appointments and stay informed about upcoming visits."
+              },
+              {
+                "type": "paragraph",
+                "children": "The appointment experience brings scheduling and appointment tracking together, allowing patients to review appointment details and keep track of their visits through the app."
+              }
+            ]
+          },
+          {
+            "type": "subsection",
+            "children": [
+              {
+                "type": "heading",
+                "children": "After the visit - Medical Records & Visit Summary"
+              },
+              {
+                "type": "paragraph",
+                "children": "Medical information should remain accessible after patients leave the clinic."
+              },
+              {
+                "type": "paragraph",
+                "children": "SolidChart organizes health records, visit summaries, and prescriptions in one mobile experience. Patients can access this information when needed and review records from previous visits."
+              },
+              {
+                "type": "paragraph",
+                "children": "This was one of the key areas of focus in my design work: making post-visit information easier to access and manage beyond paper-based records."
+              }
+            ]
+          },
+          {
+            "type": "subsection",
+            "children": [
+              {
+                "type": "heading",
+                "children": "Between visits - Ongoing Health Information"
+              },
+              {
+                "type": "paragraph",
+                "children": "The relationship between patients and clinics should not end when an appointment is over."
+              },
+              {
+                "type": "paragraph",
+                "children": "By keeping health information accessible between visits, SolidChart provides a foundation for patients to stay connected with their healthcare information over time."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "solidchart-extended-care",
+        "title": "Extending Care Beyond the Clinic",
+        "description": null,
+        "blocks": [
+          {
+            "type": "split",
+            "children": [
+              {
+                "type": "group",
+                "children": [
+                  {
+                    "type": "paragraph",
+                    "children": "Following the initial product release, SolidChart continued to expand its capabilities to support more connected healthcare experiences."
+                  },
+                  {
+                    "type": "subsection",
+                    "children": [
+                      {
+                        "type": "heading",
+                        "children": "Telemedicine"
+                      },
+                      {
+                        "type": "paragraph",
+                        "children": "Telemedicine connects healthcare providers using the EMR system with patients using the SolidChart app, enabling remote consultations."
+                      },
+                      {
+                        "type": "paragraph",
+                        "children": "The feature has been deployed, with the team monitoring the experience to identify further improvements for both providers and patients."
+                      }
+                    ]
+                  },
+                  {
+                    "type": "subsection",
+                    "children": [
+                      {
+                        "type": "heading",
+                        "children": "Remote Patient Monitoring (RPM)"
+                      },
+                      {
+                        "type": "paragraph",
+                        "children": "SolidChart also supports integration with remote patient monitoring devices, allowing patients to connect supported devices and share health measurements with their clinic's care team."
+                      },
+                      {
+                        "type": "paragraph",
+                        "children": "The experience supports viewing measurement history and reviewing individual measurement details, extending health monitoring beyond in-person visits."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "image",
+                "src": "/images/projects/solidchart/telemedicine.png",
+                "alt": "SolidChart telemedicine experience for remote consultations",
+                "width": 1536,
+                "height": 1024
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "solidchart-collaboration",
+        "title": "Development Collaboration",
+        "description": null,
+        "blocks": [
+          {
+            "type": "subsection",
+            "children": [
+              {
+                "type": "heading",
+                "children": "Working closely with developers"
+              },
+              {
+                "type": "paragraph",
+                "children": "My involvement continued beyond design handoff. I collaborated with developers throughout implementation, clarified interaction behaviors, reviewed implemented interfaces, and helped address differences between design specifications and the actual product."
+              },
+              {
+                "type": "paragraph",
+                "children": "This continuous collaboration helped maintain design consistency while supporting the practical requirements of product development."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "solidchart-results",
+        "title": "Results & Impact",
+        "description": null,
+        "blocks": [
+          {
+            "type": "subsection",
+            "children": [
+              {
+                "type": "heading",
+                "children": "Early product results"
+              },
+              {
+                "type": "paragraph",
+                "children": "Within the first four months of operation, SolidChart demonstrated early adoption and usage across the clinic network."
+              }
+            ]
+          },
+          {
+            "type": "cards",
+            "children": [
+              {
+                "type": "card",
+                "title": "Patient adoption - 5,000+",
+                "paragraphs": [
+                  "Patients used the app within four months of operation."
+                ],
+                "items": []
+              },
+              {
+                "type": "card",
+                "title": "App-based bookings - 12%",
+                "paragraphs": [
+                  "Of appointments were booked directly through the app, equivalent to roughly one in eight appointments."
+                ],
+                "items": []
+              },
+              {
+                "type": "card",
+                "title": "No-show rate - 20% decrease",
+                "paragraphs": [
+                  "Recorded in the second month after launch."
+                ],
+                "items": []
+              }
+            ]
+          },
+          {
+            "type": "subsection",
+            "children": [
+              {
+                "type": "heading",
+                "children": "What these results indicate"
+              },
+              {
+                "type": "list",
+                "children": [
+                  {
+                    "type": "listItem",
+                    "children": [
+                      {
+                        "type": "strong",
+                        "children": "Patient adoption:"
+                      },
+                      " More than 5,000 patients used the application, demonstrating early reach across the clinic network."
+                    ]
+                  },
+                  {
+                    "type": "listItem",
+                    "children": [
+                      {
+                        "type": "strong",
+                        "children": "Digital appointment adoption:"
+                      },
+                      " 12% of appointments were booked through the app, showing that patients were using the mobile experience as an additional appointment channel."
+                    ]
+                  },
+                  {
+                    "type": "listItem",
+                    "children": [
+                      {
+                        "type": "strong",
+                        "children": "Appointment attendance:"
+                      },
+                      " The recorded decrease in no-show rate was an encouraging early operational signal following the product launch."
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "children": "These are early product-level results. They reflect the work of the broader product and clinic teams rather than the impact of design alone."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "solidchart-reflection",
+        "title": "Reflection",
+        "description": null,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "children": "SolidChart reinforced the importance of designing healthcare experiences around the continuity of patient information, not just individual interactions."
+          },
+          {
+            "type": "paragraph",
+            "children": "For patients, accessing medical information should not depend entirely on remembering paper documents or returning to the clinic. For healthcare providers, connecting clinic systems with patient-facing experiences creates opportunities to support care beyond the consultation."
+          },
+          {
+            "type": "paragraph",
+            "children": "As the product continues to evolve, the next opportunity is to improve how patients access, understand, and manage their health information across different stages of care."
+          }
+        ]
+      }
+    ],
+    "next": {
+      "slug": "otp-login",
+      "title": "Rethinking the cost of logging in"
+    }
+  },
+  "otp-login": {
+    "slug": "otp-login",
+    "title": "Rethinking the cost of logging in",
+    "role": "Product Designer",
+    "platform": "App & Web",
+    "year": "2023–2024",
+    "banner": "/images/projects/otp/cover.webp",
+    "source": "https://kp-porfolio-two.vercel.app/otp",
+    "sections": [
+      {
+        "id": "otp-section-1",
+        "title": "Project Overview",
+        "description": null,
+        "blocks": [
+          {
+            "type": "group",
+            "children": [
+              {
+                "type": "heading",
+                "children": "The login/signup feature. Why the alteration?"
+              },
+              {
+                "type": "paragraph",
+                "children": "When we first launched the Medigo application, our login and registration process was designed to be straightforward. Users only needed to enter their phone number to receive an OTP code via SMS, which would allow them to access the app upon entry of the code."
+              },
+              {
+                "type": "paragraph",
+                "children": "However, sending OTP codes incurs a fee for our company, and these costs have been steadily increasing each month. Additionally, it's important to note that not all logged-in users ultimately make purchases."
+              },
+              {
+                "type": "paragraph",
+                "children": "Additionally, it's important to note that not all logged-in users ultimately make purchases."
+              },
+              {
+                "type": "image",
+                "src": "/images/projects/otp/research/otp-usage-data.avif",
+                "alt": "Rethinking the cost of logging in — data",
+                "width": 870,
+                "height": 339
+              },
+              {
+                "type": "heading",
+                "children": "A little related data I can show everyone"
+              },
+              {
+                "type": "paragraph",
+                "children": "I use the Google Analytics tool to monitor event counts, including the frequency of user logins and OTP requests. Due to data confidentiality requirements, this information will be blurred to ensure privacy."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "otp-section-2",
+        "title": "What are the causes?",
+        "description": null,
+        "blocks": [
+          {
+            "type": "group",
+            "children": [
+              {
+                "type": "heading",
+                "children": "The way I investigated the root cause of the issue"
+              },
+              {
+                "type": "paragraph",
+                "children": "I use Google Analytics tool to track the number of users and clicks on the OTP code sending button. In addition, I also check the number of logged in/registered users and the number of orders during the period from Oct 2023 - Dec 2023. I found something very interesting based on these figures."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "otp-section-3",
+        "title": "My findings",
+        "description": null,
+        "blocks": [
+          {
+            "type": "split",
+            "children": [
+              {
+                "type": "image",
+                "src": "/images/projects/otp/research/login-cost-analysis.png",
+                "alt": "Rethinking the cost of logging in — 671cff616dc441bf17c0b5cf 12086 p 1600",
+                "width": 1600,
+                "height": 685
+              },
+              {
+                "type": "paragraph",
+                "children": "Medigo has 2 platforms: app and web/mobile web (the platform that brings our main number of orders is the app). Reducing SMS OTP costs will need to be improved on both platforms but must ensure it does not affect the current number of orders. Therefore, I decided to first improve on the web/mobile web platform because the number of orders here is relatively small but the number of users receiving SMS OTP is relatively large."
+              }
+            ]
+          },
+          {
+            "type": "columns",
+            "children": [
+              {
+                "type": "cardGroup",
+                "children": [
+                  {
+                    "type": "heading",
+                    "children": "Understand the problem"
+                  },
+                  {
+                    "type": "list",
+                    "children": [
+                      {
+                        "type": "listItem",
+                        "children": [
+                          {
+                            "type": "strong",
+                            "children": "450K–500K monthly visits:"
+                          },
+                          " Unnecessary login requests increased SMS OTP costs."
+                        ]
+                      },
+                      {
+                        "type": "listItem",
+                        "children": [
+                          {
+                            "type": "strong",
+                            "children": "Login required too early:"
+                          },
+                          " Both “Add to cart” and “Buy now” prompted login, although users might only be browsing or comparing prices."
+                        ]
+                      },
+                      {
+                        "type": "listItem",
+                        "children": [
+                          {
+                            "type": "strong",
+                            "children": "Wasted OTP spend:"
+                          },
+                          " OTPs sent far exceeded completed orders, suggesting unnecessary costs and room for savings."
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "cardGroup",
+                "children": [
+                  {
+                    "type": "heading",
+                    "children": "Improve the flow"
+                  },
+                  {
+                    "type": "list",
+                    "children": [
+                      {
+                        "type": "listItem",
+                        "children": [
+                          {
+                            "type": "strong",
+                            "children": "Prioritize web and mobile web"
+                          },
+                          ", where the gap between logins/registrations and orders was evident."
+                        ]
+                      },
+                      {
+                        "type": "listItem",
+                        "children": [
+                          {
+                            "type": "strong",
+                            "children": "Review the full journey"
+                          },
+                          " to identify unnecessary login and registration requests."
+                        ]
+                      },
+                      {
+                        "type": "listItem",
+                        "children": [
+                          {
+                            "type": "strong",
+                            "children": "Delay login until purchase:"
+                          },
+                          " Let users browse freely and require authentication only when they decide to buy."
+                        ]
+                      },
+                      {
+                        "type": "listItem",
+                        "children": [
+                          {
+                            "type": "strong",
+                            "children": "Deliver in 5 days"
+                          },
+                          ", from flow redesign to release."
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "cardGroup",
+                "children": [
+                  {
+                    "type": "heading",
+                    "children": "Monitor and check results"
+                  },
+                  {
+                    "type": "paragraph",
+                    "children": [
+                      "One month after updating the user flow and button placement, I reviewed ",
+                      {
+                        "type": "strong",
+                        "children": "Google Analytics and Microsoft Clarity"
+                      },
+                      " to track metrics, engagement, and any impact on the user experience and ordering flow."
+                    ]
+                  },
+                  {
+                    "type": "paragraph",
+                    "children": [
+                      {
+                        "type": "strong",
+                        "children": "November results:"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "list",
+                    "children": [
+                      {
+                        "type": "listItem",
+                        "children": "Order volume remained stable."
+                      },
+                      {
+                        "type": "listItem",
+                        "children": "OTP messages decreased only slightly."
+                      },
+                      {
+                        "type": "listItem",
+                        "children": "A substantial gap remained between login/registration OTPs and actual orders."
+                      },
+                      {
+                        "type": "listItem",
+                        "children": "OTP costs showed no significant change."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "otp-section-4",
+        "title": "New solution for improvement",
+        "description": null,
+        "blocks": [
+          {
+            "type": "split",
+            "children": [
+              {
+                "type": "image",
+                "src": "/images/projects/otp/research/interview-questions.avif",
+                "alt": "Rethinking the cost of logging in — questions",
+                "width": 2048,
+                "height": 1229
+              },
+              {
+                "type": "paragraph",
+                "children": "Medigo has 2 platforms: app and web/mobile web (the platform that brings our main number of orders is the app). Reducing SMS OTP costs will need to be improved on both platforms but must ensure it does not affect the current number of orders. Therefore, I decided to first improve on the web/mobile web platform because the number of orders here is relatively small but the number of users receiving SMS OTP is relatively large."
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "children": [
+              {
+                "type": "cardGroup",
+                "children": [
+                  {
+                    "type": "heading",
+                    "children": "Questions raised:"
+                  },
+                  {
+                    "type": "paragraph",
+                    "children": "The user flow changes did not deliver positive results, so we needed a new direction to reduce costs. Based on the data collected, I raised three questions:"
+                  },
+                  {
+                    "type": "list",
+                    "children": [
+                      {
+                        "type": "listItem",
+                        "children": "Are returning users driving the unusually high login volume?"
+                      },
+                      {
+                        "type": "listItem",
+                        "children": "Is the unusual login/registration volume linked to malicious external activity?"
+                      },
+                      {
+                        "type": "listItem",
+                        "children": "Is the third-party SMS OTP service too expensive? Do we need an alternative?"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "cardGroup",
+                "children": [
+                  {
+                    "type": "heading",
+                    "children": "Find the answer to the above question"
+                  },
+                  {
+                    "type": "list",
+                    "children": [
+                      {
+                        "type": "listItem",
+                        "children": [
+                          {
+                            "type": "paragraph",
+                            "children": "Are returning users driving the login volume?"
+                          },
+                          {
+                            "type": "paragraph",
+                            "children": "Of all users who received SMS OTPs:"
+                          },
+                          {
+                            "type": "list",
+                            "children": [
+                              {
+                                "type": "listItem",
+                                "children": {
+                                  "type": "paragraph",
+                                  "children": [
+                                    {
+                                      "type": "strong",
+                                      "children": "89.8%"
+                                    },
+                                    " were new registrations."
+                                  ]
+                                }
+                              },
+                              {
+                                "type": "listItem",
+                                "children": {
+                                  "type": "paragraph",
+                                  "children": [
+                                    {
+                                      "type": "strong",
+                                      "children": "10,2%"
+                                    },
+                                    " were existing users logging in again."
+                                  ]
+                                }
+                              }
+                            ]
+                          },
+                          {
+                            "type": "paragraph",
+                            "children": "New registrations accounted for the majority, making this group the first priority for further investigation."
+                          }
+                        ]
+                      },
+                      {
+                        "type": "listItem",
+                        "children": [
+                          {
+                            "type": "paragraph",
+                            "children": "Is the unusual volume linked to malicious activity?"
+                          },
+                          {
+                            "type": "paragraph",
+                            "children": "I investigated the phone numbers receiving OTPs and how often each received them."
+                          },
+                          {
+                            "type": "paragraph",
+                            "children": [
+                              "We found malicious external activity triggering repeated OTP requests throughout the month. Some phone numbers received ",
+                              {
+                                "type": "strong",
+                                "children": "more than 100 OTPs per month"
+                              },
+                              ", making this a significant problem."
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "type": "listItem",
+                        "children": [
+                          {
+                            "type": "paragraph",
+                            "children": "Is the SMS OTP service too expensive?"
+                          },
+                          {
+                            "type": "paragraph",
+                            "children": "We considered switching to a lower-cost OTP provider. This remained a possible direction, but required testing to ensure it would not affect the user experience."
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "cardGroup",
+                "children": [
+                  {
+                    "type": "heading",
+                    "children": "Based on the data, make a decision"
+                  },
+                  {
+                    "type": "list",
+                    "children": [
+                      {
+                        "type": "listItem",
+                        "children": [
+                          {
+                            "type": "paragraph",
+                            "children": "Decision 1: Explore an alternative OTP method"
+                          },
+                          {
+                            "type": "paragraph",
+                            "children": "The limited results from the user flow changes prompted us to explore another way to reduce costs."
+                          },
+                          {
+                            "type": "paragraph",
+                            "children": [
+                              {
+                                "type": "strong",
+                                "children": "Risks to consider:"
+                              }
+                            ]
+                          },
+                          {
+                            "type": "list",
+                            "children": [
+                              {
+                                "type": "listItem",
+                                "children": {
+                                  "type": "paragraph",
+                                  "children": "Switching between applications to receive OTPs could affect the user experience."
+                                }
+                              },
+                              {
+                                "type": "listItem",
+                                "children": {
+                                  "type": "paragraph",
+                                  "children": "Alternative options would be needed if users could not use Zalo."
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "type": "listItem",
+                        "children": [
+                          {
+                            "type": "paragraph",
+                            "children": "Decision 2: Establish OTP request limits"
+                          },
+                          {
+                            "type": "paragraph",
+                            "children": "I could not distinguish legitimate phone numbers from fake ones. After reviewing the system, I found that the login process lacked restrictions and proposed the following rules:"
+                          },
+                          {
+                            "type": "list",
+                            "children": [
+                              {
+                                "type": "listItem",
+                                "children": {
+                                  "type": "paragraph",
+                                  "children": [
+                                    {
+                                      "type": "strong",
+                                      "children": "Per phone number:"
+                                    },
+                                    " A maximum of ",
+                                    {
+                                      "type": "strong",
+                                      "children": "5 OTPs per day"
+                                    },
+                                    ", with a waiting period before another request."
+                                  ]
+                                }
+                              },
+                              {
+                                "type": "listItem",
+                                "children": {
+                                  "type": "paragraph",
+                                  "children": [
+                                    {
+                                      "type": "strong",
+                                      "children": "Per DeviceID:"
+                                    },
+                                    " A maximum number of OTPs per device, with a waiting period before another request."
+                                  ]
+                                }
+                              },
+                              {
+                                "type": "listItem",
+                                "children": {
+                                  "type": "paragraph",
+                                  "children": [
+                                    {
+                                      "type": "strong",
+                                      "children": "Per IP address:"
+                                    },
+                                    " A maximum of ",
+                                    {
+                                      "type": "strong",
+                                      "children": "7 OTPs"
+                                    },
+                                    ". Ban any phone number requesting ",
+                                    {
+                                      "type": "strong",
+                                      "children": "more than 7 OTPs within a month"
+                                    },
+                                    "."
+                                  ]
+                                }
+                              }
+                            ]
+                          },
+                          {
+                            "type": "paragraph",
+                            "children": [
+                              {
+                                "type": "strong",
+                                "children": "Potential risk:"
+                              }
+                            ]
+                          },
+                          {
+                            "type": "list",
+                            "children": [
+                              {
+                                "type": "listItem",
+                                "children": {
+                                  "type": "paragraph",
+                                  "children": "Legitimate users may use incognito mode to shop and make repeated purchases."
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "otp-section-5",
+        "title": "User Flow",
+        "description": null,
+        "blocks": [
+          {
+            "type": "group",
+            "children": [
+              {
+                "type": "paragraph",
+                "children": "Simple user flow describes the task of the user logging in/registering with a phone number to the task of selecting an expression to receive a code via SMS or Zalo"
+              },
+              {
+                "type": "image",
+                "src": "/images/projects/otp/flows/user-flow.avif",
+                "alt": "Rethinking the cost of logging in — user flow",
+                "width": 2048,
+                "height": 888
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "otp-section-6",
+        "title": "Monitor metrics after feature release",
+        "description": null,
+        "blocks": [
+          {
+            "type": "group",
+            "children": [
+              {
+                "type": "heading",
+                "children": "Tracking data from March 2024 - May 2024"
+              },
+              {
+                "type": "list",
+                "children": [
+                  {
+                    "type": "listItem",
+                    "children": "After releasing the feature, we obtained quite surprising results: over 70% of users switched to using Zalo to receive OTP codes, and this did not affect the user experience as negatively as I had anticipated."
+                  },
+                  {
+                    "type": "listItem",
+                    "children": "The cost for sending OTPs for login/registration decreased by more than 60% in March and April."
+                  },
+                  {
+                    "type": "listItem",
+                    "children": "The number of subscribers receiving OTPs more than 40 times a month also significantly decreased: currently, each subscriber only requests OTPs about 4-5 times a month."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "next": {
+      "slug": "appointment-booking",
+      "title": "More Appointments, Fewer Cancellations"
+    }
+  },
+  "appointment-booking": {
+    "slug": "appointment-booking",
+    "title": "More Appointments, Fewer Cancellations",
+    "role": "Product Designer",
+    "platform": "Mobile app",
+    "year": "2023–2025",
+    "banner": "/images/projects/doctor/cover.webp",
+    "source": "https://kp-porfolio-two.vercel.app/doctor",
+    "sections": [
+      {
+        "id": "doctor-section-1",
+        "title": "Project Overview",
+        "description": null,
+        "blocks": [
+          {
+            "type": "group",
+            "children": [
+              {
+                "type": "paragraph",
+                "children": "The doctor consultation feature on Medigo makes it easy for users to connect directly with experienced, specialized doctors for real-time medical advice and support. Whether they have questions about symptoms, need guidance on treatment options, or simply want a second opinion, users can access trusted healthcare professionals anytime, anywhere."
+              },
+              {
+                "type": "image",
+                "src": "/images/projects/doctor/research/consultation-metrics.png",
+                "alt": "More Appointments, Fewer Cancellations — Cons doctor",
+                "width": 1600,
+                "height": 685
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "doctor-consultation-steps",
+        "title": "Follow these steps to consult a doctor",
+        "description": null,
+        "blocks": [
+          {
+            "type": "list",
+            "children": [
+              {
+                "type": "listItem",
+                "children": "Select a Doctor Choose from a wide range of specialists - such as internal medicine, pediatrics, surgery, and more - with detailed profiles, experience, and user reviews."
+              },
+              {
+                "type": "listItem",
+                "children": "Pay with MoMo E-Wallet After selecting a doctor, complete your payment quickly and securely via the MoMo e-wallet, right within the app."
+              },
+              {
+                "type": "listItem",
+                "children": "Connect with a Doctor The system will automatically match you with your selected doctor or the most suitable available specialist."
+              },
+              {
+                "type": "listItem",
+                "children": "View Consultation History Talk to the doctor via chat or video call. Receive real-time medical advice, prescriptions, test requests, and care instructions - all stored in-app."
+              },
+              {
+                "type": "listItem",
+                "children": "Start the Consultation Easily access and manage all past consultations and health records for long-term tracking and better health management."
+              },
+              {
+                "type": "listItem",
+                "children": "Rate and Give Feedback After each session, leave a rating and comment to help improve service quality and guide other users in choosing a doctor."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "doctor-section-2",
+        "title": "Metrics Collected",
+        "description": null,
+        "blocks": [
+          {
+            "type": "group",
+            "children": [
+              {
+                "type": "heading",
+                "children": "The current doctor consultation booking flow on Medigo:"
+              },
+              {
+                "type": "paragraph",
+                "children": "Once users select a suitable doctor, they proceed with payment via e-wallet. Afterward, the system will connect them with an available doctor. In cases where the system cannot establish a connection with a doctor within the designated time, it automatically refunds the payment to the user’s e-wallet."
+              },
+              {
+                "type": "paragraph",
+                "children": "After launching this feature and reviewing order data, we noticed that the refund rate reached 22.25% in Q2."
+              },
+              {
+                "type": "chart",
+                "title": "Doctor consultation volume in Q2",
+                "data": [
+                  {
+                    "month": "April",
+                    "successful": 172,
+                    "cancelled": 35
+                  },
+                  {
+                    "month": "May",
+                    "successful": 139,
+                    "cancelled": 36
+                  },
+                  {
+                    "month": "June",
+                    "successful": 160,
+                    "cancelled": 38
+                  }
+                ],
+                "series": [
+                  {
+                    "key": "successful",
+                    "label": "Successful Consultations"
+                  },
+                  {
+                    "key": "cancelled",
+                    "label": "Cancelled Consultations"
+                  }
+                ]
+              },
+              {
+                "type": "heading",
+                "children": "What are the possible reasons for this?"
+              },
+              {
+                "type": "list",
+                "children": [
+                  {
+                    "type": "listItem",
+                    "children": "The doctor the user wants to consult is currently unavailable."
+                  },
+                  {
+                    "type": "listItem",
+                    "children": "No available doctors at the time requested by the user."
+                  },
+                  {
+                    "type": "listItem",
+                    "children": "System error."
+                  },
+                  {
+                    "type": "listItem",
+                    "children": "There are also some additional reasons."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "children": "So, what are the solutions?"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "doctor-section-3",
+        "title": "How to solve the problem?",
+        "description": null,
+        "blocks": [
+          {
+            "type": "group",
+            "children": [
+              {
+                "type": "paragraph",
+                "children": "Our proposed solution allows users to purchase consultation credits. Users can buy either a single credit or multiple credits depending on their needs, paying directly through an e-wallet."
+              },
+              {
+                "type": "paragraph",
+                "children": "Once a credit is purchased, the system will use one consultation credit to begin searching for a suitable doctor. If no doctor is available, the user's consultation credit remains intact for future use. All purchased consultation credits are stored, and users can easily track their remaining credits in the Medigo app."
+              },
+              {
+                "type": "heading",
+                "children": "Benefits for Medigo Users:"
+              },
+              {
+                "type": "list",
+                "children": [
+                  {
+                    "type": "listItem",
+                    "children": "Increased flexibility and convenience Allowing users to purchase multiple consultation credits based on their needs gives them greater control over their healthcare services. This solution also reduces waiting time during checkout since the consultation credit has already been pre-purchased."
+                  },
+                  {
+                    "type": "listItem",
+                    "children": "Higher user retention When users have available credits ready to use, they are more likely to return to the Medigo app. This approach not only increases the frequency of use but also strengthens their long-term connection with the app."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "doctor-section-4",
+        "title": "User Flow",
+        "description": null,
+        "blocks": [
+          {
+            "type": "group",
+            "children": {
+              "type": "image",
+              "src": "/images/projects/doctor/flows/user-flow.png",
+              "alt": "More Appointments, Fewer Cancellations — user flow cons",
+              "width": 2600,
+              "height": 498
+            }
+          }
+        ]
+      },
+      {
+        "id": "doctor-section-5",
+        "title": "Visual Design",
+        "description": null,
+        "blocks": [
+          {
+            "type": "group",
+            "children": [
+              {
+                "type": "paragraph",
+                "children": "Here are some of the final design screens that we share"
+              },
+              {
+                "type": "gallery",
+                "children": [
+                  {
+                    "type": "image",
+                    "src": "/images/shared/medical/screens/screen-2.png",
+                    "alt": "More Appointments, Fewer Cancellations — interface screen 2",
+                    "width": 534,
+                    "height": 1110
+                  },
+                  {
+                    "type": "image",
+                    "src": "/images/shared/medical/screens/screen-3.png",
+                    "alt": "More Appointments, Fewer Cancellations — interface screen 3",
+                    "width": 534,
+                    "height": 1110
+                  },
+                  {
+                    "type": "image",
+                    "src": "/images/projects/doctor/screens/screen-6.png",
+                    "alt": "More Appointments, Fewer Cancellations — interface screen 6",
+                    "width": 534,
+                    "height": 1110
+                  },
+                  {
+                    "type": "image",
+                    "src": "/images/shared/medical/screens/screen-4.png",
+                    "alt": "More Appointments, Fewer Cancellations — interface screen 4",
+                    "width": 534,
+                    "height": 1110
+                  },
+                  {
+                    "type": "image",
+                    "src": "/images/projects/doctor/screens/screen-7.png",
+                    "alt": "More Appointments, Fewer Cancellations — interface screen 7",
+                    "width": 534,
+                    "height": 1110
+                  },
+                  {
+                    "type": "image",
+                    "src": "/images/projects/doctor/screens/screen-8.png",
+                    "alt": "More Appointments, Fewer Cancellations — interface screen 8",
+                    "width": 534,
+                    "height": 1110
+                  }
+                ],
+                "screens": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "doctor-section-6",
+        "title": "Monitoring and Evaluation of feature implementation",
+        "description": null,
+        "blocks": [
+          {
+            "type": "group",
+            "children": [
+              {
+                "type": "heading",
+                "children": "Results of feature implementation:"
+              },
+              {
+                "type": "paragraph",
+                "children": "Before implementation, the refund rate in Q2 was 22.25%. After applying the new feature in Q3, this rate significantly dropped to 10.24%, meeting the targeted objective."
+              },
+              {
+                "type": "paragraph",
+                "children": "Additionally, the success rate of doctor consultation bookings increased by 8%, from 81.8% to 89.8%, demonstrating a considerable improvement in connecting users with specialized doctors."
+              },
+              {
+                "type": "heading",
+                "children": "Detailed metrics in Q3:"
+              },
+              {
+                "type": "chart",
+                "title": "Doctor consultation volume in Q3",
+                "data": [
+                  {
+                    "month": "July",
+                    "successful": 190,
+                    "cancelled": 22
+                  },
+                  {
+                    "month": "August",
+                    "successful": 154,
+                    "cancelled": 18
+                  },
+                  {
+                    "month": "September",
+                    "successful": 178,
+                    "cancelled": 20
+                  }
+                ],
+                "series": [
+                  {
+                    "key": "successful",
+                    "label": "Successful Consultations"
+                  },
+                  {
+                    "key": "cancelled",
+                    "label": "Cancelled Consultations"
+                  }
+                ]
+              },
+              {
+                "type": "heading",
+                "children": "Potential Risks"
+              },
+              {
+                "type": "list",
+                "children": [
+                  {
+                    "type": "listItem",
+                    "children": "Users purchasing consultation sessions but not utilizing them: Solution: We will send periodic reminders through the app, encouraging users to return and use their remaining consultation credits. This ensures they do not miss opportunities for healthcare consultations."
+                  },
+                  {
+                    "type": "listItem",
+                    "children": "Solution: Conduct surveys to assess the quality of consultations, gathering feedback from users after each session to improve the service. This feedback will help enhance care quality and ensure user satisfaction."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "next": {
+      "slug": "tipping",
+      "title": "Making room for a little extra thanks"
+    }
+  },
+  "tipping": {
+    "slug": "tipping",
+    "title": "Making room for a little extra thanks",
+    "role": "Product Designer",
+    "platform": "Mobile app",
+    "year": "2024",
+    "banner": "/images/projects/tipping/cover.webp",
+    "source": "https://kp-porfolio-two.vercel.app/tipping",
+    "sections": [
+      {
+        "id": "tipping-section-1",
+        "title": "Project Overview",
+        "description": null,
+        "blocks": [
+          {
+            "type": "group",
+            "children": [
+              {
+                "type": "paragraph",
+                "children": "The tip feature for online doctor consultations is designed to allow customers to directly reward doctors as a way of expressing their satisfaction after a consultation. This idea arose from the high satisfaction rate among customers, with many choosing to revisit the same doctors simply to express their gratitude for excellent service."
+              },
+              {
+                "type": "paragraph",
+                "children": "The primary goal of this project is to motivate doctors to enhance the quality of their services while increasing their income, and at the same time, provide customers with a way to rate and reward doctors when they feel satisfied."
+              },
+              {
+                "type": "image",
+                "src": "/images/projects/tipping/research/tipping-analysis.png",
+                "alt": "Making room for a little extra thanks — 673c2a580385cf811794e688 9843 p 1600",
+                "width": 1600,
+                "height": 685
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "tipping-key-objectives",
+        "title": "Key Objectives",
+        "description": null,
+        "blocks": [
+          {
+            "type": "list",
+            "children": [
+              {
+                "type": "listItem",
+                "children": "Allow customers to tip doctors if they rate the service as \"Very Satisfied\" or \"Satisfied."
+              },
+              {
+                "type": "listItem",
+                "children": "Provide doctors with a monthly income tracking system that includes additional tips."
+              },
+              {
+                "type": "listItem",
+                "children": "Display income data, including tips, on the admin dashboard.."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "tipping-section-2",
+        "title": "Key Metrics and Challenges",
+        "description": null,
+        "blocks": [
+          {
+            "type": "group",
+            "children": [
+              {
+                "type": "heading",
+                "children": "Key Metrics"
+              },
+              {
+                "type": "paragraph",
+                "children": "A total of 220 successful doctor consultation orders were completed, meaning these orders were successfully processed without any issues."
+              },
+              {
+                "type": "paragraph",
+                "children": "Out of these successful consultations, 106 were rated as satisfactory by customers. This shows that a significant portion of customers were happy with the service they received."
+              },
+              {
+                "type": "chart",
+                "title": "January consultation metrics",
+                "data": [
+                  {
+                    "month": "January",
+                    "successful": 220,
+                    "satisfied": 106
+                  }
+                ],
+                "series": [
+                  {
+                    "key": "successful",
+                    "label": "Successful Consultations"
+                  },
+                  {
+                    "key": "satisfied",
+                    "label": "Consultations rated satisfactory"
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "children": "Number of successful orders and orders with a customer satisfaction rating in January"
+              },
+              {
+                "type": "list",
+                "children": [
+                  {
+                    "type": "listItem",
+                    "children": [
+                      "Doctor consultation order successful"
+                    ]
+                  },
+                  {
+                    "type": "listItem",
+                    "children": [
+                      "Successful orders rated as satisfactory by customers"
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "heading",
+                "children": "Insight"
+              },
+              {
+                "type": "list",
+                "children": [
+                  {
+                    "type": "listItem",
+                    "children": "The percentage of successful orders rated as satisfactory is about 48.18% of the total successful orders."
+                  },
+                  {
+                    "type": "listItem",
+                    "children": "This is a crucial indicator for assessing the quality of service and customer experience, showing that the majority of consultations provided a positive experience for customers."
+                  },
+                  {
+                    "type": "listItem",
+                    "children": "During our monitoring of doctor consultation orders, we discovered an interesting trend: some customers are willing to pay for another consultation just to say, \"Thank you, doctor,\" without seeking any additional advice."
+                  }
+                ]
+              },
+              {
+                "type": "heading",
+                "children": "Challenges"
+              },
+              {
+                "type": "list",
+                "children": [
+                  {
+                    "type": "listItem",
+                    "children": "How can we ensure that the tipping feature does not negatively impact the customer experience when using the app?"
+                  },
+                  {
+                    "type": "listItem",
+                    "children": "Balancing the encouragement for customers to leave a tip without creating a sense of obligation or pressure is key."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "tipping-section-3",
+        "title": "Doctor tip feature concept",
+        "description": null,
+        "blocks": [
+          {
+            "type": "group",
+            "children": [
+              {
+                "type": "heading",
+                "children": "Based on collected insights"
+              },
+              {
+                "type": "list",
+                "children": [
+                  {
+                    "type": "listItem",
+                    "children": "48.18% of successful consultations are rated as \"Satisfied\" or \"Very Satisfied,\" reflecting a relatively moderate level of customer satisfaction with the doctor consultation services."
+                  },
+                  {
+                    "type": "listItem",
+                    "children": "Some customers are willing to pay to schedule another consultation just to express their gratitude, without seeking further advice. This reflects their desire to acknowledge and appreciate the quality of service provided by the doctors."
+                  }
+                ]
+              },
+              {
+                "type": "heading",
+                "children": "Objectives of the doctor tip feature"
+              },
+              {
+                "type": "list",
+                "children": [
+                  {
+                    "type": "listItem",
+                    "children": "Provide an easy and direct way for customers to express their satisfaction without needing to book another consultation."
+                  },
+                  {
+                    "type": "listItem",
+                    "children": "Increase doctors' earnings while encouraging them to maintain and improve service quality."
+                  },
+                  {
+                    "type": "listItem",
+                    "children": "Enhance customer experience by allowing them to show gratitude and recognition for the excellent service they received."
+                  }
+                ]
+              },
+              {
+                "type": "heading",
+                "children": "Implementation of the doctor tip feature"
+              },
+              {
+                "type": "columns",
+                "children": [
+                  {
+                    "type": "subsection",
+                    "children": [
+                      {
+                        "type": "paragraph",
+                        "children": "Subtle encouragement, no pressure"
+                      },
+                      {
+                        "type": "list",
+                        "children": [
+                          {
+                            "type": "listItem",
+                            "children": "After a consultation ends and the customer rates the service as \"Very Satisfied\" or \"Satisfied,\" a gentle notification could appear: “Thank you for using our service. If you’d like, you can tip the doctor to show your appreciation.”"
+                          },
+                          {
+                            "type": "listItem",
+                            "children": "Ensure that the suggestion is non-obligatory and free of pressure just a polite nudge."
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "subsection",
+                    "children": [
+                      {
+                        "type": "paragraph",
+                        "children": "Simple interface"
+                      },
+                      {
+                        "type": "list",
+                        "children": [
+                          {
+                            "type": "listItem",
+                            "children": "Create a simple popup after the customer rates the service, allowing them to choose a tip amount or enter a custom amount."
+                          },
+                          {
+                            "type": "listItem",
+                            "children": "Suggested tip amounts (e.g.,10.000 VND, 20.000 VND, 30.000 VND, ...) can be provided for convenience, with an option to enter a different amount if desired."
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "subsection",
+                    "children": [
+                      {
+                        "type": "paragraph",
+                        "children": "Flexible payment options"
+                      },
+                      {
+                        "type": "list",
+                        "children": [
+                          {
+                            "type": "listItem",
+                            "children": "Allow customers to pay tips through familiar methods like e-wallets."
+                          },
+                          {
+                            "type": "listItem",
+                            "children": "Ensure the payment process is straightforward and quick to avoid disrupting the customer’s experience."
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "subsection",
+                    "children": [
+                      {
+                        "type": "paragraph",
+                        "children": "Tip notification for doctors"
+                      },
+                      {
+                        "type": "list",
+                        "children": [
+                          {
+                            "type": "listItem",
+                            "children": "Doctors will receive a dedicated notification about the tip after each consultation, helping them recognize the appreciation from their customers."
+                          },
+                          {
+                            "type": "listItem",
+                            "children": "Provide doctors with a monthly income overview, including tips, so they have a clear understanding of their additional earnings."
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "tipping-section-4",
+        "title": "User Flow",
+        "description": null,
+        "blocks": [
+          {
+            "type": "group",
+            "children": {
+              "type": "image",
+              "src": "/images/projects/tipping/flows/user-flow.png",
+              "alt": "Making room for a little extra thanks — User Flow",
+              "width": 2000,
+              "height": 1800
+            }
+          }
+        ]
+      },
+      {
+        "id": "tipping-section-5",
+        "title": "Visual Design",
+        "description": null,
+        "blocks": [
+          {
+            "type": "group",
+            "children": [
+              {
+                "type": "paragraph",
+                "children": "Here are some of the final design screens that we share"
+              },
+              {
+                "type": "gallery",
+                "children": [
+                  {
+                    "type": "image",
+                    "src": "/images/shared/medical/screens/screen-2.png",
+                    "alt": "Making room for a little extra thanks — interface screen 2",
+                    "width": 534,
+                    "height": 1110
+                  },
+                  {
+                    "type": "image",
+                    "src": "/images/shared/medical/screens/screen-3.png",
+                    "alt": "Making room for a little extra thanks — interface screen 3",
+                    "width": 534,
+                    "height": 1110
+                  },
+                  {
+                    "type": "image",
+                    "src": "/images/shared/medical/screens/screen-4.png",
+                    "alt": "Making room for a little extra thanks — interface screen 4",
+                    "width": 534,
+                    "height": 1110
+                  },
+                  {
+                    "type": "image",
+                    "src": "/images/projects/tipping/screens/screen-6.png",
+                    "alt": "Making room for a little extra thanks — interface screen 6",
+                    "width": 534,
+                    "height": 1110
+                  },
+                  {
+                    "type": "image",
+                    "src": "/images/projects/tipping/screens/screen-7.png",
+                    "alt": "Making room for a little extra thanks — interface screen 7",
+                    "width": 534,
+                    "height": 1110
+                  },
+                  {
+                    "type": "image",
+                    "src": "/images/projects/tipping/screens/screen-8.png",
+                    "alt": "Making room for a little extra thanks — interface screen 8",
+                    "width": 534,
+                    "height": 1110
+                  },
+                  {
+                    "type": "image",
+                    "src": "/images/projects/tipping/screens/screen-9.png",
+                    "alt": "Making room for a little extra thanks — interface screen 9",
+                    "width": 534,
+                    "height": 1110
+                  },
+                  {
+                    "type": "image",
+                    "src": "/images/projects/tipping/screens/screen-10.png",
+                    "alt": "Making room for a little extra thanks — interface screen 10",
+                    "width": 534,
+                    "height": 1110
+                  }
+                ],
+                "screens": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "tipping-section-6",
+        "title": "Assessing and Monitoring Feature Effectiveness",
+        "description": null,
+        "blocks": [
+          {
+            "type": "group",
+            "children": [
+              {
+                "type": "heading",
+                "children": "Monitoring"
+              },
+              {
+                "type": "paragraph",
+                "children": "Track the percentage of customers who use the tip feature after rating \"Very Satisfied\" or \"Satisfied.\""
+              },
+              {
+                "type": "paragraph",
+                "children": "Measure any increase in the percentage of \"Very Satisfied\" ratings following the introduction of the tip feature. Measure any increase in the percentage of \"Very Satisfied\" ratings following the introduction of the tip feature."
+              },
+              {
+                "type": "heading",
+                "children": "Detailed metrics  for February, March, and April, 2024"
+              },
+              {
+                "type": "chart",
+                "title": "February to April consultation metrics",
+                "data": [
+                  {
+                    "month": "February",
+                    "successful": 255,
+                    "satisfied": 170
+                  },
+                  {
+                    "month": "March",
+                    "successful": 256,
+                    "satisfied": 155
+                  },
+                  {
+                    "month": "April",
+                    "successful": 275,
+                    "satisfied": 188
+                  }
+                ],
+                "series": [
+                  {
+                    "key": "successful",
+                    "label": "Successful Consultations"
+                  },
+                  {
+                    "key": "satisfied",
+                    "label": "Consultations rated satisfactory"
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "children": "With the metrics collected over the 3 months after implementing the feature:"
+              },
+              {
+                "type": "columns",
+                "children": [
+                  {
+                    "type": "subsection",
+                    "children": [
+                      {
+                        "type": "heading",
+                        "children": "February"
+                      },
+                      {
+                        "type": "list",
+                        "children": [
+                          {
+                            "type": "listItem",
+                            "children": "The total number of successful consultations is 255, with 170 rated as \"Satisfied,\" accounting for 66.67%."
+                          },
+                          {
+                            "type": "listItem",
+                            "children": "On average, 20-22 orders received tips in February."
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "subsection",
+                    "children": [
+                      {
+                        "type": "heading",
+                        "children": "March"
+                      },
+                      {
+                        "type": "list",
+                        "children": [
+                          {
+                            "type": "listItem",
+                            "children": "The total number of successful consultations is 256, with 155 rated as \"Satisfied,\" accounting for 60.55%."
+                          },
+                          {
+                            "type": "listItem",
+                            "children": "On average, 11-12 orders received tips in March."
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "subsection",
+                    "children": [
+                      {
+                        "type": "heading",
+                        "children": "April"
+                      },
+                      {
+                        "type": "list",
+                        "children": [
+                          {
+                            "type": "listItem",
+                            "children": "The total number of successful consultations is 256, with 175 rated as \"Satisfied,\" accounting for 68.36%."
+                          },
+                          {
+                            "type": "listItem",
+                            "children": "On average, 25-26 orders received tips in April."
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "heading",
+                "children": "Comparison of data before and after implementing the feature"
+              },
+              {
+                "type": "paragraph",
+                "children": "In January, the total number of successful orders was 220, and the number of orders rated as satisfactory was 106, accounting for 48.18%, which is a relatively low average satisfaction rate. After implementation, the average customer satisfaction rate over the 3 months increased by approximately 35.3% compared to January."
+              },
+              {
+                "type": "paragraph",
+                "children": "Additionally, on average, in the 3 months (February, March, April), the number of orders that customers tipped the doctor to show satisfaction with the service was between 19 and 20 orders, with tip amounts ranging from 20,000 VND to 50,000 VND."
+              },
+              {
+                "type": "paragraph",
+                "children": "The number of orders with higher satisfaction has also increased, indicating that the addition of tips has contributed to motivating doctors to provide better customer care, improving their income. This also enhances the customer experience when using Medigo's doctor consultation services."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "next": {
+      "slug": "course-management",
+      "title": "Courses Management App"
+    }
+  },
+  "nutrition-house-vr": {
+    "slug": "nutrition-house-vr",
+    "title": "Nutrition House VR 360",
+    "role": "UX/UI Designer",
+    "platform": "Desktop & Mobile web",
+    "year": "2020–2022",
+    "banner": "/images/projects/nuti/cover.webp",
+    "source": "https://kp-porfolio-two.vercel.app/nuti",
+    "sections": [
+      {
+        "id": "nuti-section-1",
+        "title": "About Project",
+        "description": null,
+        "blocks": [
+          {
+            "type": "group",
+            "children": [
+              {
+                "type": "paragraph",
+                "children": "Nutrition House Store is a VR360-powered online shopping experience designed to bring the feeling of visiting a physical store into a digital environment. "
+              },
+              {
+                "type": "paragraph",
+                "children": "Instead of presenting products through a conventional catalog, the experience recreates a virtual retail space where users can freely explore, discover products, and navigate the store on both desktop and mobile. This vision guided every design decision throughout the project."
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "children": {
+              "type": "group",
+              "children": {
+                "type": "image",
+                "src": "/images/projects/nuti/screens/mockup-hand-holding.png",
+                "alt": "Mockup",
+                "width": 2560,
+                "height": 1576
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "nuti-section-2",
+        "title": "Project Goal",
+        "description": null,
+        "blocks": [
+          {
+            "type": "cards",
+            "children": [
+              {
+                "type": "cardGroup",
+                "children": [
+                  {
+                    "type": "heading",
+                    "children": "Immersive Shopping Experience"
+                  },
+                  {
+                    "type": "paragraph",
+                    "children": "Create an immersive VR (360) shopping experience where users can explore and purchase Nutifood products in a virtual store that closely replicates a real shopping environment"
+                  }
+                ]
+              },
+              {
+                "type": "cardGroup",
+                "children": [
+                  {
+                    "type": "heading",
+                    "children": "Cross-Platform Availability"
+                  },
+                  {
+                    "type": "paragraph",
+                    "children": "Ensure the VR360 store is accessible on both desktop and mobile devices, providing a seamless experience across platforms"
+                  }
+                ]
+              },
+              {
+                "type": "cardGroup",
+                "children": [
+                  {
+                    "type": "heading",
+                    "children": "Authentic Product Presentation"
+                  },
+                  {
+                    "type": "paragraph",
+                    "children": "Showcase products in realistic 360° views, allowing users to inspect details and make purchasing decisions with greater confidence"
+                  }
+                ]
+              },
+              {
+                "type": "cardGroup",
+                "children": [
+                  {
+                    "type": "heading",
+                    "children": "Improve Customer Engagement"
+                  },
+                  {
+                    "type": "paragraph",
+                    "children": "Deliver an interactive shopping experience that increases user engagement, satisfaction, and customer retention"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "nuti-section-3",
+        "title": "Timeline",
+        "description": null,
+        "blocks": [
+          {
+            "type": "timeline",
+            "periods": [
+              "Week 1",
+              "Week 2",
+              "Week 3",
+              "Week 4"
+            ],
+            "phases": [
+              {
+                "label": "Discovery",
+                "start": 0,
+                "width": 25,
+                "durationLabel": "1 week"
+              },
+              {
+                "label": "Design",
+                "start": 25,
+                "width": 25,
+                "durationLabel": "1 week"
+              },
+              {
+                "label": "Development",
+                "start": 50,
+                "width": 50,
+                "durationLabel": "2 weeks"
+              }
+            ],
+            "release": true
+          }
+        ]
+      },
+      {
+        "id": "nuti-section-4",
+        "title": "User Flow",
+        "description": null,
+        "blocks": [
+          {
+            "type": "image",
+            "src": "/images/projects/nuti/flows/user-flow.png",
+            "alt": "User flow",
+            "width": 3440,
+            "height": 5234
+          }
+        ]
+      },
+      {
+        "id": "nuti-section-5",
+        "title": "Typography & Colors",
+        "description": null,
+        "blocks": [
+          {
+            "type": "styleGuide",
+            "font": "Nunito",
+            "weights": [
+              "Regular",
+              "Medium",
+              "Semibold",
+              "Bold"
+            ],
+            "colors": [
+              {
+                "name": "Dartmount Green",
+                "value": "#006E43"
+              },
+              {
+                "name": "Picton Blue",
+                "value": "#00AEEF"
+              },
+              {
+                "name": "Jonquil",
+                "value": "#FFCD00"
+              },
+              {
+                "name": "Raisin Black",
+                "value": "#231F20"
+              }
+            ],
+            "gradients": []
+          }
+        ]
+      },
+      {
+        "id": "nuti-section-6",
+        "title": "Visual Design ",
+        "description": null,
+        "blocks": [
+          {
+            "type": "group",
+            "children": {
+              "type": "paragraph",
+              "children": "This stage translated the experience strategy into a complete visual interface. The final design emphasizes clarity while exploring the virtual store, maintaining a consistent experience across both desktop and mobile web."
+            }
+          },
+          {
+            "type": "group",
+            "children": {
+              "type": "group",
+              "children": [
+                {
+                  "type": "subsection",
+                  "children": [
+                    {
+                      "type": "group",
+                      "children": [
+                        {
+                          "type": "heading",
+                          "children": "Explore the Virtual Store"
+                        },
+                        {
+                          "type": "paragraph",
+                          "children": "Explore the 360° store with guidance from a virtual assistant."
+                        }
+                      ]
+                    },
+                    {
+                      "type": "gallery",
+                      "screens": true,
+                      "children": [
+                        {
+                          "type": "imageCrop",
+                          "src": "/images/projects/nuti/screens/explore-store.png",
+                          "alt": "Explore the Virtual Store - screen 1",
+                          "width": 2416,
+                          "height": 1576,
+                          "viewBox": "116 116 672 1344"
+                        },
+                        {
+                          "type": "imageCrop",
+                          "src": "/images/projects/nuti/screens/explore-store.png",
+                          "alt": "Explore the Virtual Store - screen 2",
+                          "width": 2416,
+                          "height": 1576,
+                          "viewBox": "872 116 672 1344"
+                        },
+                        {
+                          "type": "imageCrop",
+                          "src": "/images/projects/nuti/screens/explore-store.png",
+                          "alt": "Explore the Virtual Store - screen 3",
+                          "width": 2416,
+                          "height": 1576,
+                          "viewBox": "1630 116 672 1344"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "subsection",
+                  "children": [
+                    {
+                      "type": "group",
+                      "children": [
+                        {
+                          "type": "heading",
+                          "children": "Discover and Shop Products"
+                        },
+                        {
+                          "type": "paragraph",
+                          "children": "Browse products, view details, and choose a convenient way to purchase."
+                        }
+                      ]
+                    },
+                    {
+                      "type": "gallery",
+                      "screens": true,
+                      "children": [
+                        {
+                          "type": "imageCrop",
+                          "src": "/images/projects/nuti/screens/products-detail.png",
+                          "alt": "Discover and Shop Products - screen 1",
+                          "width": 2416,
+                          "height": 1576,
+                          "viewBox": "116 116 672 1344"
+                        },
+                        {
+                          "type": "imageCrop",
+                          "src": "/images/projects/nuti/screens/products-detail.png",
+                          "alt": "Discover and Shop Products - screen 2",
+                          "width": 2416,
+                          "height": 1576,
+                          "viewBox": "872 116 672 1344"
+                        },
+                        {
+                          "type": "imageCrop",
+                          "src": "/images/projects/nuti/screens/products-detail.png",
+                          "alt": "Discover and Shop Products - screen 3",
+                          "width": 2416,
+                          "height": 1576,
+                          "viewBox": "1630 116 672 1344"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "subsection",
+                  "children": [
+                    {
+                      "type": "group",
+                      "children": [
+                        {
+                          "type": "heading",
+                          "children": "Personalized Nutrition Guidance"
+                        },
+                        {
+                          "type": "paragraph",
+                          "children": "Check your BMI and receive product recommendations tailored to your nutritional needs."
+                        }
+                      ]
+                    },
+                    {
+                      "type": "gallery",
+                      "screens": true,
+                      "children": [
+                        {
+                          "type": "imageCrop",
+                          "src": "/images/projects/nuti/screens/bmi.png",
+                          "alt": "Personalized Nutrition Guidance - screen 1",
+                          "width": 2416,
+                          "height": 1576,
+                          "viewBox": "116 116 672 1344"
+                        },
+                        {
+                          "type": "imageCrop",
+                          "src": "/images/projects/nuti/screens/bmi.png",
+                          "alt": "Personalized Nutrition Guidance - screen 2",
+                          "width": 2416,
+                          "height": 1576,
+                          "viewBox": "872 116 672 1344"
+                        },
+                        {
+                          "type": "imageCrop",
+                          "src": "/images/projects/nuti/screens/bmi.png",
+                          "alt": "Personalized Nutrition Guidance - screen 3",
+                          "width": 2416,
+                          "height": 1576,
+                          "viewBox": "1630 116 672 1344"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "next": {
+      "slug": "lac-loc-vang",
+      "title": "Lac Loc Vang Campaign"
+    }
+  },
+  "pepsi-karaoke": {
+    "slug": "pepsi-karaoke",
+    "title": "Pepsi Karaoke Challenge",
+    "role": "UX/UI Designer",
+    "platform": "Mobile web",
+    "year": "2020",
+    "banner": "/images/projects/pepsi/cover.webp",
+    "source": "https://kp-porfolio-two.vercel.app/pepsi",
+    "sections": [
+      {
+        "id": "pepsi-section-1",
+        "title": "About Project",
+        "description": [
+          "The Pepsi Karaoke mobile web app enables users to express their passion for music by recording and sharing their performances of trending songs. With a simple and intuitive interface, users can easily join the karaoke experience and become part of a community of music enthusiasts. The top 3 most loved karaoke performances will receive exciting prizes."
+        ],
+        "blocks": []
+      },
+      {
+        "id": "pepsi-section-2",
+        "title": "Project Goal",
+        "description": null,
+        "blocks": [
+          {
+            "type": "cards",
+            "children": [
+              {
+                "type": "listItem",
+                "children": [
+                  {
+                    "type": "heading",
+                    "children": "Brand Awareness"
+                  },
+                  {
+                    "type": "paragraph",
+                    "children": "Increase brand awareness for Pepsi through a fun, interactive, and easily accessible musical experience tailored for the young audience."
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "children": [
+                  {
+                    "type": "heading",
+                    "children": "Music Playground"
+                  },
+                  {
+                    "type": "paragraph",
+                    "children": "Create an online music playground where users can showcase their singing talents with trending songs and effortlessly share their recordings."
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "children": [
+                  {
+                    "type": "heading",
+                    "children": "Community Engagement"
+                  },
+                  {
+                    "type": "paragraph",
+                    "children": "Build a community of music lovers who engage with the brand through voting, sharing, and social interactions."
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "children": [
+                  {
+                    "type": "heading",
+                    "children": "Competition & Rewards"
+                  },
+                  {
+                    "type": "paragraph",
+                    "children": "Attract new users and boost engagement by incorporating a competitive element - voting and rewarding the most popular performances."
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "children": [
+                  {
+                    "type": "heading",
+                    "children": "Audience Insights"
+                  },
+                  {
+                    "type": "paragraph",
+                    "children": "Gather user behavior data to support future Pepsi marketing campaigns and audience insights."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "pepsi-section-3",
+        "title": "Timeline",
+        "description": "The estimated project timeline was one month, covering the steps from initial design through deployment to users.",
+        "blocks": [
+          {
+            "type": "timeline",
+            "periods": [
+              "Week 1",
+              "Week 2",
+              "Week 3",
+              "Week 4"
+            ],
+            "phases": [
+              {
+                "label": "Discovery",
+                "start": 0,
+                "width": 25,
+                "durationLabel": "1 week"
+              },
+              {
+                "label": "Design",
+                "start": 25,
+                "width": 25,
+                "durationLabel": "1 week"
+              },
+              {
+                "label": "Development",
+                "start": 50,
+                "width": 50,
+                "durationLabel": "2 weeks"
+              }
+            ],
+            "release": true,
+            "showPhaseAxis": false,
+            "barLabel": "phase"
+          }
+        ]
+      },
+      {
+        "id": "pepsi-section-4",
+        "title": "User Flow",
+        "description": "This user flow shows the steps from signing in to creating and posting a video. The user logs in, selects a beat, records, optionally adds a remix or animation, and then posts the video.",
+        "blocks": [
+          {
+            "type": "group",
+            "children": {
+              "type": "image",
+              "src": "/images/projects/pepsi/flows/user-flow.webp",
+              "alt": "Pepsi Karaoke Challenge user flow",
+              "width": 3310,
+              "height": 3326
+            }
+          }
+        ]
+      },
+      {
+        "id": "pepsi-section-5",
+        "title": "Typography & Colors",
+        "description": "Montserrat is the sans-serif typeface used throughout the karaoke interface, with Regular, Medium, Semibold, and Bold weights.",
+        "blocks": [
+          {
+            "type": "styleGuide",
+            "font": "Montserrat",
+            "weights": [
+              "Regular",
+              "Medium",
+              "Semibold",
+              "Bold"
+            ],
+            "colors": [
+              {
+                "name": "Denim",
+                "value": "#215EAC",
+                "background": "#215EAC",
+                "gradient": {
+                  "fromShade": 600,
+                  "toShade": 300,
+                  "end": "#5694da",
+                  "source": "https://uicolors.app/generate/215eac"
+                }
+              },
+              {
+                "name": "Celestial Blue",
+                "value": "#009BDB",
+                "background": "#009BDB",
+                "gradient": {
+                  "fromShade": 600,
+                  "toShade": 400,
+                  "end": "#36c7fa",
+                  "source": "https://uicolors.app/generate/009bdb"
+                }
+              },
+              {
+                "name": "Red (Munsell)",
+                "value": "#ED1941",
+                "background": "#ED1941",
+                "gradient": {
+                  "fromShade": 600,
+                  "toShade": 300,
+                  "end": "#ff6a7b",
+                  "source": "https://uicolors.app/generate/ed1941"
+                }
+              },
+              {
+                "name": "Canary",
+                "value": "#FFE512",
+                "background": "#FFE512",
+                "gradient": {
+                  "fromShade": 400,
+                  "toShade": 100,
+                  "end": "#fff98a",
+                  "source": "https://uicolors.app/generate/ffe512"
+                }
+              },
+              {
+                "name": "Carbon Black",
+                "value": "#1C1C1E",
+                "background": "#1C1C1E",
+                "gradient": {
+                  "fromShade": 900,
+                  "toShade": 600,
+                  "end": "#404045",
+                  "source": "https://uicolors.app/generate/1c1c1e"
+                }
+              },
+              {
+                "name": "Eerie Black",
+                "value": "#A5A5A5",
+                "background": "#A5A5A5",
+                "gradient": {
+                  "fromShade": 400,
+                  "toShade": 100,
+                  "end": "#e6e6e6",
+                  "source": "https://uicolors.app/generate/a5a5a5"
+                }
+              }
+            ],
+            "gradients": []
+          }
+        ]
+      },
+      {
+        "id": "pepsi-section-8",
+        "title": "Visual Design",
+        "description": "A selection of the final interface screens designed for the campaign.",
+        "blocks": [
+          {
+            "type": "gallery",
+            "children": [
+              {
+                "type": "group",
+                "children": {
+                  "type": "image",
+                  "src": "/images/projects/pepsi/screens/screen-1.webp",
+                  "alt": "Pepsi Karaoke Challenge final screen — 1",
+                  "width": 182,
+                  "height": 381
+                }
+              },
+              {
+                "type": "group",
+                "children": {
+                  "type": "image",
+                  "src": "/images/projects/pepsi/screens/screen-2.webp",
+                  "alt": "Pepsi Karaoke Challenge final screen — 2",
+                  "width": 183,
+                  "height": 382
+                }
+              },
+              {
+                "type": "group",
+                "children": {
+                  "type": "image",
+                  "src": "/images/projects/pepsi/screens/screen-3.webp",
+                  "alt": "Pepsi Karaoke Challenge final screen — 3",
+                  "width": 183,
+                  "height": 382
+                }
+              },
+              {
+                "type": "group",
+                "children": {
+                  "type": "image",
+                  "src": "/images/projects/pepsi/screens/screen-4.webp",
+                  "alt": "Pepsi Karaoke Challenge final screen — 4",
+                  "width": 183,
+                  "height": 382
+                }
+              },
+              {
+                "type": "group",
+                "children": {
+                  "type": "image",
+                  "src": "/images/projects/pepsi/screens/screen-5.webp",
+                  "alt": "Pepsi Karaoke Challenge final screen — 5",
+                  "width": 183,
+                  "height": 382
+                }
+              },
+              {
+                "type": "group",
+                "children": {
+                  "type": "image",
+                  "src": "/images/projects/pepsi/screens/screen-6.webp",
+                  "alt": "Pepsi Karaoke Challenge final screen — 6",
+                  "width": 183,
+                  "height": 382
+                }
+              },
+              {
+                "type": "group",
+                "children": {
+                  "type": "image",
+                  "src": "/images/projects/pepsi/screens/screen-7.webp",
+                  "alt": "Pepsi Karaoke Challenge final screen — 7",
+                  "width": 183,
+                  "height": 382
+                }
+              },
+              {
+                "type": "group",
+                "children": {
+                  "type": "image",
+                  "src": "/images/projects/pepsi/screens/screen-8.webp",
+                  "alt": "Pepsi Karaoke Challenge final screen — 8",
+                  "width": 183,
+                  "height": 382
+                }
+              },
+              {
+                "type": "group",
+                "children": {
+                  "type": "image",
+                  "src": "/images/projects/pepsi/screens/screen-9.webp",
+                  "alt": "Pepsi Karaoke Challenge final screen — 9",
+                  "width": 183,
+                  "height": 382
+                }
+              },
+              {
+                "type": "group",
+                "children": {
+                  "type": "image",
+                  "src": "/images/projects/pepsi/screens/screen-10.webp",
+                  "alt": "Pepsi Karaoke Challenge final screen — 10",
+                  "width": 183,
+                  "height": 382
+                }
+              },
+              {
+                "type": "group",
+                "children": {
+                  "type": "image",
+                  "src": "/images/projects/pepsi/screens/screen-11.webp",
+                  "alt": "Pepsi Karaoke Challenge final screen — 11",
+                  "width": 183,
+                  "height": 382
+                }
+              },
+              {
+                "type": "group",
+                "children": {
+                  "type": "image",
+                  "src": "/images/projects/pepsi/screens/screen-12.webp",
+                  "alt": "Pepsi Karaoke Challenge final screen — 12",
+                  "width": 183,
+                  "height": 382
+                }
+              },
+              {
+                "type": "group",
+                "children": {
+                  "type": "image",
+                  "src": "/images/projects/pepsi/screens/screen-13.webp",
+                  "alt": "Pepsi Karaoke Challenge final screen — 13",
+                  "width": 183,
+                  "height": 382
+                }
+              },
+              {
+                "type": "group",
+                "children": {
+                  "type": "image",
+                  "src": "/images/projects/pepsi/screens/screen-14.webp",
+                  "alt": "Pepsi Karaoke Challenge final screen — 14",
+                  "width": 182,
+                  "height": 382
+                }
+              },
+              {
+                "type": "group",
+                "children": {
+                  "type": "image",
+                  "src": "/images/projects/pepsi/screens/screen-15.webp",
+                  "alt": "Pepsi Karaoke Challenge final screen — 15",
+                  "width": 183,
+                  "height": 382
+                }
+              },
+              {
+                "type": "group",
+                "children": {
+                  "type": "image",
+                  "src": "/images/projects/pepsi/screens/screen-16.webp",
+                  "alt": "Pepsi Karaoke Challenge final screen — 16",
+                  "width": 183,
+                  "height": 382
+                }
+              },
+              {
+                "type": "group",
+                "children": {
+                  "type": "image",
+                  "src": "/images/projects/pepsi/screens/screen-17.webp",
+                  "alt": "Pepsi Karaoke Challenge final screen — 17",
+                  "width": 183,
+                  "height": 382
+                }
+              },
+              {
+                "type": "group",
+                "children": {
+                  "type": "image",
+                  "src": "/images/projects/pepsi/screens/screen-18.webp",
+                  "alt": "Pepsi Karaoke Challenge final screen — 18",
+                  "width": 183,
+                  "height": 382
+                }
+              },
+              {
+                "type": "group",
+                "children": {
+                  "type": "image",
+                  "src": "/images/projects/pepsi/screens/screen-19.webp",
+                  "alt": "Pepsi Karaoke Challenge final screen — 19",
+                  "width": 182,
+                  "height": 382
+                }
+              },
+              {
+                "type": "group",
+                "children": {
+                  "type": "image",
+                  "src": "/images/projects/pepsi/screens/screen-20.webp",
+                  "alt": "Pepsi Karaoke Challenge final screen — 20",
+                  "width": 183,
+                  "height": 382
+                }
+              }
+            ],
+            "screens": true
+          }
+        ]
+      }
+    ],
+    "next": {
+      "slug": "echart",
+      "title": "eChart - Electronic Medical Records (EMR) Management System"
+    }
+  },
+  "lac-loc-vang": {
+    "slug": "lac-loc-vang",
+    "title": "Lac Loc Vang Campaign",
+    "role": "UX/UI Designer",
+    "platform": "Mobile web",
+    "year": "2021",
+    "banner": "/images/projects/laclocvang/cover.webp",
+    "source": "https://kp-porfolio-two.vercel.app/laclocvang",
+    "sections": [
+      {
+        "id": "laclocvang-section-1",
+        "title": "About Project",
+        "description": [
+          "Lac Loc Vang was a nationwide loyalty campaign initiated by Vinh Tuong, targeting its network of construction contractors across Vietnam. Taking place from November 1, 2021 to January 20, 2022, the campaign welcomed participation from all eligible partners. It aimed to strengthen long-term relationships and express gratitude for the continued trust and support of the contractor community.",
+          "Participants had the opportunity to win high-value rewards, including 64 savings certificates worth up to 15 billion VND in total, 100 PNJ gold charms, and thousands of practical gifts such as 3,000 sets of adhesive tapes and screws. More than just a prize program, the campaign reinforced Vinh Tuong’s ongoing commitment to its partners across the construction industry."
+        ],
+        "blocks": []
+      },
+      {
+        "id": "laclocvang-section-2",
+        "title": "Project Goal",
+        "description": null,
+        "blocks": [
+          {
+            "type": "cards",
+            "children": [
+              {
+                "type": "cardGroup",
+                "children": [
+                  {
+                    "type": "group",
+                    "children": {
+                      "type": "heading",
+                      "children": "Engage core contractor network"
+                    }
+                  },
+                  {
+                    "type": "paragraph",
+                    "children": "Provide an exclusive interactive platform tailored for Vinh Tuong’s verified contractor partners."
+                  }
+                ]
+              },
+              {
+                "type": "cardGroup",
+                "children": [
+                  {
+                    "type": "group",
+                    "children": {
+                      "type": "heading",
+                      "children": "Boost brand-partner connection"
+                    }
+                  },
+                  {
+                    "type": "paragraph",
+                    "children": "Reinforce the relationship between Vinh Tuong and its contractors by offering entertainment combined with recognition and incentives."
+                  }
+                ]
+              },
+              {
+                "type": "cardGroup",
+                "children": [
+                  {
+                    "type": "group",
+                    "children": {
+                      "type": "heading",
+                      "children": "Promote friendly competition"
+                    }
+                  },
+                  {
+                    "type": "paragraph",
+                    "children": "Create a gamified environment that fosters healthy competition and motivates repeat interaction during the campaign period."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "laclocvang-section-3",
+        "title": "Timeline",
+        "description": "The estimated project timeline was one month, covering the steps from initial design through deployment to users.",
+        "blocks": [
+          {
+            "type": "timeline",
+            "periods": [
+              "Week 1",
+              "Week 2",
+              "Week 3",
+              "Week 4"
+            ],
+            "phases": [
+              {
+                "label": "Requirement Alignment & Wireframes",
+                "start": 0,
+                "width": 25,
+                "durationLabel": "1 week"
+              },
+              {
+                "label": "UI Design – Core Screens & Components",
+                "start": 25,
+                "width": 25,
+                "durationLabel": "1 week"
+              },
+              {
+                "label": "Visual Refinement & Prototype",
+                "start": 50,
+                "width": 25,
+                "durationLabel": "1 week"
+              },
+              {
+                "label": "Design QA & Adjustment Support",
+                "start": 75,
+                "width": 25,
+                "durationLabel": "1 week"
+              }
+            ],
+            "release": true,
+            "showPhaseAxis": false,
+            "barLabel": "phase"
+          }
+        ]
+      },
+      {
+        "id": "laclocvang-section-4",
+        "title": "User Flow",
+        "description": "The user flow illustrates the end-to-end journey of how users interact with the app—from signing in, engaging in built-in games, competing with others, to earning points and redeeming rewards.",
+        "blocks": [
+          {
+            "type": "group",
+            "children": {
+              "type": "image",
+              "src": "/images/projects/laclocvang/flows/user-flow.webp",
+              "alt": "Lac Loc Vang Campaign user flow",
+              "width": 3264,
+              "height": 5594
+            }
+          }
+        ]
+      },
+      {
+        "id": "laclocvang-section-5",
+        "title": "Typography & Colors",
+        "description": "The project uses a balanced combination of SVN-Gotham to create both clarity and personality in the interface.",
+        "blocks": [
+          {
+            "type": "styleGuide",
+            "font": "SVN-Gotham",
+            "weights": [
+              "Light",
+              "Bold",
+              "Black"
+            ],
+            "colors": [
+              {
+                "name": "Brick Ember",
+                "value": "#C2030B",
+                "background": "#C2030B",
+                "gradient": {
+                  "fromShade": 700,
+                  "toShade": 400,
+                  "end": "#ff2932",
+                  "source": "https://uicolors.app/generate/c2030b"
+                }
+              },
+              {
+                "name": "Aureolin",
+                "value": "#ffe933",
+                "background": "#ffe933",
+                "gradient": {
+                  "fromShade": 300,
+                  "toShade": 50,
+                  "end": "#fffbc3",
+                  "source": "https://uicolors.app/generate/ffe933"
+                }
+              },
+              {
+                "name": "Garnet",
+                "value": "#732F2F",
+                "background": "#732F2F",
+                "gradient": {
+                  "fromShade": 900,
+                  "toShade": 600,
+                  "end": "#9f3636",
+                  "source": "https://uicolors.app/generate/732f2f"
+                }
+              }
+            ],
+            "gradients": [
+              {
+                "name": "Red Gradient",
+                "background": "radial-gradient(circle, #dc1920, #a60006)",
+                "textColor": "#ffffff"
+              },
+              {
+                "name": "Yellow Gradient",
+                "background": "linear-gradient(#fff613, #f37500)",
+                "textColor": "#000000"
+              },
+              {
+                "name": "Golden",
+                "background": "linear-gradient(#9c6000, #ba7e00 8%, #dda100 18%, #ebae00 23%, #ffe282 48%, #ebae00 77%, #cb8600)",
+                "textColor": "#000000"
+              },
+              {
+                "name": "Silver",
+                "background": "linear-gradient(#b2b2b2, #c2c2c2 14%, #b9b8b8 24%, #cfcfcf 45%, #e9e9e9 59%, #ececec 65%, #f3f3f3 75%, #ededed 80%, #d7d7d7 85%, #b8b8b8 91%, #8a8a8a 100%, #919191)",
+                "textColor": "#000000"
+              },
+              {
+                "name": "Copper",
+                "background": "linear-gradient(#a44b2c, #bd6d49 3%, #d8946b 6%, #eaac7f 9%, #f0b587 11%, #ecab7f 13%, #e79d74 19%, #e59870 24%, #bf6036 53%, #f6c393 65%, #bf6036 88%, #eba67c)",
+                "textColor": "#000000"
+              }
+            ],
+            "showGradientTitle": false
+          }
+        ]
+      },
+      {
+        "id": "laclocvang-section-6",
+        "title": "Mascot for Lac Loc Vang",
+        "description": null,
+        "blocks": [
+          {
+            "type": "group",
+            "children": [
+              {
+                "type": "subsection",
+                "children": [
+                  {
+                    "type": "paragraph",
+                    "children": "This cheerful mascot blends the image of a construction worker and the Vietnamese Fortune God. Dressed in bright yellow with a coin-themed helmet and tool belt details, he symbolizes prosperity, hard work, and celebration. His playful poses reflect luck, joy, and the spirit of the Lac Loc Vang campaign"
+                  },
+                  {
+                    "type": "gallery",
+                    "children": [
+                      {
+                        "type": "group",
+                        "children": {
+                          "type": "image",
+                          "src": "/images/projects/laclocvang/mascot/pose-1.webp",
+                          "alt": "Mascot for Lac Loc Vang — 1",
+                          "width": 1645,
+                          "height": 3207
+                        }
+                      },
+                      {
+                        "type": "group",
+                        "children": {
+                          "type": "image",
+                          "src": "/images/projects/laclocvang/mascot/pose-2.webp",
+                          "alt": "Mascot for Lac Loc Vang — 2",
+                          "width": 1646,
+                          "height": 3207
+                        }
+                      },
+                      {
+                        "type": "group",
+                        "children": {
+                          "type": "image",
+                          "src": "/images/projects/laclocvang/mascot/pose-3.webp",
+                          "alt": "Mascot for Lac Loc Vang — 3",
+                          "width": 1646,
+                          "height": 3207
+                        }
+                      },
+                      {
+                        "type": "group",
+                        "children": {
+                          "type": "image",
+                          "src": "/images/projects/laclocvang/mascot/pose-4.webp",
+                          "alt": "Mascot for Lac Loc Vang — 4",
+                          "width": 1646,
+                          "height": 3207
+                        }
+                      },
+                      {
+                        "type": "group",
+                        "children": {
+                          "type": "image",
+                          "src": "/images/projects/laclocvang/mascot/pose-5.webp",
+                          "alt": "Mascot for Lac Loc Vang — 5",
+                          "width": 1646,
+                          "height": 3207
+                        }
+                      },
+                      {
+                        "type": "group",
+                        "children": {
+                          "type": "image",
+                          "src": "/images/projects/laclocvang/mascot/pose-6.webp",
+                          "alt": "Mascot for Lac Loc Vang — 6",
+                          "width": 1645,
+                          "height": 3207
+                        }
+                      }
+                    ],
+                    "screens": false
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "laclocvang-section-7",
+        "title": "Visual Design",
+        "description": "A selection of the final interface screens designed for the campaign.",
+        "blocks": [
+          {
+            "type": "gallery",
+            "children": [
+              {
+                "type": "group",
+                "children": {
+                  "type": "image",
+                  "src": "/images/projects/laclocvang/screens/screen-4.webp",
+                  "alt": "Lac Loc Vang — Campaign landing",
+                  "width": 279,
+                  "height": 584
+                }
+              },
+              {
+                "type": "group",
+                "children": {
+                  "type": "image",
+                  "src": "/images/projects/laclocvang/screens/screen-1.webp",
+                  "alt": "Lac Loc Vang — Character customization",
+                  "width": 279,
+                  "height": 584
+                }
+              },
+              {
+                "type": "group",
+                "children": {
+                  "type": "image",
+                  "src": "/images/projects/laclocvang/screens/screen-6.webp",
+                  "alt": "Lac Loc Vang — How to play",
+                  "width": 279,
+                  "height": 584
+                }
+              },
+              {
+                "type": "group",
+                "children": {
+                  "type": "image",
+                  "src": "/images/projects/laclocvang/screens/screen-2.webp",
+                  "alt": "Lac Loc Vang — Shake for rewards",
+                  "width": 279,
+                  "height": 584
+                }
+              },
+              {
+                "type": "group",
+                "children": {
+                  "type": "image",
+                  "src": "/images/projects/laclocvang/screens/screen-12.webp",
+                  "alt": "Lac Loc Vang — Reward inventory",
+                  "width": 279,
+                  "height": 585
+                }
+              },
+              {
+                "type": "group",
+                "children": {
+                  "type": "image",
+                  "src": "/images/projects/laclocvang/screens/screen-8.webp",
+                  "alt": "Lac Loc Vang — Lucky money game hub",
+                  "width": 279,
+                  "height": 584
+                }
+              },
+              {
+                "type": "group",
+                "children": {
+                  "type": "image",
+                  "src": "/images/projects/laclocvang/screens/screen-11.webp",
+                  "alt": "Lac Loc Vang — Quiz challenge introduction",
+                  "width": 279,
+                  "height": 585
+                }
+              },
+              {
+                "type": "group",
+                "children": {
+                  "type": "image",
+                  "src": "/images/projects/laclocvang/screens/screen-10.webp",
+                  "alt": "Lac Loc Vang — Opponent matching",
+                  "width": 279,
+                  "height": 585
+                }
+              },
+              {
+                "type": "group",
+                "children": {
+                  "type": "image",
+                  "src": "/images/projects/laclocvang/screens/screen-9.webp",
+                  "alt": "Lac Loc Vang — Quiz gameplay",
+                  "width": 279,
+                  "height": 585
+                }
+              },
+              {
+                "type": "group",
+                "children": {
+                  "type": "image",
+                  "src": "/images/projects/laclocvang/screens/screen-13.webp",
+                  "alt": "Lac Loc Vang — Thanh Anh Kim minigame",
+                  "width": 279,
+                  "height": 584
+                }
+              },
+              {
+                "type": "group",
+                "children": {
+                  "type": "image",
+                  "src": "/images/projects/laclocvang/screens/screen-15.webp",
+                  "alt": "Lac Loc Vang — Screw-driving minigame",
+                  "width": 279,
+                  "height": 584
+                }
+              },
+              {
+                "type": "group",
+                "children": {
+                  "type": "image",
+                  "src": "/images/projects/laclocvang/screens/screen-16.webp",
+                  "alt": "Lac Loc Vang — Tournament and prizes",
+                  "width": 279,
+                  "height": 584
+                }
+              }
+            ],
+            "screens": true
+          }
+        ]
+      }
+    ],
+    "next": {
+      "slug": "pepsi-karaoke",
+      "title": "Pepsi Karaoke Challenge"
+    }
+  }
+}
