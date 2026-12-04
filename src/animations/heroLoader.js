@@ -72,8 +72,8 @@ export function initializeHeroLoader(scope) {
       document.dispatchEvent(new CustomEvent('loaderExited'));
       return;
     }
-    // The root's stable gutter clips fixed overlays even at viewport width.
-    // Release it only while Welcome owns the screen, then restore normal layout.
+    // Keep Home's width stable while scroll is locked. The root background
+    // covers the reserved scrollbar gutter alongside the Welcome overlay.
     const html = document.documentElement;
     html.classList.add('welcome-active');
     scope.add(() => html.classList.remove('welcome-active'));

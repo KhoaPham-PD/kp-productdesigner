@@ -99,7 +99,7 @@
 .footer-wrap--dark .svg-7 { display: inline-block; flex-shrink: 0; color: inherit; }
 
 .nav-menu-toggle { display: none; }
-@media screen and (max-width: 430px) {
+@media screen and (max-width: 768px) {
   .underlay-nav__container { position: relative; }
   .nav-menu-toggle {
     display: inline-flex;

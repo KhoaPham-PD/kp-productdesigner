@@ -21,7 +21,7 @@ export default function SiteHeader({ homePath = '/', showLinks = true }) {
   const menuActive = menuOpen || menuVisible
 
   useLayoutEffect(() => {
-    const media = window.matchMedia('(max-width: 430px)')
+    const media = window.matchMedia('(max-width: 768px)')
     const sync = () => {
       setMobile(media.matches)
       setMenuOpen(false)

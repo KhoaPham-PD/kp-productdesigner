@@ -90,8 +90,12 @@
   html {
     scrollbar-gutter: stable;
   }
-  html.welcome-active {
-    scrollbar-gutter: auto;
+  /* Keep the same reserved gutter while Lenis is stopped. Its overflow: clip
+     would otherwise drop the gutter and resize Home when scrolling resumes. */
+  html.welcome-active,
+  html.welcome-active.lenis.lenis-stopped {
+    overflow: hidden;
+    background-color: var(--dark-bg);
   }
   [data-split='hero'] {
   visibility: hidden;
