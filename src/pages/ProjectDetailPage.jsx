@@ -126,9 +126,7 @@ export default function ProjectDetailPage({ project }) {
           <div className="cms-overview-grid"><div className="cms-overview-description project-content-group">{[section.description].flat().filter(Boolean).map((paragraph, i) => <p key={i}>{paragraph}</p>)}<Blocks nodes={introBlocks} /></div><img className="cms-overview-banner" src={project.banner} alt={`${project.title} project overview`} loading="eager" decoding="async" /></div>
           <Blocks nodes={remainingBlocks} />
         </> : <>
-          {index === 0 && [section.description].flat().filter(Boolean).map((paragraph, i) => <p key={i}>{paragraph}</p>)}
           <Blocks nodes={section.blocks} />
-          {index === 0 && <img className="cms-overview-banner" src={project.banner} alt={project.title} loading="eager" decoding="async" />}
         </>}
       </Section>)}
       <nav className="cms-project-end container" aria-label="More projects"><ProjectHoverLink href="/#career-journey" label="All projects" before="←" />{project.next && <ProjectHoverLink href={`/${project.next.slug}`} label={project.next.title} after="↗" />}</nav>

@@ -570,7 +570,7 @@
           },
           {
             "type": "image",
-            "src": "/images/projects/solidchart/patient-journey.png",
+            "src": "/images/projects/solidchart/patient-journey.webp",
             "alt": "SolidChart patient app interface across the healthcare journey",
             "width": 4500,
             "height": 3000
@@ -685,7 +685,7 @@
               },
               {
                 "type": "image",
-                "src": "/images/projects/solidchart/telemedicine.png",
+                "src": "/images/projects/solidchart/telemedicine.webp",
                 "alt": "SolidChart telemedicine experience for remote consultations",
                 "width": 1536,
                 "height": 1024
@@ -1678,14 +1678,14 @@
                 "children": [
                   {
                     "type": "image",
-                    "src": "/images/shared/medical/screens/screen-2.png",
+                    "src": "/images/shared/medical/screens/screen-2.webp",
                     "alt": "More Appointments, Fewer Cancellations — interface screen 2",
                     "width": 534,
                     "height": 1110
                   },
                   {
                     "type": "image",
-                    "src": "/images/shared/medical/screens/screen-3.png",
+                    "src": "/images/shared/medical/screens/screen-3.webp",
                     "alt": "More Appointments, Fewer Cancellations — interface screen 3",
                     "width": 534,
                     "height": 1110
@@ -1699,7 +1699,7 @@
                   },
                   {
                     "type": "image",
-                    "src": "/images/shared/medical/screens/screen-4.png",
+                    "src": "/images/shared/medical/screens/screen-4.webp",
                     "alt": "More Appointments, Fewer Cancellations — interface screen 4",
                     "width": 534,
                     "height": 1110
@@ -2152,21 +2152,21 @@
                 "children": [
                   {
                     "type": "image",
-                    "src": "/images/shared/medical/screens/screen-2.png",
+                    "src": "/images/shared/medical/screens/screen-2.webp",
                     "alt": "Making room for a little extra thanks — interface screen 2",
                     "width": 534,
                     "height": 1110
                   },
                   {
                     "type": "image",
-                    "src": "/images/shared/medical/screens/screen-3.png",
+                    "src": "/images/shared/medical/screens/screen-3.webp",
                     "alt": "Making room for a little extra thanks — interface screen 3",
                     "width": 534,
                     "height": 1110
                   },
                   {
                     "type": "image",
-                    "src": "/images/shared/medical/screens/screen-4.png",
+                    "src": "/images/shared/medical/screens/screen-4.webp",
                     "alt": "Making room for a little extra thanks — interface screen 4",
                     "width": 534,
                     "height": 1110
@@ -2402,7 +2402,7 @@
               "type": "group",
               "children": {
                 "type": "image",
-                "src": "/images/projects/nuti/screens/mockup-hand-holding.png",
+                "src": "/images/projects/nuti/screens/mockup-hand-holding.webp",
                 "alt": "Mockup",
                 "width": 2560,
                 "height": 1576
@@ -2601,7 +2601,7 @@
                       "children": [
                         {
                           "type": "imageCrop",
-                          "src": "/images/projects/nuti/screens/explore-store.png",
+                          "src": "/images/projects/nuti/screens/explore-store.webp",
                           "alt": "Explore the Virtual Store - screen 1",
                           "width": 2416,
                           "height": 1576,
@@ -2609,7 +2609,7 @@
                         },
                         {
                           "type": "imageCrop",
-                          "src": "/images/projects/nuti/screens/explore-store.png",
+                          "src": "/images/projects/nuti/screens/explore-store.webp",
                           "alt": "Explore the Virtual Store - screen 2",
                           "width": 2416,
                           "height": 1576,
@@ -2617,7 +2617,7 @@
                         },
                         {
                           "type": "imageCrop",
-                          "src": "/images/projects/nuti/screens/explore-store.png",
+                          "src": "/images/projects/nuti/screens/explore-store.webp",
                           "alt": "Explore the Virtual Store - screen 3",
                           "width": 2416,
                           "height": 1576,
@@ -2649,7 +2649,7 @@
                       "children": [
                         {
                           "type": "imageCrop",
-                          "src": "/images/projects/nuti/screens/products-detail.png",
+                          "src": "/images/projects/nuti/screens/products-detail.webp",
                           "alt": "Discover and Shop Products - screen 1",
                           "width": 2416,
                           "height": 1576,
@@ -2657,7 +2657,7 @@
                         },
                         {
                           "type": "imageCrop",
-                          "src": "/images/projects/nuti/screens/products-detail.png",
+                          "src": "/images/projects/nuti/screens/products-detail.webp",
                           "alt": "Discover and Shop Products - screen 2",
                           "width": 2416,
                           "height": 1576,
@@ -2665,7 +2665,7 @@
                         },
                         {
                           "type": "imageCrop",
-                          "src": "/images/projects/nuti/screens/products-detail.png",
+                          "src": "/images/projects/nuti/screens/products-detail.webp",
                           "alt": "Discover and Shop Products - screen 3",
                           "width": 2416,
                           "height": 1576,
@@ -2697,7 +2697,7 @@
                       "children": [
                         {
                           "type": "imageCrop",
-                          "src": "/images/projects/nuti/screens/bmi.png",
+                          "src": "/images/projects/nuti/screens/bmi.webp",
                           "alt": "Personalized Nutrition Guidance - screen 1",
                           "width": 2416,
                           "height": 1576,
@@ -2705,7 +2705,7 @@
                         },
                         {
                           "type": "imageCrop",
-                          "src": "/images/projects/nuti/screens/bmi.png",
+                          "src": "/images/projects/nuti/screens/bmi.webp",
                           "alt": "Personalized Nutrition Guidance - screen 2",
                           "width": 2416,
                           "height": 1576,
@@ -2713,7 +2713,7 @@
                         },
                         {
                           "type": "imageCrop",
-                          "src": "/images/projects/nuti/screens/bmi.png",
+                          "src": "/images/projects/nuti/screens/bmi.webp",
                           "alt": "Personalized Nutrition Guidance - screen 3",
                           "width": 2416,
                           "height": 1576,

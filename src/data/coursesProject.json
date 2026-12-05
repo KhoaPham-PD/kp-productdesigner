@@ -518,13 +518,11 @@
       }
     ]
   },
-  "architecture": "flows/information-architecture.webp",
   "flow": {
     "description": "User flow reflects the user's process from launching the application to discovering all the functions in the application and performing some action on the application.",
     "image": "flows/user-flow.webp"
   },
   "typography": {
-    "image": "research/typo.webp",
     "name": "Montserrat",
     "description": [
       "Sans-serif",
@@ -832,7 +830,6 @@
     }
   ],
   "wireframes": {
-    "image": "wireframes/mockup-wireframe.webp",
     "description": "Here are some wireframe screens that we have shared.",
     "images": [
       "wireframe/Login.png",
@@ -920,54 +917,10 @@
           "screens/absence-4.webp",
           "screens/absence-5.webp"
         ]
-      },
-      {
-        "title": "Other Screens",
-        "paragraphs": [
-          "Here are some screens of the project"
-        ],
-        "images": [
-          "screens/additional/1.webp",
-          "screens/additional/2.webp",
-          "screens/additional/4.webp",
-          "screens/additional/5.webp",
-          "screens/additional/6.webp",
-          "screens/additional/7.webp",
-          "screens/additional/9.webp",
-          "screens/additional/11.webp",
-          "screens/additional/13.webp",
-          "screens/additional/14.webp",
-          "screens/additional/15.webp",
-          "screens/additional/16.webp",
-          "screens/additional/18.webp",
-          "screens/additional/19.webp",
-          "screens/additional/22.webp",
-          "screens/additional/24.webp",
-          "screens/additional/25.webp",
-          "screens/additional/26.webp",
-          "screens/additional/27.webp",
-          "screens/additional/28.webp",
-          "screens/additional/29.webp",
-          "screens/additional/31.webp",
-          "screens/additional/32.webp",
-          "screens/additional/34.webp"
-        ]
       }
     ]
   },
   "assets": {
-    "wireframes/mockup-wireframe.webp": {
-      "width": 2560,
-      "height": 1576
-    },
-    "research/typo.webp": {
-      "width": 2560,
-      "height": 476
-    },
-    "flows/information-architecture.webp": {
-      "width": 2028,
-      "height": 1694
-    },
     "flows/user-flow.webp": {
       "width": 3280,
       "height": 5732
@@ -1504,39 +1457,11 @@
       "width": 318,
       "height": 646
     },
-    "screens/additional/1.webp": {
-      "width": 318,
-      "height": 646
-    },
-    "screens/additional/2.webp": {
-      "width": 318,
-      "height": 646
-    },
     "Other_Screen/3.png": {
       "width": 319,
       "height": 646
     },
-    "screens/additional/4.webp": {
-      "width": 318,
-      "height": 646
-    },
-    "screens/additional/5.webp": {
-      "width": 318,
-      "height": 646
-    },
-    "screens/additional/6.webp": {
-      "width": 318,
-      "height": 646
-    },
-    "screens/additional/7.webp": {
-      "width": 318,
-      "height": 646
-    },
     "Other_Screen/8.png": {
-      "width": 318,
-      "height": 646
-    },
-    "screens/additional/9.webp": {
       "width": 318,
       "height": 646
     },
@@ -1544,39 +1469,11 @@
       "width": 318,
       "height": 646
     },
-    "screens/additional/11.webp": {
-      "width": 318,
-      "height": 646
-    },
     "Other_Screen/12.png": {
       "width": 318,
       "height": 646
     },
-    "screens/additional/13.webp": {
-      "width": 318,
-      "height": 646
-    },
-    "screens/additional/14.webp": {
-      "width": 318,
-      "height": 646
-    },
-    "screens/additional/15.webp": {
-      "width": 318,
-      "height": 646
-    },
-    "screens/additional/16.webp": {
-      "width": 318,
-      "height": 646
-    },
     "Other_Screen/17.png": {
-      "width": 318,
-      "height": 646
-    },
-    "screens/additional/18.webp": {
-      "width": 318,
-      "height": 646
-    },
-    "screens/additional/19.webp": {
       "width": 318,
       "height": 646
     },
@@ -1588,35 +1485,7 @@
       "width": 318,
       "height": 647
     },
-    "screens/additional/22.webp": {
-      "width": 318,
-      "height": 646
-    },
     "Other_Screen/23.png": {
-      "width": 318,
-      "height": 646
-    },
-    "screens/additional/24.webp": {
-      "width": 318,
-      "height": 646
-    },
-    "screens/additional/25.webp": {
-      "width": 318,
-      "height": 646
-    },
-    "screens/additional/26.webp": {
-      "width": 318,
-      "height": 646
-    },
-    "screens/additional/27.webp": {
-      "width": 318,
-      "height": 646
-    },
-    "screens/additional/28.webp": {
-      "width": 318,
-      "height": 646
-    },
-    "screens/additional/29.webp": {
       "width": 318,
       "height": 646
     },
@@ -1624,19 +1493,7 @@
       "width": 318,
       "height": 647
     },
-    "screens/additional/31.webp": {
-      "width": 318,
-      "height": 646
-    },
-    "screens/additional/32.webp": {
-      "width": 318,
-      "height": 646
-    },
     "Other_Screen/33.png": {
-      "width": 318,
-      "height": 646
-    },
-    "screens/additional/34.webp": {
       "width": 318,
       "height": 646
     },

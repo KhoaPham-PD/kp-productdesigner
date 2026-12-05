@@ -34,7 +34,7 @@ export function initializeProjectText(scope, root) {
     const textSelector = 'h2, h3, h4, p, li, dt, dd, figcaption'
     for (const element of root.querySelectorAll('.cms-original-section :is(h2, h3, h4, p, li, dt, dd, figcaption)')) {
       // Nested paragraphs/list items own their reveal; never split them twice.
-      if (!element.textContent.trim() || element.querySelector(textSelector) || element.closest('[data-nav-hover]')) continue
+      if (!element.textContent.trim() || element.querySelector(textSelector) || element.closest('[data-nav-hover], .cms-architecture-node')) continue
       // Do not split an entire long case study while the hero is mounting.
       gsap.set(element, { opacity: 0 })
       ahead.observe(element)

@@ -242,6 +242,7 @@
 .cms-architecture-tree { width: 100%; min-width: 0; --architecture-line: #9b978e; --architecture-step: 40px; }
 .cms-architecture-node { position: relative; display: flex; align-items: center; justify-content: center; min-height: 48px; padding: 8px 12px; border: 1px solid var(--architecture-line); background: transparent; text-align: center; font-size: 15px; line-height: 1.4; }
 .cms-architecture-node--primary { background: var(--dark-bg); border-color: var(--dark-bg); color: var(--light-bg); font-weight: 500; }
+.cms-detail .cms-original-section .cms-architecture-node--primary { color: var(--light-bg); }
 .cms-architecture-entry { display: flex; flex-direction: column; align-items: center; gap: var(--architecture-step); padding-bottom: var(--architecture-step); }
 .cms-architecture-entry > .cms-architecture-node { width: 180px; }
 .cms-architecture-entry > .cms-architecture-node::after { content: ''; position: absolute; top: 100%; left: 50%; height: var(--architecture-step); border-left: 1px solid var(--architecture-line); }

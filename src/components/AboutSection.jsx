@@ -53,7 +53,7 @@ export default function AboutSection() {
       </div>
       <div className="container about-grid">
         <div className="about-image">
-          <img src="/images/about/avatar.webp" alt="Khoa Pham" loading="lazy" />
+          <img src="/images/about/avatar.jpeg" alt="Khoa Pham" loading="lazy" />
         </div>
         <div className="about-info">
           <h2>Info</h2>

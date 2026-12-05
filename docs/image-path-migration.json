@@ -6,8 +6,8 @@
   },
   {
     "old": "/images/about-avatar.webp",
-    "new": "/images/about/avatar.webp",
-    "sha256": "a79756ab88b2ef3f82a9e3e2be5fe6f0766ecb9d14b76c2d80faa59614060e7b"
+    "new": "/images/about/avatar.jpeg",
+    "sha256": "210a4e6d36ce6cb47a77ed57a144ec663529558f51db699a3cb5e8b825ab88b8"
   },
   {
     "old": "/images/noise_1noise.avif",
@@ -76,8 +76,8 @@
   },
   {
     "old": "/images/projects/solidchart.png",
-    "new": "/images/projects/solidchart/patient-journey.png",
-    "sha256": "1a5c3d8185e7cef92cbcc6566e4ce188f00ea94bd4ac8d9c2b7c7a097270f105"
+    "new": "/images/projects/solidchart/patient-journey.webp",
+    "sha256": "ab113d8e395b283feca60ab3b6fb5ead86528852f2ddf2f9edce3639d2e4f735"
   },
   {
     "old": "/images/projects/cms/absence.webp",
@@ -140,21 +140,6 @@
     "sha256": "0ea6bbb7523413bbab5523ac280a2d9b9f5c2ad6b85f7c838ff2b5227a1f9f1f"
   },
   {
-    "old": "/images/projects/cms/original/mockup-wireframe.webp",
-    "new": "/images/projects/cms/wireframes/mockup-wireframe.webp",
-    "sha256": "f0217e92eb5b224ef9b988103843e9cfcc3965b35b5b774c4471b0260a6cb982"
-  },
-  {
-    "old": "/images/projects/cms/original/typo.webp",
-    "new": "/images/projects/cms/research/typo.webp",
-    "sha256": "a3690ba7a8192f2f0f85b604a16f6e6a9a29772b462c07e696d8d191a29e916c"
-  },
-  {
-    "old": "/images/projects/cms/original/IA.webp",
-    "new": "/images/projects/cms/flows/information-architecture.webp",
-    "sha256": "4371c2ca4d83f0959378600f0cf37fa2de7ed29b01651c36c127c579e41dc42e"
-  },
-  {
     "old": "/images/projects/cms/original/man-mama.webp",
     "new": "/images/projects/cms/research/man-mama.webp",
     "sha256": "189c5b9d1ef1b401b81e61118304e5af3b3ce9249058ca5f18134cf430a39d56"
@@ -163,126 +148,6 @@
     "old": "/images/projects/cms/original/user-flow.webp",
     "new": "/images/projects/cms/flows/user-flow.webp",
     "sha256": "e58abda7ccb4fba314323be01631b08395c034d23442c769ef1f5eb1a437f919"
-  },
-  {
-    "old": "/images/projects/cms/original/Other_Screen/15.webp",
-    "new": "/images/projects/cms/screens/additional/15.webp",
-    "sha256": "28f96b6ca4853a1a39dc654b7862fdef8b88813cb80598d69a323c8c1706ec36"
-  },
-  {
-    "old": "/images/projects/cms/original/Other_Screen/5.webp",
-    "new": "/images/projects/cms/screens/additional/5.webp",
-    "sha256": "b443db98f1c5ccdeed0155a38443dfdfe76de521af58672a9088606ecb102dce"
-  },
-  {
-    "old": "/images/projects/cms/original/Other_Screen/19.webp",
-    "new": "/images/projects/cms/screens/additional/19.webp",
-    "sha256": "143e9a2ef3b338c49abde92ffe34588174d53a0146d0e2dc7b53dfecb174240a"
-  },
-  {
-    "old": "/images/projects/cms/original/Other_Screen/9.webp",
-    "new": "/images/projects/cms/screens/additional/9.webp",
-    "sha256": "1ab92f23f5e13646094524aeb8f5a790cb8fcb2654d5c3ac596ad72f6b49cc1b"
-  },
-  {
-    "old": "/images/projects/cms/original/Other_Screen/22.webp",
-    "new": "/images/projects/cms/screens/additional/22.webp",
-    "sha256": "35292c1b017487d66b7d67878bcc18fe4b05e1859e49c483a05db3d3a1cbe33d"
-  },
-  {
-    "old": "/images/projects/cms/original/Other_Screen/34.webp",
-    "new": "/images/projects/cms/screens/additional/34.webp",
-    "sha256": "83b7299244c7c70e2e1e37dfc3b842773c6216fd55dc54978a7a31d536b35fab"
-  },
-  {
-    "old": "/images/projects/cms/original/Other_Screen/18.webp",
-    "new": "/images/projects/cms/screens/additional/18.webp",
-    "sha256": "293f6bd97977b4a778e9c6c3bc25b1db89c45792d3519aaa23e95e33f3ec84c6"
-  },
-  {
-    "old": "/images/projects/cms/original/Other_Screen/4.webp",
-    "new": "/images/projects/cms/screens/additional/4.webp",
-    "sha256": "519db566f366350e4b0e468639de819a96490cb28ec4180bda5ddddda9417da1"
-  },
-  {
-    "old": "/images/projects/cms/original/Other_Screen/14.webp",
-    "new": "/images/projects/cms/screens/additional/14.webp",
-    "sha256": "2325db6b95043e56b6e7ed7a27fa55ff061de12bcb9c445a89e68ea0ebf5ccb2"
-  },
-  {
-    "old": "/images/projects/cms/original/Other_Screen/25.webp",
-    "new": "/images/projects/cms/screens/additional/25.webp",
-    "sha256": "f3fb3a14dedb18fd1d9c8e520bc92f6804e677a40fbbbdfcc4bda1ccb67cdf22"
-  },
-  {
-    "old": "/images/projects/cms/original/Other_Screen/13.webp",
-    "new": "/images/projects/cms/screens/additional/13.webp",
-    "sha256": "5dd08faf0cb82df998f3c878fe660f5ee6f2a49905bd0000459813359209d9c4"
-  },
-  {
-    "old": "/images/projects/cms/original/Other_Screen/29.webp",
-    "new": "/images/projects/cms/screens/additional/29.webp",
-    "sha256": "e60747b741abaf0444f50184b1dd96eb8da9c1b307b03e5b0b2d9f1dc916958d"
-  },
-  {
-    "old": "/images/projects/cms/original/Other_Screen/28.webp",
-    "new": "/images/projects/cms/screens/additional/28.webp",
-    "sha256": "a864b4d0935dc922c99677f5aac45f743c22b67dce1c771721d5f733ef0aacbe"
-  },
-  {
-    "old": "/images/projects/cms/original/Other_Screen/2.webp",
-    "new": "/images/projects/cms/screens/additional/2.webp",
-    "sha256": "c7c4bfe85d6e75487f8ab0bdbdaee8cd3be528634c0cc7746d0f5eadd8f404c7"
-  },
-  {
-    "old": "/images/projects/cms/original/Other_Screen/24.webp",
-    "new": "/images/projects/cms/screens/additional/24.webp",
-    "sha256": "1ae4695f503584cb603193f1780c00fa7b1a4b40a4bc6220c45e15df048f1186"
-  },
-  {
-    "old": "/images/projects/cms/original/Other_Screen/32.webp",
-    "new": "/images/projects/cms/screens/additional/32.webp",
-    "sha256": "f5ac9b8f9e91a340f714497846298a6ee808a7f17b298cd54ae609060122d90d"
-  },
-  {
-    "old": "/images/projects/cms/original/Other_Screen/27.webp",
-    "new": "/images/projects/cms/screens/additional/27.webp",
-    "sha256": "b34672249a832f8af95f8eb736a093463f12a172708f011433b9eab1aaa13649"
-  },
-  {
-    "old": "/images/projects/cms/original/Other_Screen/31.webp",
-    "new": "/images/projects/cms/screens/additional/31.webp",
-    "sha256": "37569944e1e657e8fa56350422419cfa6d3b79b7e0b9af4bd74f5fb39200282c"
-  },
-  {
-    "old": "/images/projects/cms/original/Other_Screen/1.webp",
-    "new": "/images/projects/cms/screens/additional/1.webp",
-    "sha256": "0c0c778187aa94c54826ec69fc9624c24501068ffd5609790b95133d6550ba4f"
-  },
-  {
-    "old": "/images/projects/cms/original/Other_Screen/11.webp",
-    "new": "/images/projects/cms/screens/additional/11.webp",
-    "sha256": "d2caf782667967f14b5126d90143b9a7d30c1f42ea3915b93c2529d3b3e5c6c1"
-  },
-  {
-    "old": "/images/projects/cms/original/Other_Screen/26.webp",
-    "new": "/images/projects/cms/screens/additional/26.webp",
-    "sha256": "7f0b9addaa226d53523a81179d409269cd6b89e889c408662fd9ed57ae25289e"
-  },
-  {
-    "old": "/images/projects/cms/original/Other_Screen/7.webp",
-    "new": "/images/projects/cms/screens/additional/7.webp",
-    "sha256": "e575de8b10a78e0655c6236ed5696b002f3960a0798de3dbf9f5ae8696f71639"
-  },
-  {
-    "old": "/images/projects/cms/original/Other_Screen/16.webp",
-    "new": "/images/projects/cms/screens/additional/16.webp",
-    "sha256": "3b660cb1a1d6cbf89b0ab40666d43679d8488ea59b34883c159f24aaefc4c1bb"
-  },
-  {
-    "old": "/images/projects/cms/original/Other_Screen/6.webp",
-    "new": "/images/projects/cms/screens/additional/6.webp",
-    "sha256": "26ed6f2b18161e8bb1e250b9e0be87a0e17f67563cded3a818a1f0548836d489"
   },
   {
     "old": "/images/projects/cms/original/ui/Absence-3.webp",
@@ -451,8 +316,8 @@
   },
   {
     "old": "/images/projects/imported/products-detail-ZBwW5xWP.png",
-    "new": "/images/projects/nuti/screens/products-detail.png",
-    "sha256": "fef13a3fe1b39057b05a9b618544c009699a158a467ebf747fd388b38fbf77a0"
+    "new": "/images/projects/nuti/screens/products-detail.webp",
+    "sha256": "f19401b269efd854186d38b7b532981c84e28396db66968acd89e96309cd4ede"
   },
   {
     "old": "/images/projects/imported/b6-DhsmBrx_.webp",
@@ -486,8 +351,8 @@
   },
   {
     "old": "/images/projects/imported/screen-3-DifMmbWR.png",
-    "new": "/images/shared/medical/screens/screen-3.png",
-    "sha256": "f7808ae81423b68bac4db8a50243a5027aa403e9840d08413b45214c58bf5c0b"
+    "new": "/images/shared/medical/screens/screen-3.webp",
+    "sha256": "830cb576dde4eb4212f19d7a4c45548ccbc61813835755a2ed09b76116bd960d"
   },
   {
     "old": "/images/projects/imported/signin4-3EsvJC2S.webp",
@@ -641,8 +506,8 @@
   },
   {
     "old": "/images/projects/imported/screen-2-BEBAYcKE.png",
-    "new": "/images/shared/medical/screens/screen-2.png",
-    "sha256": "1440df15ac0fc101c42480b598e082f300235ce7dee6de11a1845e12a93b1c02"
+    "new": "/images/shared/medical/screens/screen-2.webp",
+    "sha256": "7b3d6e6a8f49ac2fc5ce88571a826f094b22b331f734362ef85eda6a0d53f4ff"
   },
   {
     "old": "/images/projects/imported/5-Cww4ppg9.webp",
@@ -771,8 +636,8 @@
   },
   {
     "old": "/images/projects/imported/explore-store-Ct0UqobC.png",
-    "new": "/images/projects/nuti/screens/explore-store.png",
-    "sha256": "bda444afa6dec4864db634f28608b92cc0b85a1be616f5218cca31ab52d29032"
+    "new": "/images/projects/nuti/screens/explore-store.webp",
+    "sha256": "e23353d6807390a1d34910f5673fb036da2e9b05cc69a9fdbf4f6807b3ccc739"
   },
   {
     "old": "/images/projects/imported/user-flow-Buj3UJju.png",
@@ -796,8 +661,8 @@
   },
   {
     "old": "/images/projects/imported/screen-4-hxvHABgd.png",
-    "new": "/images/shared/medical/screens/screen-4.png",
-    "sha256": "ce963e298e70f97e3fb7114d9d3d705d4a27ed71e8759a2589bc71c47e5554ea"
+    "new": "/images/shared/medical/screens/screen-4.webp",
+    "sha256": "c22ccf395b44c0dbab8ab95975f3a4508e9de1c7833573935afee9c3de1fdee5"
   },
   {
     "old": "/images/projects/imported/12-Dr0ByRQN.webp",
@@ -936,8 +801,8 @@
   },
   {
     "old": "/images/projects/imported/mockup-hand-holding-CRLkZlUE.png",
-    "new": "/images/projects/nuti/screens/mockup-hand-holding.png",
-    "sha256": "635bbd82150576456d649dec647469da15a69b5d40f0fb6416e05f13e233a74e"
+    "new": "/images/projects/nuti/screens/mockup-hand-holding.webp",
+    "sha256": "17101bce2d2b16ba69b169d7d918a5721cbc3c53d99a629011a2a003c7c2b8a8"
   },
   {
     "old": "/images/projects/imported/20--TRlOLoP.webp",
@@ -991,8 +856,8 @@
   },
   {
     "old": "/images/projects/imported/bmi-Cq4Pfc5C.png",
-    "new": "/images/projects/nuti/screens/bmi.png",
-    "sha256": "54bab9cf08bf6d9b40a9ff82fe935a71930a9fad6814d0099d6693fda0982277"
+    "new": "/images/projects/nuti/screens/bmi.webp",
+    "sha256": "a62ad66e867529d2a7374abdea76e51a3394990e3e0875b691b5a24df97017a3"
   },
   {
     "old": "/images/projects/imported/14-DKEu8enF.webp",
